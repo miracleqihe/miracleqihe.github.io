@@ -138,7 +138,7 @@ window.SITE_CONTENT = {
       "year": "2026",
       "description": "An interactive atlas and knowledge graph of world folklore, mythology, and urban legends. Explore stories by place and compare recurring motifs across cultures.",
       "linkLabel": "Explore Astraia",
-      "linkUrl": "https://miracleqihe.github.io/astraia/"
+      "linkUrl": "https://www.astraialore.com/"
     }
   ],
   "friends": [
