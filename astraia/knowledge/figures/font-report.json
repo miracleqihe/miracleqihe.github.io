@@ -1,86 +1,86 @@
 [
   {
     "file": "20261121-codex-new/gas-co-difference.svg",
-    "source_sha256": "a65172daa36f637db685c5ca5aa2af435c9a2697e34636da8900c812b2e34d2b",
-    "result_sha256": "242b834e6b137cf9f3376e3d2a0627bcdcbb1901b2fabbdf0dbe151c1608b844",
-    "characters": 82,
+    "source_sha256": "8ff904d5b731bb24ff013f5d80ceea34eb50abee902e36b774bfbbb72ea7c711",
+    "result_sha256": "6456f2110cad496b81cf7e2b7157c9153e23783a2507d8aa07a2d58bc0cc0819",
+    "characters": 75,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-codex-new/heat-stroke.svg",
-    "source_sha256": "bda86f1af17f6951915c205e924ac54d5b6a650a91a974046e59e479abd3666e",
-    "result_sha256": "a8815ae23491a7a13fabeee0fd3835fe5767a0d0f3beed1a84d5c899fc49228d",
-    "characters": 95,
+    "source_sha256": "c868b58e7b13af30db6112d96b437be9ff5b83456dedbeb1ba2202a56bd73ffa",
+    "result_sha256": "a83f363fb31298f017b267799e44200b66c766d9c31e91981cf4f4dd5fb0fa13",
+    "characters": 355,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/archaeological-strata.svg",
-    "source_sha256": "9a7279ab961a82e80fc83fea2d0b5688c32744769de2cccb91b199ea23ca6d9f",
-    "result_sha256": "212ae0a5d5becba2b050ba272f48d9ed1eb8aa7c8726ac9d4fc83e2be29f98e3",
-    "characters": 58,
+    "source_sha256": "821417b1c38fcdae1d01831cae1cf2d13e3c94ecf99b3d7d1b8df5d202011c91",
+    "result_sha256": "1687109e5740cdf2e0797860522fc4294174efda97067690b49be6b03ed502ff",
+    "characters": 311,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/bleeding-pressure.svg",
-    "source_sha256": "7dcbe1239ca823b5e47fa2805be873484d47e010fb6866e403f3ad7ea7a38fc4",
-    "result_sha256": "1cbbd8e546c50bfe12db9a4e94d400a24d964c8588afba661af34a54009cdade",
-    "characters": 68,
+    "source_sha256": "e0fbf7b1e0968b1f6ca04b4284edd52c30acc9036bf93f204e7b2463291b8148",
+    "result_sha256": "29bbe3604ad18bcd55cc43f140f77d9fc7ceb80ce75f0e00410c71d6184e3d6e",
+    "characters": 326,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/building-load-path.svg",
-    "source_sha256": "4e9593106a3c56a8e1337185d4229362bf978059c5e480cd43fbbfc8da490da9",
-    "result_sha256": "8f7a0dc6f060f8dd21ed17c28b9f1644d295991827358de7b5041e817c338819",
-    "characters": 83,
+    "source_sha256": "0a00772d40bc45bdad23e311766e003998a554a09e33748b82c82fc29acc231e",
+    "result_sha256": "a105cbad6aa9248c7243771c689c822c7b9adb9e32bcb9cce7f324ac1fe930da",
+    "characters": 250,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/cash-revenue-profit.svg",
-    "source_sha256": "1c47a35771c10d2ba69cc41f52280306cc41cdd8bce1dd6a53e55808dabe4406",
-    "result_sha256": "bc48a1cae3c6c23debdccd71df39f83ece718a309c42d566a0e7f462536b4d57",
-    "characters": 71,
+    "source_sha256": "84455791c6528d228e0cac2b6d88832a58e86e9f54b889f336c024b364bd24e2",
+    "result_sha256": "3f62a378decdfa66c85965b88562cbde481534fe6b63a26cf42f301cd69af998",
+    "characters": 79,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/causal-confounding.svg",
-    "source_sha256": "a08c1c6116d9e8bdf9d7f866a0a11db61c769dc2f7e4f12087861ebc5b22110e",
-    "result_sha256": "881cbbacfa0989d7f965c4514cbeb711ca3a680f193624bf73210d68dbcdfd2f",
-    "characters": 52,
+    "source_sha256": "8ba33e6d5f7ba2734766882ef34c0ef331f32272b0bbc3bed8ca935cb1e355e9",
+    "result_sha256": "451ff5d73545f3b411a95921623f0a51bdcde77ad83900ae565bf411fe6012e7",
+    "characters": 101,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/chemical-label.svg",
-    "source_sha256": "a91e27106fde9176c90bbf376a3564fe1875c858f3a39c2a8c6d120ffb3e384a",
-    "result_sha256": "cd9112366a50960ffc2104476616839d49f473c48d73f701de81d06fe38bd183",
-    "characters": 96,
+    "source_sha256": "0f73165383ad30bb06e31e74c9bec026df5b83e610f699405ba890550ebb54ba",
+    "result_sha256": "4ad0474d5b9639f1d57b76d852f7da6e0225d295c37df12ed58715f933d88960",
+    "characters": 378,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/chromatography.svg",
-    "source_sha256": "b6eb472a58144b7d4b11a888e92ba7fa933e869c59e78023e568cc301ece9ec4",
-    "result_sha256": "d52c4f44560d1bb3c6fe1ba4174229fe2374bfe3e80fd963107c2dfd1870b510",
-    "characters": 71,
+    "source_sha256": "5cfe5cfc5244cb233636a3d7826d85d718f9513d2460387743dd69ee29deb565",
+    "result_sha256": "9725e9c104c36faec2b4e3f063ead1749c53b603a44215e32185fa8147360471",
+    "characters": 261,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/contract-reading.svg",
-    "source_sha256": "382539997b1b5701bb89f1842933573e1a468d1e37463ddb6f9ae10661e968b5",
-    "result_sha256": "1afd95de84ad13fc22dcbdf55cc937d168632b4bb223135a1eb8e2ecb2ea19e8",
-    "characters": 82,
+    "source_sha256": "29d11018d31fe6da1f70002f7f0f0f02269c4acc1c6f5be3d840b55a69feaa8e",
+    "result_sha256": "9933e2a66f34d57ab3847e9e8a527f40099b4edcc6b5a714727fdcffcd5be2ff",
+    "characters": 138,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/dose-response.svg",
-    "source_sha256": "0fbf730414581c9634ccfee5f78ce2db91e82740bfadea0ac93bb95c5209bf3b",
-    "result_sha256": "4350a6e1b76ac3ee6572a9b273049360f7929bd8778d36423546c0082272effd",
-    "characters": 72,
+    "source_sha256": "98d3199988e568251bd687b6fcf45e873231fae6e05259e92bcb80b86bbf301f",
+    "result_sha256": "941a2a92d86e1858dd72c029859832d7bf3a65aa7c6d47946bfd73a869d783d4",
+    "characters": 296,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/heat-pathways.svg",
-    "source_sha256": "71e3312d4149598a9920e9b875786b962e28cfe87b29d61f3aebd9d4546d4c77",
-    "result_sha256": "3412a7ed8a5b1951e49f6de9cafb07bfe9d1de36517a394eff51cb91d142c4a5",
-    "characters": 66,
+    "source_sha256": "22d92a7da62b4899f55ba8a9726602ef568c51ffa842efdbbbc02044cb64f61b",
+    "result_sha256": "909aaec6706a0b6ddfd8978a37ffa0526260d9ca6b8a62713c23ebaa800fbf25",
+    "characters": 307,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -92,65 +92,65 @@
   },
   {
     "file": "20261121-cross-discipline/meter-circuit.svg",
-    "source_sha256": "c888ad1cd1c99e5f569703c23d5f605852aacffe075d25c34680f7dcf6de3c71",
-    "result_sha256": "5d9c668f52cc82b1fac5ba57c5842fb3e6c36632fe5f41e2def54bd45840b750",
-    "characters": 64,
+    "source_sha256": "68ed5f5f2082cb8457f1882eac63bd56a380363ab497fcc2f2a3b987ef57fba1",
+    "result_sha256": "d10085d2a2dc63c013858814db338b28e0479ed533d91b75ca92da3e7504a7de",
+    "characters": 265,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/narrative-order.svg",
-    "source_sha256": "d0eb04afb8d6e428add51ab9d391444e7eecb4eb0ef2bddb5d12335c73b113bd",
-    "result_sha256": "b55b805f50fd5066b28232295715ce4afc314020413a0b570159ea04f8887d48",
-    "characters": 54,
+    "source_sha256": "e74bc779fadc45c28ec708531ff42f95694a2ea30390e2bc438416b9ce5eaa79",
+    "result_sha256": "9a39d6a1721a8719a103f5bb505242342315ea939ef1beafebc487954cc74b0a",
+    "characters": 82,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/percentage-points.svg",
-    "source_sha256": "c50e0d010e841007377aeb2c33add1c7be4f3bafe6cd321dad277bfa47ea8775",
-    "result_sha256": "f1506ef3f57f8455d5e616862f6085fa254a840fe0490d929d8d33ba45c50c31",
-    "characters": 45,
+    "source_sha256": "3542c5ba6693b2746b7a7e9477220a6663e476b8cbef7d598f02d54bdb12fe12",
+    "result_sha256": "64ff122b3bc2886aa641e60f61993455c2a548a61b38594ae1b043fc3513748b",
+    "characters": 69,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/screening-base-rate.svg",
-    "source_sha256": "6014b0e6e29c29316c1fa9b5a4b1ad42cc334a13ba165cdb5ff3aad0832d1379",
-    "result_sha256": "8f34c6c356f2943c97223b34bf73a2976211a6ae396358056dbec56578f3be92",
-    "characters": 71,
+    "source_sha256": "5e0dbd92d3969a878329d4cd94ab4bf67c72c28c5eb9570794c8287ca7724694",
+    "result_sha256": "9b00c056bd531f1a9a659295aa313a87ba67f68ec9bb6f8e1fa3438454571250",
+    "characters": 84,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/social-mobility.svg",
-    "source_sha256": "ba1d169309f97408000d75be5ba918028feb7c578680253303c24e3e9b503b4d",
-    "result_sha256": "94989fdec8b5b1654d98c33db85c6b607fda9dbb39e897ec3841eb080d70ad58",
-    "characters": 68,
+    "source_sha256": "df4956a35689a3e0e5e175e854f418d855abe28a98d5ec43893122f46e25e4d0",
+    "result_sha256": "53cd5f3a5fb73321e9cb1c4d5e76664c7b795c48ff9ccc04d1447f61d7a6ee7c",
+    "characters": 99,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/solar-lunar-calendar.svg",
-    "source_sha256": "fe36fac9956addafc21ec26cf379fee0afc874a220dd95218f55d146b9155362",
-    "result_sha256": "3f5564ec07f7b2b4623c6de207454633abccf3a0b6dbf55ac1cf0723159ff3ab",
-    "characters": 63,
+    "source_sha256": "3b81842b524f82a1015254dbc7c5173bd6af8f4d302d5efb3bd8d69da7820fcf",
+    "result_sha256": "7baef8ff7e988c0c0c6ffd79e2834cfe7c3ad42ce9b280131b0cb793c0a16a38",
+    "characters": 77,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/sound-waveform.svg",
-    "source_sha256": "bda78fb60cf8e22745d4b9445de37627ef03911370fdc2db22de468ff35fa553",
-    "result_sha256": "58cfacf0fd4a18d91960f081064eed90a1c15a334b5bcc569fb7c3667ccd248e",
-    "characters": 47,
+    "source_sha256": "d820bebeb0dcc0040eb6d642f3306bcd3dedfecbd9cec74eb103fba09fe314ea",
+    "result_sha256": "16156b64f3cb3b3a689d250c5981e954a8cf5a5350e8f6456fea8f9ff6453844",
+    "characters": 249,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/stroke-fast.svg",
-    "source_sha256": "f1beb056f12a36bf5f7119d218943c4a32f5d9a6ef1ca04b1226c80374b1a473",
-    "result_sha256": "76e9a743304500f6488b21b04bb68414d046f012e37a04d45131c7a5d08bc8a6",
-    "characters": 81,
+    "source_sha256": "b9ac27152f5f3962e227f4dcdeb46137cd667e38d24cf2a0606ce8a7ae004f75",
+    "result_sha256": "a6732452521a07bcae1657d2d4652650be0c1705ee5725dea67da5894d01392f",
+    "characters": 378,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-discipline/terrain-valley-ridge.svg",
-    "source_sha256": "74e7d06bf87da3371d29bd294991b8b3551579404ac5eb2b9f11d636bd3409a6",
-    "result_sha256": "d76b09a3089a3cbca6777e1e93f1cfa9e5f34f8a2cc622c14a21dade5ba0d374",
-    "characters": 60,
+    "source_sha256": "d63272c503d25836a147f9e0eb569c6758bd3eabfb4eb4af2effc399a0966ec2",
+    "result_sha256": "6a23cc800b0a2f1c466ac2926c814b7b34da5fd45663fa9968c7e7f814208f0e",
+    "characters": 231,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -162,121 +162,121 @@
   },
   {
     "file": "20261121-cross-refined/animal-cell-overview.svg",
-    "source_sha256": "aa9c09f9229464d5f617bc790880b7d9e4aef692bfa22844e2d54cb41ed1c64c",
-    "result_sha256": "c8f73b43c02af965906c7645090587c397e368ace70862467a6bf177d548a801",
-    "characters": 62,
+    "source_sha256": "44dba20adf058fae4b82b9f664accbbc0b52e13fad5a386e585212048e2e59c7",
+    "result_sha256": "fe8f57aa7623748b9cfa905e00a2113ae6341a0f363909bf5975d8b91d978a77",
+    "characters": 271,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/chest-discomfort.svg",
-    "source_sha256": "7016c50251208338e18223027abcf3bcf5a464983c58314aa2249695133486b1",
-    "result_sha256": "4c1d1b40c126ab9d94fc6efc6f29fb1a3363881e4761f813c5d26c3c217f102b",
-    "characters": 79,
+    "source_sha256": "35563a4ded8cf9846bf14dc5c252d8df6f758937315018c5708f06eca9d41110",
+    "result_sha256": "92815c1e3ff375972e164a5df486cb5523b1a7c7f0758a5e22d90c00999dced5",
+    "characters": 440,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/convex-lens-rays.svg",
-    "source_sha256": "ee54a5f39f307e8dec2017029ff97fc8852274a71cff9406aefc03f738ed968e",
-    "result_sha256": "aebf3d3154ddd04e3598ed14f644623786db02dd06c84e9698a248c3fb3c2c71",
-    "characters": 51,
+    "source_sha256": "e1cd79d29b9a0d40343e4b67d844e28ca61683371f2d35b8cc370ff04098d823",
+    "result_sha256": "9c7bbb7e837b8e007664eda52dd8c92f84dfa604019d18275775919beb38c413",
+    "characters": 266,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/dns-iterative-detail.svg",
-    "source_sha256": "6b9a5d156cb9a5eafdfa5656e23f7b5642beede8d142768fa0371dfded9b7be4",
-    "result_sha256": "1ac41928bfa7b162c9dba309659d81d6c022ac704a0023b9f07d43fec5c605ce",
-    "characters": 79,
+    "source_sha256": "2e2d8b88a43ac3365d00e0b41cddc3877ac31f3ea689b4e59e886493ca779e64",
+    "result_sha256": "e3097729f1bf83bae740d9182001bdd9af909e3af4ff0440a8c056ab64551291",
+    "characters": 359,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/downed-wire-water.svg",
-    "source_sha256": "b556a6beeedca8a87ae48ae1a025cda9d025441775cc14fbbe8994dd76957e7d",
-    "result_sha256": "7114ed1dacd892ad18b7959edaa63e0c83f02a95d557f272f7c06b2dca40fd33",
-    "characters": 75,
+    "source_sha256": "ea163fd1dd5a3f0caf4b4e4e658b36ac2f0fa3c267a89684b2ad933c55939fcd",
+    "result_sha256": "f3cac13bfbf05aef96eeb8f58389b83972687ea434f3823148336020d38ef253",
+    "characters": 264,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/electricity-kwh.svg",
-    "source_sha256": "032403ac8c71f52c4e6686bc80450edfcc91b334dbbce45188e8bdceb73cec77",
-    "result_sha256": "4593b99d493529730cebfe53027f362b4d551ade14769fb6587845799edead80",
-    "characters": 67,
+    "source_sha256": "1cc36ac86f960529a935dc7c5c26b651609cf7f7c1f9af51aa9ba629b410c925",
+    "result_sha256": "d4d53ef97f92765d2cb068c0d6edb2729e5ca91f148386c3258a37944e780c99",
+    "characters": 315,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/food-thermometer.svg",
-    "source_sha256": "8d672f76b1d30e8940233e98f3fbc6266b339ee92b330f2c76f9798fbbb18ecc",
-    "result_sha256": "e4898c27a6c119932d84a466911d7dafbcb7557046ac944c42b17e73a290792c",
-    "characters": 77,
+    "source_sha256": "2d33d50998ff7784e092db2d33d23059384b273dd4c4d24738ec5333b5b306c9",
+    "result_sha256": "2072584f76f4e38474f2eb4f58f1c1404c04e9308a19b32e43320dcd58891eca",
+    "characters": 107,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/grease-fire-cover.svg",
-    "source_sha256": "b9573a65f538757591fded252b1e317c6350505fb8dd81c99988db4414ec1d48",
-    "result_sha256": "2c619d7f0bde45fdc59b2de7d6535a92b295b0a54c7168ae1beb3a3e298c09b2",
-    "characters": 79,
+    "source_sha256": "791ce7be7cc3abdf37c48474f63d216a7ea387e251c70de1224dc76e4540c222",
+    "result_sha256": "ae60d57550079ec515a3bed49ce645fd6a6e0adcebf4091a403150f07ceb4c02",
+    "characters": 122,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/heat-illness.svg",
-    "source_sha256": "882b5b3da52d3cc3e6207ca93041c4e6331aa81c34a828c23df8bca1a82dc231",
-    "result_sha256": "71940c02960d13ece4f24bef0fc7e9fa68cab33a03d550a838970f92325a5106",
-    "characters": 76,
+    "source_sha256": "2eaaa0313539dff0e2f1c4482fc6f90f3e4d7b32efc536b149200c28bdd115bc",
+    "result_sha256": "63e8ca99c6e306223ec3395b38dfecd90a467ed9a32b6cbe47babc460acfbbe5",
+    "characters": 361,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/low-temperature-burn.svg",
-    "source_sha256": "4e595fdefa0e0a4b9343850307b18efad88b85adfaa734d573d1e4c6b86cb9b1",
-    "result_sha256": "1db63383b70e223d8d1592fffea35bc2bf209bad8785f874aa70c0912022680d",
-    "characters": 77,
+    "source_sha256": "a005b5cc0a8e44716d69caf7d749fac74025565512b966b6fbc6dd505b14b078",
+    "result_sha256": "f022460a59c39cce00d5f51a83cbc3ba945aecc2794ce62ab43cca3edc380db7",
+    "characters": 250,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/mercury-beads.svg",
-    "source_sha256": "0d252259519d11688e89a0ac6d5e5636268a671fca25b1be917c5a6d05b88da1",
-    "result_sha256": "f345492ce8ea67885437171d19bca40fae6aafab90edb7225f9a3ea4208696b8",
-    "characters": 91,
+    "source_sha256": "cd63c984ce307fa429ab9335ee65c9b8968887f1be0e17bb3fcd8452467b99a6",
+    "result_sha256": "fc5e674e145498bc58ffa7e041c000e91d3f7f2dfe838339abe64f17411ac800",
+    "characters": 408,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/power-strip-rating.svg",
-    "source_sha256": "c3fb2cb4c93491b8d19df505ab7a098cd83624856580cce5156f3e70a2c4937d",
-    "result_sha256": "1c07b3a01c36878a41e7f449b49eb70a631ed9837544048bb6eb21e14f1378d6",
-    "characters": 91,
+    "source_sha256": "b26461085403a711e98b96bd7919f6af6e807a4afed8f3b4dd0af0b8888eb578",
+    "result_sha256": "b347e61fda86ae766f9392acd01c436d6408bf41ba88c999817b9eb7d962e0e0",
+    "characters": 306,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/pressure-cooker-release.svg",
-    "source_sha256": "9e5235d41e18a78715197a4044f7295ea687e86d065a7b92712f9c71130b4289",
-    "result_sha256": "cb0a81ffe6de8f26d952bf84be66a8af47675dddc81dd33d938dd9dac2294254",
-    "characters": 79,
+    "source_sha256": "bf0fca6d2d72c47cadca5e9cf5f751d30cce72ad68d26b33249d2d376195e30f",
+    "result_sha256": "aa912b8d43a17095602ebc1a1d633b57b923576526d0454451c8f657ed4a3580",
+    "characters": 132,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/river-strainer-detailed.svg",
-    "source_sha256": "67a6ba4b9309457939221179f95dc85e9a02fa0441581a899528632521f8d1cb",
-    "result_sha256": "379061ac40dc3166c35670d3f0ab75947605b02fdb3d3706e8bbf57da535d9ef",
-    "characters": 76,
+    "source_sha256": "35997a17d6ee8816d979a0e70cb051054ac4a009131fe0aeb7f9b26f82bbde6c",
+    "result_sha256": "5113b7b394d26b41f9395737c7265a22f1b09e291b0e82cd31e8a4df2040ab71",
+    "characters": 210,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/rodent-cleanup.svg",
-    "source_sha256": "285cdd8ca3593421a4e08adb5b5586940f6b99907223adeda4ac6f3778a99a84",
-    "result_sha256": "580c347cab13a09e41cacf183992cc081369945c804929ea603ed3a79ec1250f",
-    "characters": 63,
+    "source_sha256": "80c4ed6b36db2c250888b054fca60883d2b222dcce6c9d90422b600f1ac9feca",
+    "result_sha256": "03a576958d0b38b5dd3d97556a432aa6f9e19ce549f4816cd1b5a740927cb684",
+    "characters": 350,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/snakebite-first-aid.svg",
-    "source_sha256": "1a7db309a4754eda1bdd4609190da710a166e7d1a3afeb4079ead6297104a0c3",
-    "result_sha256": "14101741b9027eea69a53ca3e79611a451d51b4ce95a681d85b26b5bc7d4afb2",
-    "characters": 91,
+    "source_sha256": "4dcd6771b4e188024512bcedeb013cab6f654d43048c05e6739d4b690dff1dde",
+    "result_sha256": "7bc09a3951bd736510c458ceaa70165d3efbff96805b7e7e2fc0aed53e799f11",
+    "characters": 319,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/soc-soh.svg",
-    "source_sha256": "febe854845318ee45a7b0df569cbf8923ed3c6cfaf0ca2a40f6c856eca283e08",
-    "result_sha256": "e0e466fee009cc3582eaed50cc04c03451208b6de0e9e6b4deb566a663399852",
-    "characters": 66,
+    "source_sha256": "64b5b2063c96f96e63f3a92e5e58d28abbbd16bc9c41c26f79830512c0433a1e",
+    "result_sha256": "d1d0524d83143496a4c3cd8f9f6db99893ab52a6ca0797da63c2ea234d1d35c0",
+    "characters": 312,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -288,30 +288,30 @@
   },
   {
     "file": "20261121-cross-refined/tick-removal.svg",
-    "source_sha256": "35de5dcefce7526096795143823ac4ed1d6d4e15a2d8b046fef2a4ffe98c61b8",
-    "result_sha256": "3b79ba61bb7b6b80e51b330b5c454bcd7d2bb07162e26e1df92a8ee0a84fa571",
-    "characters": 72,
+    "source_sha256": "00d14077e174abf978c203610f2621a0fa205152a8c595c8e69e792a8f8216db",
+    "result_sha256": "8b776f5cb16bcf6c928fc6bdce3b3b88ccbcbd5939043a97079734f748d96c04",
+    "characters": 342,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-cross-refined/treewell-detailed.svg",
-    "source_sha256": "0198c828389184d9868fb9f5fe0e7597d676534274561ac010865d2ad68a7f06",
-    "result_sha256": "c52ec6adc0e489bca18572f506403465d85748378a17b7e5907651d011afeb7e",
-    "characters": 86,
+    "source_sha256": "c12a102994cfb4855bf97cb476080c4e193eecd76025499dbe4dc34d653fcd75",
+    "result_sha256": "4fb43cf43bb5b6b7522ee808cf6fa5b3ed5f0760efc2a6d5c4f72c45ac7b1fba",
+    "characters": 281,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-extra-drawings/02_井窖有限空间遇险.svg",
-    "source_sha256": "5ed16cb378b4dfddc08422fc414123e61bdb2ca591ef0e86a71dd1403d42eac1",
-    "result_sha256": "1efaf89e4271657864dd2fc1b6c52a9a1f171240f1a616bb48b8c52e07f38b20",
-    "characters": 93,
+    "source_sha256": "7360e5d1b2af91788d42d401790919f8cd454d06f5cb51bb0292b625b6740cd8",
+    "result_sha256": "5cc8f8936c8c076341126f5e8cba320cb08903f1789ffcefac112d255e71dff3",
+    "characters": 308,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-extra-drawings/03_地震避险与被困求救.svg",
-    "source_sha256": "45ecc3008dffc6074aa033268b2486256e774694d9603935d6d57b4ad3a5b076",
-    "result_sha256": "af922a7d209e9a2d02b45ff5f0ce88c8b29e37df3ad592d41e4236c6262bd103",
-    "characters": 58,
+    "source_sha256": "75ec32e21719c62e549e3d58d844fee36a8a0f2bc5ac2e5b77c26de0fceedee5",
+    "result_sha256": "c4c18728849025ec5a28105c085692eac96f45c1028e34c17926ebf532d4cdc0",
+    "characters": 123,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -330,51 +330,51 @@
   },
   {
     "file": "20261121-forensic-complete/03-head-bleeding.svg",
-    "source_sha256": "4ae10ebb4e60ede4eb640aad7818a346a27af5d88cccff75cb9450115f5d60b7",
-    "result_sha256": "d4111cce839a3563e47a936fd4913bd97d16b403fb8ac2ad467bcfd65ada3d45",
-    "characters": 55,
+    "source_sha256": "5a6f2b6d2dd6d0bf45fc8f4b6d7a87f862a06ec41304805a3cbee29597570118",
+    "result_sha256": "b1ab98909698dd1ac142ba875a8ebc238358af5c21562caf6920ad1e032d4d44",
+    "characters": 121,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/04-fracture.svg",
-    "source_sha256": "29f288d4d3e1e62d4c0f3f391be55cd3ebc4550b6a382f500ea9d3846a57147b",
-    "result_sha256": "789040aa247f1244b98a7adc95525efcebe576db2d4fd82d221a0fe38ae0d5d7",
-    "characters": 76,
+    "source_sha256": "02e83656c11fb6ad75b805ae0f60e412a3b6c50ce1f0cdc4584cafd5494b4074",
+    "result_sha256": "afafc91b27470c442f8e9e974d0c93cace52168dc8de0e75f0aa3836c4cefc82",
+    "characters": 93,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/05-luminol.svg",
-    "source_sha256": "60b88968c9e05d97e84901b0e3d2a6b867f56f39bd6baea48bfa02754ed0a901",
-    "result_sha256": "a87a1e4d2ec8e527db60744c3b5b2e49e09d8a7394c4972343e0f911aee194d0",
-    "characters": 82,
+    "source_sha256": "d4340622a82f3df2a01a0681d4a51d01d75645f08aff0d98db9bce4f4316aa1f",
+    "result_sha256": "b811d6b82b48e2d4944500c311f5caa67865854dd8276d4c542091258e869f31",
+    "characters": 84,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/06-stomach.svg",
-    "source_sha256": "e8b59508cfcfc74d8571efe2d96ce0d5a73f78dd9d1f15a89d74275f9b0a476d",
-    "result_sha256": "45296f9fb13739816b2dcccb441e071343af70c5ce68d80802ba530659240196",
-    "characters": 75,
+    "source_sha256": "2d9b1302a33ceca4d743053c8736209ec4f460f156b3bc741d50bcab30422955",
+    "result_sha256": "0a49ee30c3c60bf46f90852d5acf361779cb348d7abfc24ca7e9513aa0d45efd",
+    "characters": 318,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/07-heat-splits.svg",
-    "source_sha256": "d0144ec11e85a778d9bd88aadf7e49318dbbb130a3b96a13a6be292f571a7d40",
-    "result_sha256": "a082b60fbfc5ff090de8cc0fb49da980dbe198eed6a979fa285164b837583f9e",
-    "characters": 80,
+    "source_sha256": "d233af0287a36ce4848f2918a776d1df2457d4d65def4b4c78e96a950acf39c3",
+    "result_sha256": "fb9c7e9b01d5277f7185d47324309f41b1cb53d593cb663a6ea6b4e58ffdf740",
+    "characters": 321,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/08-airway-obstruction.svg",
-    "source_sha256": "92cb2d308ad48d888a3297c6761f07cafbf25fd5fd9ee27b5465bc739055970e",
-    "result_sha256": "4817c03d736a50025a45bc980dbce3db61d0680af60945ae372d86c16f9665f3",
-    "characters": 88,
+    "source_sha256": "3ddbea8d701c20a470609dd92b814ec30c2b1e6760db70fc83d8713537d60b37",
+    "result_sha256": "40620fe2114ab8194259c798603fa18c9151c1d9d7f555e7e6540428bdde3411",
+    "characters": 92,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/09-infant-sleep.svg",
-    "source_sha256": "3ad2eb14611bf43e3671c263e428366da7e9abe7452ed24419ab2fed7ee22cbf",
-    "result_sha256": "3fe4b413c3976fdba5e7cd1759819a12cf4adea2d2cb0f482167db0378795987",
-    "characters": 76,
+    "source_sha256": "ff83277654770d296b98b14ad264127697a883f72a9f1ede7cdf3afda36580bf",
+    "result_sha256": "22b54d59a25139aabf043e3296889c6f9eb6f9ebadf318a72c0116e167638286",
+    "characters": 93,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -400,72 +400,72 @@
   },
   {
     "file": "20261121-forensic-complete/15-pelvis.svg",
-    "source_sha256": "09beb6f2090011391513e42ba958b97e28b00b04daa7d754cc2c3329a4e6a6f2",
-    "result_sha256": "b5b9529bafdf398660730cdb7a4ef43d597f1036515ca0c1147cdd3002dc26de",
-    "characters": 86,
+    "source_sha256": "7f7a4ab0bc84005f6939fefb1096a33996e241f40d51be244da44af0821b9969",
+    "result_sha256": "60f82223aea735bbadcdf04e0fde7dda00a49540faac705f077967fa13ecacd2",
+    "characters": 108,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/16-ectopic.svg",
-    "source_sha256": "cde4a2163d34f88c79fa484679a25b9feee8112c5df8dea48cdc7e98ba733f1a",
-    "result_sha256": "a4575f9726c2320d421b8341e6c5922e1568c59c9bef690549555848c2e5f41c",
-    "characters": 90,
+    "source_sha256": "a4ba7491d4b185deb6c18841d6360b9b3a06703d7e3ef47f49cb874e98452649",
+    "result_sha256": "53f3c3294d3aad4d4eb26623a3f33e487e1c50a1bcfadc14578f7653439ad132",
+    "characters": 266,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/17-lightning.svg",
-    "source_sha256": "adcccfa950f91b8c343fbb4f9f2df937d656e884c1760cf132a5e6659e5c6cdd",
-    "result_sha256": "a1c90cf060c057fe3a0f90ae5ff4214086e777a03d1a5a3f3866ccbd9f6288ba",
-    "characters": 80,
+    "source_sha256": "8479472a44d384f240e72b0455b5a5f870b3a483c6af383badfb16169e84103f",
+    "result_sha256": "9f0fb50c5dbd13f470d2416fba3a8329284bba984c7c0670fa4da914c5384be8",
+    "characters": 95,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/18-hypothermia.svg",
-    "source_sha256": "591febb4df017a40d67ad9433a55a8641268988dd2e9577e1b028a8fa27c1eee",
-    "result_sha256": "d64da4b25242205e37dc7d8bbbc211b522891ecbcdf69bf6eee57787c33adda0",
+    "source_sha256": "e085fbc6296a3ed23f1da61b95348454f62f756ea2cbc2683a973ea31f58a160",
+    "result_sha256": "f0dd5529f5a5dc272010af53e22afb435b86b92971c57eacdfbe7296a54a0d58",
     "characters": 88,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/19-growth-plate.svg",
-    "source_sha256": "053fb9acc16072e23cd8f80a287bb8ea65e860ef3b33d1fb7231ca08f06b79a7",
-    "result_sha256": "a2788a37ce1b70d1041641a7831cfdbf31946a59cf15bc22901b125f45610e8a",
-    "characters": 81,
+    "source_sha256": "feccce7a2e9d3a05c9d8ce845cb108898649fa526c7ff038c23cd43dd6a627cf",
+    "result_sha256": "b88cae404cb9986de1b1c1c2f246a222a0fca601d447618bac75a6dbf64aeaef",
+    "characters": 108,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/21-immersion-timeline.svg",
-    "source_sha256": "ac7a4b64aab0f144fd31f74a5adeea427893366c814514f59f97cb81a3bd0a04",
-    "result_sha256": "4f153f8f75f3e63032b029c14fb086473c111eafc9571b4acd0f0853bdbd0b5a",
-    "characters": 76,
+    "source_sha256": "c9047f783191eb594a16e4589b2588e9fae91ac3e940a42a1b553b438cddc309",
+    "result_sha256": "c43bea3848437c3c43e7863ddc640c798939e126c3586ff345dcfb8ecdd2c53c",
+    "characters": 81,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/22-vitreous.svg",
-    "source_sha256": "5f2d6e91e12019200fe2f4027af4c6feaf0b3405b7babadcd05e14d9b5148134",
-    "result_sha256": "f4cba7d53cb270202b839dfbf35788f5044c3ccbb74e11486f3768213cb897a7",
-    "characters": 84,
+    "source_sha256": "32ceed8697c317c07405850005f4ac465b267e501b62a3a90b8f5d982dbe1343",
+    "result_sha256": "45ce11f70a25311d5b349eac885ef714934816666b492269ff169811bc8a1e52",
+    "characters": 77,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/23-insect-temperature.svg",
-    "source_sha256": "dff6e5edd91bb0bbf2323f871f0514a3c260e7768acb1a9de5f10826cf4bfaba",
-    "result_sha256": "3a223d2828056232f08d37e624ad228371ae1b99a2239411269b939370110aef",
-    "characters": 84,
+    "source_sha256": "5cd7b3c2fd37722a5724bf162c4ffec9ae8f2742d8640b10e1b620126417f7ad",
+    "result_sha256": "94622f541d24a10665c7dc5e0f47bff80544de8545487c55680ce984f48dece6",
+    "characters": 93,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/24-hair.svg",
-    "source_sha256": "a3c1046f477f090d7500bc4e7f81ee421d5f2ba2a3970ab006ecb66091d479d8",
-    "result_sha256": "0238a2f29042d6a239edf5fbcaa930c200eaaaaf26a763c6ba2280af9dd0e72b",
-    "characters": 83,
+    "source_sha256": "d614c77614d3f0b9193d7820b88934c2c964b7187084b842df77ee53af40886e",
+    "result_sha256": "cdc5d9a4bae0e3ff375a0540b401d0ff4244f8edf941501729fd5e3583039752",
+    "characters": 86,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-complete/25-disaster-id.svg",
-    "source_sha256": "66ca252c51e58ac1904705579fa1eac9113ad31f77c837821f11e140fef1df0d",
-    "result_sha256": "7526931b1a3a94cede9b6661539b4f991947729fc1b8a5ce4e170e64d61a1ce4",
-    "characters": 88,
+    "source_sha256": "70a892e44e7c8a53d3de5aecfcfdadb536bb8af1fe6ddfafd6ce9c0c4820bb51",
+    "result_sha256": "b151efff2e85b893758ad7289dfaf6e6275a54f0a49f3f1df61a514629f62112",
+    "characters": 384,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -484,44 +484,44 @@
   },
   {
     "file": "20261121-forensic-extended/01-cooling-context.svg",
-    "source_sha256": "8d90659fb68b231fb4a4c2eb5309b9121494de6771d470e98e5b683aa4b091ef",
-    "result_sha256": "0a55b462aadc5675255a5e94c02068ad94616c69149d1dbe67e1dc52bb9e4366",
-    "characters": 99,
+    "source_sha256": "b11c5a6d7170fadd2224bc9969676fc84e40647527a6e91a00832777fdaa857f",
+    "result_sha256": "e5d1a372a15535717021c62fff821869a35322f321810c4025d77fbbb562a916",
+    "characters": 314,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/02-rigor-muscle.svg",
-    "source_sha256": "923004df9603e9c6087041e4a77ae8b2e5143f156a6643d42f8651fd2f3053e7",
-    "result_sha256": "9789cab83d78c21262c4a4e4223c60e02598b38a44c60de00097e0988427fea9",
-    "characters": 102,
+    "source_sha256": "48a66e0e7dd26a1a095bb19b0f305ce5235dfea975cfa03b254d11fba166cc3d",
+    "result_sha256": "99bc88f3a3085019bb1b82b84a71b87d24b0326ad03565d2e4a7af362ad1e011",
+    "characters": 335,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/03-eye-exposure.svg",
-    "source_sha256": "bd0c611773acee9be76d660ab33b09bad43b8e3ea9931af08158958c8c260b3b",
-    "result_sha256": "ff1c5248ef3f909ad0313a930674221a66fa0e481ac5fae3af4e78201adb35ed",
-    "characters": 114,
+    "source_sha256": "1f882497e8b5da86b2ba0d3d4068804aa8e05eecd60d918c0b498582b474f38b",
+    "result_sha256": "b0edb8e0bf933a198f490a11180fa634444bf0753ee7f802a91601026c3f3f72",
+    "characters": 103,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/04-skin-artifacts.svg",
-    "source_sha256": "9f1d2bd90ebfc52842136588164c95ee875127ca8845b8f7b2c538e370cdb1ab",
-    "result_sha256": "62fa81cee3c9d74b8ff8ced22a2a843413bf8b009e3dba300186fec3293f5663",
-    "characters": 117,
+    "source_sha256": "26874354979823a020d987aa2c51803e36b3f7143140547b2845b2e83df63620",
+    "result_sha256": "fba14ab2ac374872f133d95c43d7d6b572cd2d2d0452ceb817ef26116a539492",
+    "characters": 101,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/05-subarachnoid-space.svg",
-    "source_sha256": "d31f054af72bd4aafa49fa763a0928f1f1c518c3d4c77a0c1f38e812f9f93ff0",
-    "result_sha256": "6ba489541e5d0cdfaee41bc5bb8491577958553eee9404252df35fee2a5868ff",
-    "characters": 122,
+    "source_sha256": "995487628c8e471ca0cb1ba53e63553ed1eb1ef20fad08d31a6922e49e53d512",
+    "result_sha256": "8ca245093cb836dd3312af053762b81f260cf8a2afd622c2f362dd7e4e872b7c",
+    "characters": 280,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/06-co-oxygen.svg",
-    "source_sha256": "8390b11848c6ad4d4b0fad7e857807e8ee114e7ebc8c1a9ab350a262157bd9f9",
-    "result_sha256": "6b99940e7abc6e72b32ffaf90e0166e8a1868def622476dd744c0555f4deb77c",
-    "characters": 114,
+    "source_sha256": "7fe0c25e4bf8999926902cce7128d71ed19b077b3f958baac2e8567bc378ec54",
+    "result_sha256": "3c9eed787b05f7a877af94ab15b8b9bf56a7e946d4cc013e2bd88c0beac570f5",
+    "characters": 121,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -540,16 +540,16 @@
   },
   {
     "file": "20261121-forensic-extended/09-opioid-breathing.svg",
-    "source_sha256": "2791d5c099f35fcc52a912b9985b85b61901162f3d3b3e3d1378b6ba8d331586",
-    "result_sha256": "1886a4fe5df496bc305b35701703b284460bbe1e2f6d68b40fa17a84172039ae",
-    "characters": 121,
+    "source_sha256": "8868c41e07828d7688af6e029ae47443560bbee6e998929b9d1cdb873dbeda26",
+    "result_sha256": "94c7acdb142a1db91090f0daa46d0299cd58cf92cf0a87c85f2535f7a5b2ba0d",
+    "characters": 87,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/10-lithium.svg",
-    "source_sha256": "dc5a4b60a6bc8af4fcce37ca1e9507ab29fc4735011f7615fff86e50e4d60ede",
-    "result_sha256": "646e152a1eb62b85b68546fdfeb63bc09bce07dc0eb29af313f2a134a55d1786",
-    "characters": 105,
+    "source_sha256": "83641e11b6747738da26b6e66bbfe724d3a13cbf70151c5f25cd89502ca8b5da",
+    "result_sha256": "fc179a436e4e50c49361f9603a5ff0d53d607c410635bf8c88ebc7b2ae16cb2b",
+    "characters": 95,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -561,51 +561,51 @@
   },
   {
     "file": "20261121-forensic-extended/12-hair.svg",
-    "source_sha256": "f56b13b2557f8be479d48212eec2d17387e55a9c3c9763cb2b93378a6b564afd",
-    "result_sha256": "73ee5b5fc63717dec18b8c18b535318839855a81d6f1a5e2122b6c9660343788",
-    "characters": 112,
+    "source_sha256": "f5d0b6c2206164dda358784a2f9fbb28633f31155ae4ae1e318bb640aa6521a2",
+    "result_sha256": "6cd1821462152a4fbc77b7a8580606b7b1cc99059663b4ff3d9fdbd07ca0f13f",
+    "characters": 288,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/13-dna-mixture.svg",
-    "source_sha256": "5e2e28b263f35f01f80fd99d182adb2525788a5f700b9705275f0b987e4791cd",
-    "result_sha256": "22f29e2a9c2448a548afffe2d40b86ac517004a4525a5ec627869d48508c8e31",
-    "characters": 101,
+    "source_sha256": "0c088badb74a99cb1c732118b0ef82b913b96544df7cfdd33082857075ac4500",
+    "result_sha256": "06ab3f18140dfcbc942a33fb6997923d497c905272cd50626c42174ef720253c",
+    "characters": 94,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/14-image-perspective.svg",
-    "source_sha256": "cf11b80415936bf48fa5fefd6a996801dd469c7e694a1008c32766c8372931c9",
-    "result_sha256": "87379dd9aa37c1d6d3005ec4f1b9cdc29dd943bc6fa49b68ab6cfe010cc99d52",
-    "characters": 102,
+    "source_sha256": "b204b6f464f2e0150567bca415000b89a7ced0b67b8f52ba32bb33c88bbe68af",
+    "result_sha256": "841cead15609296849afc66a2ffd96eaf21496109c6e1c53f2b094e23bdb09c2",
+    "characters": 96,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-extended/15-event-timeline.svg",
-    "source_sha256": "9f346b901feeea7bea5881d63146ab5ff19287b2eb993c624d2ce197cbd13fe7",
-    "result_sha256": "0649f7ba250a3e7830c2e31ab2ed5aa1efb2823362a8991c2f6734085dcd26c1",
-    "characters": 109,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-extended/16-location-uncertainty.svg",
-    "source_sha256": "6bbd3e96fd51f48d16144d626f78f3c875917142c0e9b9b5d9e6fe8404a70337",
-    "result_sha256": "d90f7da31f4c871cc177f88391e49cc70cfcbb3b9b30ed2cd4101f7ca4e8d883",
-    "characters": 113,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-extended/17-toxicology-matrices.svg",
-    "source_sha256": "476ced856d30ffd1e1ac961de97f101193a0abcd454a56b791c32d3da4c38b31",
-    "result_sha256": "c461b203f8215a8a3c65cddec6aecb34fc245aca869ef76d523ecbbd496c2b50",
+    "source_sha256": "5922cea686a7f8abc2d6be2eaa4fd7a41a2f3831396e64802bac7053da12aed5",
+    "result_sha256": "eec11ea3e078fef2090b37ff93c2ad9deca474233ffa4450ef403d19c768a563",
     "characters": 104,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
+    "file": "20261121-forensic-extended/16-location-uncertainty.svg",
+    "source_sha256": "ee7defd5ba1954b05d3db6c623c2fc33668beed54e22c4fd804a5e4ecde838a3",
+    "result_sha256": "b1fa8feebf7eb8d5761d266be46eba5c48bb2a873bd5cac85f13c36221246f54",
+    "characters": 101,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-forensic-extended/17-toxicology-matrices.svg",
+    "source_sha256": "e311ef1540b1a1df950dec83a8619749f4e629c670c95379abc2996ab1581de8",
+    "result_sha256": "be2e2264091112ca192e4eb6da11c0c0986ee38298857dba68796d08648c8b0e",
+    "characters": 130,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
     "file": "20261121-forensic-extended/18-footsteps-acoustics.svg",
-    "source_sha256": "3eafbac3e04ce503c29b4bf76e9c155c8eba1a66670615b9769eab68bbd37e41",
-    "result_sha256": "4fd1f66372c630596688809d8f45b3e0c627a9781e52426aad78e1ebf60bfe3e",
-    "characters": 103,
+    "source_sha256": "21e05db1c752bd51f636e7f51c2fcaa6acdbc58c93c8830bb65d1de5d1453073",
+    "result_sha256": "98a630ee97959c2c6c0960606bab7f05078054945b64a2d554278d56ada5de31",
+    "characters": 105,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -638,9 +638,9 @@
   },
   {
     "file": "20261121-forensic-final/05-bruise.svg",
-    "source_sha256": "13083199dbf040a016f993deb25965e443683677895af803b9ca856509fb9518",
-    "result_sha256": "c2349ecfd8502553cd163b99b6adc7815b1b1d6227414b12cc5b3f2ff8c5ee66",
-    "characters": 69,
+    "source_sha256": "99edeebb94100092f2d143629d434668b4062694639a1374deae9d37020fc12f",
+    "result_sha256": "6c44af2d12e6ccd05cadaa2560aaa98c2fb510d79a9e56e76834924ab4499858",
+    "characters": 370,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -659,9 +659,9 @@
   },
   {
     "file": "20261121-forensic-final/08-scavenging.svg",
-    "source_sha256": "d135bc7909a9c7e05e67c132c86c8ced77bff9372f51ed9ee3333c24cf4c580b",
-    "result_sha256": "80f62634347de5bb78bda3f4ccdf2f91fc1c2fd449e4b4f570dad057a40ee3e5",
-    "characters": 73,
+    "source_sha256": "42327986a7b8ea3c28a4eea3945418277d626004b6cfb130242c456fe78d73cd",
+    "result_sha256": "0f63a494639953c533baed18e9d4cc31e27f00a9a5de8fa33641b5d51d9fa539",
+    "characters": 96,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -673,9 +673,9 @@
   },
   {
     "file": "20261121-forensic-final/10-altitude-pressure.svg",
-    "source_sha256": "4ea37494019ec4555430193ec5024803f68e41b7698f4eafefbb838ee5b8b731",
-    "result_sha256": "1776ca2d2cfdead8bc9ddd279d04a15711ec2c3542b997f2ecafa85965ead6a0",
-    "characters": 78,
+    "source_sha256": "f4e4d829469c4b0c94b3f3d4d0fbe4a62f0d0078756e494f8f6b23c5f6611189",
+    "result_sha256": "49a49e8025c8c4a28ef1b8f5f040d48c58d51abe452844535d5718e4c56157f5",
+    "characters": 278,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -687,16 +687,16 @@
   },
   {
     "file": "20261121-forensic-final/12-head-fluid.svg",
-    "source_sha256": "acca0a6d995f80e514fbdb333898fe22759be0cb7d22f8db109ced9c7113ef59",
-    "result_sha256": "c86f8322c7c2aacc1eccf400f8d3d5f7b89e28a95b6ad86eac0094ab41f7e0de",
-    "characters": 81,
+    "source_sha256": "f44432e2fa57cf2c10cf097a4aa3d34a9f93022e71ce5153344aa2d83e7be0f2",
+    "result_sha256": "fb32d3d5a544647ce3c1301b2f46652fc1393780ad5e91f41fd34e4e460e878b",
+    "characters": 301,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-final/13-commotio.svg",
-    "source_sha256": "9215da058c18d11676367713f17b9c89bfd66d5df35fc17906eb0290e9e5699b",
-    "result_sha256": "58e2acf90dbdc952708d1f50dad93af216747196b5c4d1bcecaefc46f81a2a3e",
-    "characters": 86,
+    "source_sha256": "ef1342da91ad99325f478604a47c73f6dff9a45918b750eaed83089ab7f0c517",
+    "result_sha256": "9f53cffa9f4e6b59255c4444c36568f778934a4f2f0044421ae970cb09168733",
+    "characters": 130,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -715,9 +715,9 @@
   },
   {
     "file": "20261121-forensic-final/16-position.svg",
-    "source_sha256": "df1874e37bb8f36d7c05f8e58c812eebba30d645ccf4c0b812d076c511f1217b",
-    "result_sha256": "a101892042f5ce2541be3a8d040b8b17168d0eae8f310839e7c68ee4c18e8b51",
-    "characters": 81,
+    "source_sha256": "74f6ab783871603ca854f75243d843e23c4bec39916539157a3ebdbe46b02660",
+    "result_sha256": "8dbda0ac038b60798d9d70b4474d165f1d7fb68f0c003e7d9a9387b74c457986",
+    "characters": 90,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -729,16 +729,16 @@
   },
   {
     "file": "20261121-forensic-final/18-pancreas.svg",
-    "source_sha256": "42b6fcc32480ea5dcbee72da07a02fed57110be6051eebf31931e2f2afa22358",
-    "result_sha256": "e966c4e1ff93ad710ffbbdda6e4ebb74772c65b7214d422aa802c09795930bcf",
-    "characters": 79,
+    "source_sha256": "2721ef10df6409032ce8d38bc02a42e84720f7cce3ba9d2092c58f94e7f78cf9",
+    "result_sha256": "d4a25b87e047f950cb1824a1b033d8be2ff8a7b8bb82a453fe642aede0e81f6f",
+    "characters": 273,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-final/19-calcium-blockers.svg",
-    "source_sha256": "bfdb41c10bbf5888c44dfa234b1d00316a896e55ac09c2f958beeb763611da6b",
-    "result_sha256": "5b528fde031eaed64d520ea5cfba710a4802edc946c153f1d61681c418001d4a",
-    "characters": 81,
+    "source_sha256": "66fdd1235efe68a0d09fb5dd1a6b65438733a3a8968ca3b641ac129c68502314",
+    "result_sha256": "87761fdee5d2c251218d87904a9705492bb3e568187eccb3837c7eff14f3fa40",
+    "characters": 112,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -750,37 +750,37 @@
   },
   {
     "file": "20261121-forensic-final/21-rodenticide.svg",
-    "source_sha256": "06e21f97fd8ea03f602a9952d5bb417e46c931c1566a067f35e59cf369ca501b",
-    "result_sha256": "9b0362b50811ddd49b81eaca2fce019bc0098d451b2e1adc97a261b3bea35071",
-    "characters": 89,
+    "source_sha256": "15cca353a1f02c9bea72f219d2b2c8ef41018f3e8a1837442e73b91fd39fff73",
+    "result_sha256": "2c62df2cb5d60c0620fb83d54e479f9e6057c34f6449c10102e34e365e154c58",
+    "characters": 125,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-final/22-stimulant.svg",
-    "source_sha256": "a3b6ab567c93bd8f7c30d5b87a47eb6f6a66c8ed73ebfae32c8f551f44eca491",
-    "result_sha256": "0fa13cdd87a39fb02de9e9f0a73f30578bac6a7de3751de74535f62524386c20",
-    "characters": 95,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-final/23-saliva.svg",
-    "source_sha256": "a9c35341aad84c78434a22fc2ab2a763a03cfccc404663125907a9ea3bb5eead",
-    "result_sha256": "eea97bfa279e5b6721e1cdd28a36ef2378ef278b741ffa0c58212deb9a20bf6f",
+    "source_sha256": "d5128fee2d88f5af53ed89a707663549ded60acc871f0acdec3ec6df06d8d0f2",
+    "result_sha256": "fde0cb18f0b70e2259a00be0ba7a09062f9f278aacab9ba306d4466848e2bb03",
     "characters": 84,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
+    "file": "20261121-forensic-final/23-saliva.svg",
+    "source_sha256": "8ba1be39857409e61aaa22fd02d595c14fa70943baf60c62f7242a908fbc7d41",
+    "result_sha256": "e837b240137b54178450b6190cb6c951877f24a5cca96cd3ff75e560033ab57c",
+    "characters": 271,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
     "file": "20261121-forensic-final/24-parentage.svg",
-    "source_sha256": "9473d0e4dae65eb708d0bb7a70586d729c0d4aba1503523a55f3642c5ae06486",
-    "result_sha256": "2ab07ca6823ed5247cc602172db5cd5b4ac04154d25306eb347a6a19d5ee3670",
-    "characters": 96,
+    "source_sha256": "e5bc6b6bcb542c7af4513a161e992dadce7503d435d3570c6afca29ae6fe7c78",
+    "result_sha256": "bad13b6146676ab5dc1d0a4be6e3acfbab53c63e64a2de194c6787bc50ea49aa",
+    "characters": 321,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-final/25-skeletal-age.svg",
-    "source_sha256": "530e370fc1f23f901fb50f96a679f916efa1f3caa185949629b239f1fad17529",
-    "result_sha256": "9467dd18234b6fe802b0b257cca93ef9e98a87a7a17ad54042edf8bba304a87f",
-    "characters": 79,
+    "source_sha256": "dba228d1972a3fa21c069f59e07c03c909df4a63e48ab83d8987afb45e9e465a",
+    "result_sha256": "338b02c197ef6adc9e0ab12f7263926d2bc7ceed815ca09cf55f4003e9237100",
+    "characters": 358,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -799,9 +799,9 @@
   },
   {
     "file": "20261121-forensic-final/28-tape.svg",
-    "source_sha256": "5aeac1bfcbf3797c6371f2e92b6356468273accc1ccd4bdd2d4e510ce8831f02",
-    "result_sha256": "418f298f92ef446edab4b9d3899b27c76370f446c08996ab58074b86a174e035",
-    "characters": 83,
+    "source_sha256": "667d5b780732723d9463b0056e39ce37234254054b0698b0ab94934fedec0abc",
+    "result_sha256": "212b652fd25624732630cb305944bfc534e0ce9dc531ee44079b771e5d788ade",
+    "characters": 99,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -813,9 +813,9 @@
   },
   {
     "file": "20261121-forensic-final/30-insect-delay.svg",
-    "source_sha256": "a0a93ec680d7e82e2d9032ae401d9179ae9a558268eed9395b95fe878e3bfc8b",
-    "result_sha256": "c693533a35d0d5ab6c7176f266e21d30217b71a7e6edb2d295d43c48c54d6ea1",
-    "characters": 94,
+    "source_sha256": "3607533776fdcd95c2d57160f1fa45bd72bdbb98ee8e72e66c03410717e72815",
+    "result_sha256": "b5ea8be7c8d0d376f9fdc80f42b44123361b7cdfe77d959b28939c05d4ab423d",
+    "characters": 93,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -834,37 +834,37 @@
   },
   {
     "file": "20261121-forensic-next/02-neck.svg",
-    "source_sha256": "d83a94ce8095f1fbabafdab7261af8f1ba927c694064657fd0bba0ebc3055ad7",
-    "result_sha256": "cf183fbb49840d0631afc51b3f2329b6512cefa8fe10b2e862840334afff0273",
-    "characters": 87,
+    "source_sha256": "fd7022092b7665414b78f2af7ecf028348366eabb10928206e4d5989cfd76bfe",
+    "result_sha256": "1de7305d3d8edc77019b5cf0a2c9271a5fc2bdebf1baa989f787223df02f90f6",
+    "characters": 102,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/03-clot.svg",
-    "source_sha256": "e3b51a54e2e58c8ef6443dac9740965f3b77d4cfebc7bfd82b59e32e6f8abc7e",
-    "result_sha256": "6e92014d5094978048cd27585ad2517c1c72e9b47d9197280217403c5bfd77f8",
-    "characters": 96,
+    "source_sha256": "d2f7a03c39477fe2b2690e32f3463f5d4d2fa1c2b653108b3dbb839a629d65aa",
+    "result_sha256": "aa86b0e6fc9b254813e7b8659cc8c84cea4cdc6c32403ffc333d5ff65ad1a382",
+    "characters": 121,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/04-blunt.svg",
-    "source_sha256": "2177de80cacad50c21356575f8878379a48c383237cd46c3a9ed85e49963b765",
-    "result_sha256": "0ef4b345f9514132cc60952b74d6cf417e25c84d41e722a4af19a231c99727b8",
-    "characters": 80,
+    "source_sha256": "ed718e12e0350046a8a6920a6977c892277921a308b07e9d9fb41dcceccd2293",
+    "result_sha256": "255d5aa1c94b52137b38e9b6bc9daa41139a59578d8ee02263ed62e43d78ccfa",
+    "characters": 151,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/05-sharp.svg",
-    "source_sha256": "90a55672ce404dd51361cbc82c895ccf9ec6d013a8015765cd7b632f9500eea2",
-    "result_sha256": "ff77ddb2acd9106efdbce37fd3e89cf8eaa45c506a24f732fb083fba0b69a170",
-    "characters": 76,
+    "source_sha256": "362ea0ae5124a75df74b99fc5129b1306c2bb08f78e9f45923bdba927d5520a3",
+    "result_sha256": "4220fb61613ee0ead25bd50494dd958588c1c7290d6eae2f7b93eb180be454e5",
+    "characters": 141,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/06-burn.svg",
-    "source_sha256": "ebb766e1675040707a91a8ca19572995b51f0b2cbe5227d475ac45f44b65bffb",
-    "result_sha256": "1bd7f236a06467e524f5ce3141b3cb132edfac9b41ed53927aac847f46401275",
-    "characters": 83,
+    "source_sha256": "ff9bc1d6d478619407f11148bbab8d1ce2d17c3694496bca1e0fb579fcda459b",
+    "result_sha256": "5e425c88c155bd8b006d6de9d5197189d6bf1f49b0627c5a7d7d1ca842ac4895",
+    "characters": 348,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -876,9 +876,9 @@
   },
   {
     "file": "20261121-forensic-next/08-crush.svg",
-    "source_sha256": "4302e67df065554cdfb2856fef4885626730d116612fbbf886b0084c11faf010",
-    "result_sha256": "f8cd1029b88f9315bf5080abd30ab20430c86bf744d52ffedd9bcfdaca559b18",
-    "characters": 83,
+    "source_sha256": "7dc5a276f6039ba41c8afe5199fa78da8a33b80a984438198cb863d38a7ffb02",
+    "result_sha256": "b2ed337297ba56daeb7d412188230488a191f8d0401bdf27055a5ecc92072324",
+    "characters": 82,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -890,44 +890,44 @@
   },
   {
     "file": "20261121-forensic-next/10-pneumothorax.svg",
-    "source_sha256": "b4e5961308df0058294a3dc73dc67f756891d16f987e2bb1804d1fcbedac0981",
-    "result_sha256": "37604d8d2a5e160002d1a3fe151754eb7d622bc1f29e649fccda957afde2dc62",
-    "characters": 76,
+    "source_sha256": "d62c43c3345e363437a32e020fbf899562bbdad75094a6e262bf207afa28f9a1",
+    "result_sha256": "56ff517f318dab93dbdd1966b6bf2e42cd56113dd709c9d975b6afd3c9d408af",
+    "characters": 92,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/11-limb-ischemia.svg",
-    "source_sha256": "be0e2a83c1b47fa904bacf0a41a51ae8bd4531971eb2195bdac1f48a6db5f7ab",
-    "result_sha256": "174878e8b671f8c4ed16392228375eb70d580f554f8ce52a9dc062cab3fb73bc",
-    "characters": 96,
+    "source_sha256": "202099dc8fc3023b933575b76b428a15b1a5a3e11a38e8cc75dc3c1c1659433a",
+    "result_sha256": "1c3e238676a1f44322c0ca1819fab63872f740bdb2bf3f151e05677e72ee491a",
+    "characters": 95,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/12-pressure-injection.svg",
-    "source_sha256": "6928414a0aed1f5fb0efd3fd858167f9a206ac1f80d6b522023cb240d9a83c40",
-    "result_sha256": "9cf752636648668d6f97ea453b4f7b52ae563256924cb37699473bcc10f82bc4",
-    "characters": 85,
+    "source_sha256": "81bbde511eff88a8e72204e7bf9def005500736469475962e3887d2aef5bea71",
+    "result_sha256": "3c3ea196aa2120c96307b00d1ecd82dff25e819962b88ccc9fe9134bff7ab98d",
+    "characters": 102,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/13-ketoacidosis.svg",
-    "source_sha256": "97b6a5ba6604ec1e5e4e4b9288a59067ea0a0012624caca5a940d001014bb4ca",
-    "result_sha256": "0c1ba35deb0fa54bec26275c693e6d1c2847378913ff3a01ed1dcc364bd5901b",
-    "characters": 80,
+    "source_sha256": "47203ceb912ed9401d0197b64b4a4935d9d8d389739734fa05cdbb8ca0a1f194",
+    "result_sha256": "27282b70298105aaf3a21e9c1bff96b2c01f576ff562488b62e9aba4089bf482",
+    "characters": 337,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/14-asthma.svg",
-    "source_sha256": "029b692cef4fa7730dbdf5dc86cf6668d0a0a1a5a719cd3b873e71d248c27e12",
-    "result_sha256": "0806340d424067f427ec4ebadbf32c72171f64441b754ae003c6c7ef5a41a084",
-    "characters": 99,
+    "source_sha256": "d10ca26c2bc147d805d7b49b6e06c8d51fb3dbec3190ad135c8c44feab40f6bc",
+    "result_sha256": "12df7d0a0f346b2720a6f8001c76bb8d7c2b4735824b6311e77a2aa0e1c48a0a",
+    "characters": 334,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/15-altitude.svg",
-    "source_sha256": "2b7159dd7b4ec2076c4d61f514b9b48c734b9b7c1fd39ed4190f59c82c0c742f",
-    "result_sha256": "03e00035d4b074d8ac382f35c5e93503cd25bd608db59e4966bdba7f9bea5a4c",
-    "characters": 82,
+    "source_sha256": "6b3522e1df03a8da39f8a15aef9a912c32be62a0cd1c2d5988fd024d1da8aedf",
+    "result_sha256": "28548098f88852a66d4b515e73f27b437812f19bc9ea298ec2095b9c7d8bf4d2",
+    "characters": 323,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -939,58 +939,58 @@
   },
   {
     "file": "20261121-forensic-next/17-coronary.svg",
-    "source_sha256": "544933d2049df22bb0f625249376e5666206edaba4954665415c477ff3cf7ba4",
-    "result_sha256": "700f2f43c4c074323d4e1f4afc2f05918bbfce59a0db7e7a25ec35c33ebf4710",
-    "characters": 78,
+    "source_sha256": "9c8b4b5f92025aeb1a0e1d584dd089719c8eea24250fd3f2107cbd1beb4a15ec",
+    "result_sha256": "5575fb509e2aca4f22b32dfd853f4ebc4ccc1cfb41812de1d723d2920efb2eb4",
+    "characters": 160,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/18-aortic.svg",
-    "source_sha256": "4257b92cdab4159e1c2a7ed52473b1be31b7d361e067b361c2105bbe085cf094",
-    "result_sha256": "383bcc845e9789c02e5b70a0b2d478405fd144dfb3a7fa08e50e8c3cff69434c",
-    "characters": 84,
+    "source_sha256": "2d6b85cb5387cdf67bbc0b2d18a4da2ad731297e5eb5dac61df302e71a677269",
+    "result_sha256": "027536192ad27dff10e1d4eb9fd4db39ce2e97cdddf2cd5fde51ac2e23c3f6a6",
+    "characters": 244,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/19-gi-bleeding.svg",
-    "source_sha256": "cde737dda593f808eb4be703c8fa48e57e8881f4cc37dfeddc620ab1fed63260",
-    "result_sha256": "1e124f5ada1a150ff52f66b431077b1607d767ef3bf5bb9241fd0c4c70c2f583",
-    "characters": 70,
+    "source_sha256": "f43ba7fdb317585b523ec45cbbcb533470f526c1f62f8ae55f2a78b54242f16e",
+    "result_sha256": "29c47180258b61eb56d27bd5cedf1fa76319fd2e4a2d2f3a27f84fe41add3a38",
+    "characters": 83,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/20-concussion.svg",
-    "source_sha256": "bac50f24a878576e6309e0120d8a797493e8f9339bcf1e65488d3db9c5c0b505",
-    "result_sha256": "417557a4481b0aa7b2684c3f6a3f9c98a25811b4a9e1d7f78a3c138c4bd4922e",
-    "characters": 91,
+    "source_sha256": "36c3b219cc46d3e0d1ed2e5f0e04f4f8555c13664dfea51fd23653d10e13207c",
+    "result_sha256": "b5a195ddc749edcc4374a6f76c726d61f4a6ac390c942f12e1c5352534d82158",
+    "characters": 321,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/21-rash.svg",
-    "source_sha256": "2f34068e928e9cd290754ab7f372a8c57e6d7a7de50038a1328de964801a82fa",
-    "result_sha256": "bb779bdd827acc4e0b5e2f25ffc53a7da4398c70db6e7ea630c5edfe65030fc6",
-    "characters": 96,
+    "source_sha256": "3555ff266bb877cefde93234cc7b68093190d27c5c88fec5404d4d8605079c95",
+    "result_sha256": "31c7d66f8c5a8772272a3958e3947febb1f70b1e2ec46e91e10cefa481a53f92",
+    "characters": 338,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/22-necrotizing.svg",
-    "source_sha256": "a2aab9bb2d3048ac5a632c2323d670a7496274f7a321ba7b05c5b393a1018077",
-    "result_sha256": "47b1a815febd896477302050fe6057be60a25ed03613d4f960b760fc0b7b70bb",
-    "characters": 82,
+    "source_sha256": "b08fa07f8e5749bf2f23231387eb191649ca36bc650ff073617bfdac18ef9fbd",
+    "result_sha256": "e9bea71566b201a0c445cada142f71b09713d22fa744e0d37701f915c5737502",
+    "characters": 94,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/23-jaw.svg",
-    "source_sha256": "1ee2255fec4c60f9e83464be20d06321890933a9ae9e627382eea29d401064c6",
-    "result_sha256": "24e580666a0c6cabb2a1a37ddd55d3429b2b60ee1a1d1cc7425b34cd93d8d391",
-    "characters": 75,
+    "source_sha256": "76a01c71bf7ac0a46d3062c167644a7bbcd1ee643d1193fb0d188be18670c293",
+    "result_sha256": "660fb8a0d841bf9b6eed4b002eb252c66dde7d1bba05783f37ff27a2d169e72d",
+    "characters": 86,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/24-bog.svg",
-    "source_sha256": "974f4a98caf31ee6c90a51e405b2dac574398069404f79e7193c3eda0fa6a55a",
-    "result_sha256": "2d062469708909f02f8467343dffdfddda69b3fb3cc767cf30147ff702077f69",
-    "characters": 77,
+    "source_sha256": "445d77914f29cbff52dffdcd96da8f37ac2f1dad0d4c840621eae305601b2c7b",
+    "result_sha256": "58d65dfd02ae768a042275f284cde4ca20d13530ec52e7b30c75c698a7aeb54c",
+    "characters": 95,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1002,9 +1002,9 @@
   },
   {
     "file": "20261121-forensic-next/26-photography.svg",
-    "source_sha256": "9563b903b77df88c71fd2b68a31064e4a12a5fc4494267667cebb2560b107754",
-    "result_sha256": "4262159c7949df2e50c64a3cbe5cded6fc489c4565b701eeb4e467c22e7c9618",
-    "characters": 72,
+    "source_sha256": "f3aa05deb52e05a6ee17ccd47bc11b8b713bdd45dcdecc67090d014eb8ae292c",
+    "result_sha256": "716bfa4fa30b8c7ecc2c5e711bb632cde513fcb3f8dd42d4fe7107cb247e6ad7",
+    "characters": 105,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1023,9 +1023,9 @@
   },
   {
     "file": "20261121-forensic-next/29-ethanol.svg",
-    "source_sha256": "b651d3efac607401a4297ad555980f2ee414ca5d2e3bb41f073dbb74e092d8ee",
-    "result_sha256": "9dcbda4954d0906d1f43b5c98799ce14de36d2f19d2dd2611aec68d1a3b446e3",
-    "characters": 93,
+    "source_sha256": "99233dfe4fd10a61fb578a82fdaaa26c578451db417cb29106100471a11a97b7",
+    "result_sha256": "c89694f4ffddb74268c3e0e0c2a9f6a9771fc0d1a99f4f688be091e0a53c00ce",
+    "characters": 194,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1037,58 +1037,58 @@
   },
   {
     "file": "20261121-forensic-next/31-digoxin.svg",
-    "source_sha256": "dda3fcc6221ea6e7d4aa32a749d3fa7562b9643dc8f817799976373bed9d6db2",
-    "result_sha256": "b4d6b2bf6953a6f11cbf11444c46df669c8e0de0a48c7aa22e882b69c9737f09",
-    "characters": 85,
+    "source_sha256": "c49c87b26739ab672758b8751e11ff7d5d4c682080dc035055f84e0d8295f555",
+    "result_sha256": "fbc0f6a45a51fe55e03326b4ecca41f18ef00c9d61ad25b442b2d7fd8ae2b0f8",
+    "characters": 110,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/32-withdrawal.svg",
-    "source_sha256": "b8ace1b020173f0c30af11c1980cd41da989c0bca6d841eeba8cb7b459703f7f",
-    "result_sha256": "2c57efff2c28845a7a899123c4dbed47fa5074597c7ee34fbe59b521fd5eb515",
-    "characters": 73,
+    "source_sha256": "2728d7fe512ea8bc0b53ec7abb81f6b397bce544efdd1acc2c79911647b734c3",
+    "result_sha256": "f71327e966256b92b58167e7c1db8bb9ce7d63b79d3b4d8526f0f5a9e25fe98b",
+    "characters": 283,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/33-nms.svg",
-    "source_sha256": "81d38a16c5283783732c62322e11e82a25cb3ea0d7604367560a1f250327bc72",
-    "result_sha256": "8282cf23df9c1495820c52d2e2a3e51e1d1b0fe26ed57ba8c74af538d1fbe1c7",
-    "characters": 79,
+    "source_sha256": "00f51c8d78f08d15e3aea739f22b95281760e7896fb424d4c2199dac151bf69b",
+    "result_sha256": "4e58fd6e47e61b17873de60b66e7829b40a74b8df539803bda7283f55f1f221d",
+    "characters": 100,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/34-spiking.svg",
-    "source_sha256": "b4377d09acd4c0287d5b2b4986282b4e67502853e34bd47f61e0c3282b08d358",
-    "result_sha256": "226136acc047a7ad8344ded0a4ccefef0e3b5d8dc74616fdd545a4ab745494d3",
-    "characters": 78,
+    "source_sha256": "8f5f16db9aa62f49cd4302fb0b7e9153d736da04938527a1fcd490f4da9de31d",
+    "result_sha256": "7c53a855a17900142a9bcef7d58ce8f2d29f3414fa1f950d3132d3a7686b4019",
+    "characters": 94,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-next/35-clothes.svg",
-    "source_sha256": "093032422d0abe3855a31e1131b15fcc249a967322824fbce6eb1422e0f4ad04",
-    "result_sha256": "426b4e947646746d7c26239ced8584df4035e7b46567f083ab71de95b4b2f66c",
-    "characters": 74,
+    "source_sha256": "0414645d9091d80e67f3ef96f632ed29a4022cbe3ea428bd8cde163248a03ab2",
+    "result_sha256": "b7fc8418ef63682789fab167313fa53074420b5d87f3da96ef2d6ae0ed0f586e",
+    "characters": 306,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/04-water-skin.svg",
-    "source_sha256": "3ff6c7e1db25c3aa6afd16bb8202c96f43d6b4245e3219de743a916206204eed",
-    "result_sha256": "4ba34a728cc3b8321199e0840fe4606a3a92a0b5b173dd24357f8e60c12a3ced",
-    "characters": 77,
+    "source_sha256": "6c5f2bc4c44bbbbd5ddbc903fcf3407b869271f1bae44b349824df62c4037925",
+    "result_sha256": "1a1281334efe8a1af284ec25b341d107e5d69b3657428f0908843782cb05ce5b",
+    "characters": 88,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/06-cpr-chest.svg",
-    "source_sha256": "4e3f3f6439cd05ca507f7d34bab703a54fcfe88aa71c209dea2a50f859fea77b",
-    "result_sha256": "d4499b38d30b068f463b6e116a5f15c073df984bacf27f90bc463535a70f0798",
-    "characters": 84,
+    "source_sha256": "a1c4212e0ae16995e2f08b25b21c156dde763a45df425fc79919d4314812ae46",
+    "result_sha256": "0326f52dfa8f94b5ecb8a5fa8a8ab453113dc20a5ef3605882aff1d6d1fc0362",
+    "characters": 331,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/09-shock.svg",
-    "source_sha256": "b840b39103f3eefdc59a92a0e5c38f7180112d090beb8541eeb60a2f2fd62d30",
-    "result_sha256": "9ead5a385f4a42e7db7588c4fad12cd88fa221d8f0fc0a4f6d08e137a55c6eee",
-    "characters": 98,
+    "source_sha256": "0849fe034f1eeb55ee834706ee036c08fec400e01205be7fded68b51806cbaea",
+    "result_sha256": "b0d1ef4809b966cf88cd961b81cb74244ed5a7e961bb4a656c6d54d717290df0",
+    "characters": 132,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1100,30 +1100,30 @@
   },
   {
     "file": "20261121-forensic-refined/11-mummification.svg",
-    "source_sha256": "57cba37ceecfd88bb7cfd2e9c17aa20c3a6bad32b48a02531394598e055e4c20",
-    "result_sha256": "cab0eecfdc6f735694257d4fe1fa8a88e8f4978b6efe70a4994f61b1d4b58429",
-    "characters": 83,
+    "source_sha256": "61286da1368142610a34442c9511cc14f06803cc9e83995d4002230e925be3b2",
+    "result_sha256": "d7ac3333ae073707c84db79f2c5d577120f8afae6a0f93ca87263f53bf44006f",
+    "characters": 79,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/12-inflammation.svg",
-    "source_sha256": "13f277fdf233d9df84406fdff239b5767b1e69fa72eb25063a34a930607987c3",
-    "result_sha256": "49ed7c83a5f7f71843320ba7db816fff58967aab11305e2437dde6d791c32e1f",
-    "characters": 80,
+    "source_sha256": "8e6df02609a9abd58c120c93e6be7a81cb1238b4534f46c5938ef2a8afb69be5",
+    "result_sha256": "dc6de29773655ae20a33d1f72b687ffebcebae92735e67dd7edef6ff89fa306d",
+    "characters": 283,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/13-scene-protection.svg",
-    "source_sha256": "ec21ed9c5df0666edb560a2776f8a32b8814520cac11e3f0326d42edbf75587f",
-    "result_sha256": "8e9347d22bfa4edc5921dc951083cb0268fdfeca2f9bd8e8ca37adb5196dc432",
-    "characters": 87,
+    "source_sha256": "ccc5edefa5db00b4a95552bc8df87c1e301de87be8c381f1ff1759903e7d123c",
+    "result_sha256": "01b052484b080e61578243327fc7830f6e6be9762e1f66d62981b7b60c125051",
+    "characters": 140,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/14-confined-space.svg",
-    "source_sha256": "dcda3cbd70ae4d40fcff3d4fe071fe08525c7518f8b6996745de6e78ea19d7dd",
-    "result_sha256": "c59999b903ae86c71062a3f4e3c837926f588a1dbef38849ebe21314ecd55826",
-    "characters": 69,
+    "source_sha256": "7c8ff0c02d0b7a56fa3f6ea2b5666579f82d35c5cd0d3e8180e86de38d4233e3",
+    "result_sha256": "26bc7a322bbfd82f82e18a556a61c1f510c0cd01c43766022db96102758e8574",
+    "characters": 123,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1135,58 +1135,58 @@
   },
   {
     "file": "20261121-forensic-refined/16-soil-compare.svg",
-    "source_sha256": "2cca86196c3716878c465577894aee2b43fe2f8f95eedd53f58dff99d683552b",
-    "result_sha256": "a180d5c976193394c2b46e65e98ab810c3191d27909934c473a412c890714f24",
-    "characters": 90,
+    "source_sha256": "da3d550eeb46f1375c6db60c9da0633142991c61e5f1d3ea0d387e5e096e0653",
+    "result_sha256": "768e1e3296e6664af0d5f2ceb52594b8f07d36426a4101c0568f571a570608db",
+    "characters": 100,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/17-pollen.svg",
-    "source_sha256": "43264953183f610297260d36b0829a1edcf4db95d6e6a530ad88b1e53cea815a",
-    "result_sha256": "222d17134aee365d91a52566bd3b3389079d6b4a3a10a0acc379795e9cf32744",
-    "characters": 84,
+    "source_sha256": "bbec641a35e0ffbfe85dc452741ca8128599c89937b0d754e09709e5750a91d9",
+    "result_sha256": "ca838161db6240ee63d55efba2631e58660f9bc76d0a02b7c6ceba4ef80b0974",
+    "characters": 331,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/18-dna-controls.svg",
-    "source_sha256": "8560241f4803050b71f6c3923625ee529e668e71b1c3f449a572dcc91d0d3475",
-    "result_sha256": "811d2337ee837beab1dcf52a8561ae215348c67da9fdc02096c03e304bae8cc8",
-    "characters": 93,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-refined/19-fibres.svg",
-    "source_sha256": "bf97d90c5bbe44bd903ffbd675e2a2bc8284e7100f1ec946f4dbaac973c6cbd9",
-    "result_sha256": "0ba6940332752b5f98deb9aa88a6b7445a231a1f8fbaf2cc7277f6a30ecf0f06",
-    "characters": 85,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-refined/20-tire-measure.svg",
-    "source_sha256": "eb74e70afbab004dbe3c9ad058063f05e03a2569e7692d20d1d362b437412e68",
-    "result_sha256": "1afdd500be7c40434e0cad838ad02fa1406c8e91d7fd2aad59e31287fadc33a0",
-    "characters": 74,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-forensic-refined/22-serotonin.svg",
-    "source_sha256": "53a97abb16dc805cd7de447d6569ad552862a3efccb8307f60e51c9132beb0b5",
-    "result_sha256": "292a923fa494f0fca4bba3b881681ad242db6cac80455f7a821bd853274f09b3",
+    "source_sha256": "75acb507f5dfea254ea618aec144c58792010cd472bd07d7563e03dda390b4ac",
+    "result_sha256": "2151c453d525a0965136049abec3c735441a45efa5c7afb37885f9fd43b2692c",
     "characters": 83,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
+    "file": "20261121-forensic-refined/19-fibres.svg",
+    "source_sha256": "7ed8df113bcc38125d4aedf364732fd1a396bdb5e6069c94fd9ff4c71046c304",
+    "result_sha256": "95fe1260ed5a518d5c5614e68fa5bfdf428680fa184820ab7e8e45f3829c1922",
+    "characters": 359,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-forensic-refined/20-tire-measure.svg",
+    "source_sha256": "2f8ac1f4718f5402331c1fa9b1c6e117fbf23bbc8e9150ad53fb9b8f1623aa42",
+    "result_sha256": "05ecb9bd42ce3ccafe4694aef354296917db06975c3b84ddda8df5d7c9384df5",
+    "characters": 86,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-forensic-refined/22-serotonin.svg",
+    "source_sha256": "1cf7c78ab58b6759d2c4394ac89a34d714d32a84feb0a53b99aeda53921b226c",
+    "result_sha256": "4e757446a1f8d8999bd80918c5c8249b32af4236b4fd103cf794edf4ba78022f",
+    "characters": 94,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
     "file": "20261121-forensic-refined/23-thallium.svg",
-    "source_sha256": "62782599fe60c9568ff86550a16910ab084a5db078bd5f25497a666c7f5cfe6f",
-    "result_sha256": "4156d76f07f09580a2604ad10b9c18e76ca59e2223c7a36f9d80858a12a2d0b8",
-    "characters": 76,
+    "source_sha256": "f0a3c20a1971d3b77816b89567243ae91ab4115c975dceaa51954aaf0ada36f6",
+    "result_sha256": "77b1d3c6cc6c65f6f97b14e2095361d037c1cdb46dfe72b3f9035b1b386bd1d5",
+    "characters": 87,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-refined/24-wound-infection.svg",
-    "source_sha256": "dc60a9a8f5326199f2201bd2ccf9d8afe5c5dfe054c54d677210ffc730d59bca",
-    "result_sha256": "555813203c200e647785b18b04ed398c33dcf0f855b8253891d56f1e231f7da5",
-    "characters": 92,
+    "source_sha256": "8bb36d18650a05693f8d7dca2f46bd6bc4d79119b4e8731e65112d7f52a31d58",
+    "result_sha256": "1db8c0c5d5d5489aa70c50b0cf04d32de33a04c902cf9365e9284a6607eaa40d",
+    "characters": 93,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1198,30 +1198,30 @@
   },
   {
     "file": "20261121-forensic-rich/02-lividity-and-bruise.svg",
-    "source_sha256": "cfe91cef89ca43c2ec817233a345356dbdffa7bd5c2f09d6ee9c9e543e56f1f4",
-    "result_sha256": "68fb48a385306a9a56fd26004361ff88dfd45ad62e6d2b9464316567480fa23a",
-    "characters": 135,
+    "source_sha256": "7fce0249e91bf29185595160b6a69cf5dca257174d7c6d2a453b58750371862b",
+    "result_sha256": "47a2adcd8be67fd959c0ca594a9be8ec129bd8611810a64adc53441dd7c36643",
+    "characters": 88,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/03-decomposition.svg",
-    "source_sha256": "3ee12a0eaff373b3f494100bd747bfa4953e3f24d8ac538fd008c9a782353893",
-    "result_sha256": "0e516011773ecea9b81369ab97d385eb0efd18fe74888bf50fbb3acf81e08ae5",
-    "characters": 120,
+    "source_sha256": "1ae722877189ae496f4a93d87fa34aaa026bec4f12ded4829688a7084611671e",
+    "result_sha256": "a9a4ce54b384f875ba3133e884640498546ad88b256eb8aa210958fc13e6245e",
+    "characters": 151,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/04-blunt-injuries.svg",
-    "source_sha256": "dad8a84b9bbd8c6e05d7723fb0394a25269cf1e4e967357f6392402ec5d49f3c",
-    "result_sha256": "61013d5c76b21fefabcb99781e3365509cac9a2b4fd4f9144938002a6525e0de",
-    "characters": 129,
+    "source_sha256": "36b1fe8f6ec5f8c4f9a8dc2b4f29e2a365575258e153e4343f02d3e630e5dbd2",
+    "result_sha256": "203b5db8ce0e9ee617609b67444c8230fc652ab08b5f50efa159718aaed1f785",
+    "characters": 320,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/05-injury-record.svg",
-    "source_sha256": "befcfdba753a1e99e162e91313289b8b55b67922cf459c3521b1f7ce1f3876f3",
-    "result_sha256": "6865a6dcea18c40ee3d8b8aac7e0b39f22a33ef95b4e9727ceedd60a09224a26",
-    "characters": 138,
+    "source_sha256": "95399e9f5a1baef7c71487b3859bce6f2db29953b528bc31a1e42011f060533e",
+    "result_sha256": "4abb16112ab3e1a87d588cf44e43721eeb61f966f6ea1533e8f57feee8ae9b3b",
+    "characters": 388,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1233,9 +1233,9 @@
   },
   {
     "file": "20261121-forensic-rich/07-custody-record.svg",
-    "source_sha256": "7cf6f9794afc79b6837205dd0c15724829b32f1b6417f10b2da396dcd475aee0",
-    "result_sha256": "7b34b65c167c7fdfcb994041476f360a419e02a46690e1f3396b5c1ed21bd29b",
-    "characters": 119,
+    "source_sha256": "2fb9d49d1dc744019407a93d3c7991daa94ad10801ab429f851d49889b0bd343",
+    "result_sha256": "3506d338411647f510cc16dc65c7a2a9d8a4309c645d2c8a68c10c3c35c99d1e",
+    "characters": 136,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1254,58 +1254,58 @@
   },
   {
     "file": "20261121-forensic-rich/10-fingerprint-rich.svg",
-    "source_sha256": "0a78a1d03dab15af8b4adcc692dfd9a29341d25df16b6eca99ed9f315e61b4cf",
-    "result_sha256": "a4aece64d57e80f3e256eac5ab1caf686a30c680c08dc259602c05cc72f1da25",
-    "characters": 118,
+    "source_sha256": "e455279f7beda3a9f93480cfd2402f0fa3f4572e3a2a3dfd8f8c392a45c1aed1",
+    "result_sha256": "dc1bed26d1fb87286ff5fc71da4198726af1915ddcb92fdf83d12c1286161bcc",
+    "characters": 104,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/11-blood-dna.svg",
-    "source_sha256": "8e1ae707d5ecaf026dd1f4c57bfb6eac777b22838cba9034b584c62e71d768b6",
-    "result_sha256": "516275a3568f5ff9373e411f7756cc6d2206999d15f29872281a6d662decfb7a",
-    "characters": 142,
+    "source_sha256": "15ddff5b0de741f1a2507b44fa25cda263be1858f9a7307e410d3a1946393245",
+    "result_sha256": "aee27afd1d08a25974bc33908b9dee05baead790764eba1c1901b4b8e57525ba",
+    "characters": 308,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/12-blood-patterns.svg",
-    "source_sha256": "cd3d38552a1a14123d074c1f56a6759a3a78f7c1ae64ff70076f7adda6375ad6",
-    "result_sha256": "7856c7f7528be2631ea056abd971a39a2be39f1e717d2b9535714fde43078be8",
-    "characters": 124,
+    "source_sha256": "cc1a48fd60a47c724e102b4a4b947197b28412a9d77657ebd0205a92f1f58d9b",
+    "result_sha256": "344a58eecda7d4825e42401a19a3aba066246922a88a04a8fd7a1fdece21cc46",
+    "characters": 130,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/13-document-compare.svg",
-    "source_sha256": "d0c4c820c9f16234c0608b1326904643657c2c8928308dfbd702441b29d4659a",
-    "result_sha256": "8e1f930cfc49c415928ba5c107d6d9523d77acf31676c62584fafbc46e38855f",
-    "characters": 133,
+    "source_sha256": "36b1ea1bf3a491133c565ee5d2dd10e34fdc492ad9a8a6d6b9c7f6e9df15db71",
+    "result_sha256": "26ec1a228d8457388b9d78d3635babc6bbc2ae3c98c4ad9c4921d9b9eeae7104",
+    "characters": 89,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-forensic-rich/14-bio-evidence.svg",
-    "source_sha256": "5a5184962242923c9abe24fe91200a50af9011b7d7f9a4440b05961d28b17625",
-    "result_sha256": "09ffa3c9a56a0bc8605fedf135e9e65ae67b81703658b5f48d303f420d0ae0e2",
-    "characters": 143,
+    "source_sha256": "24c94eee77cb034c7e8feb3f81c5039787c86fc881a0a6876499bdd815adaef7",
+    "result_sha256": "4fe06dcbf06a7d5eefc1db42d9b01795b39e35f27d7a4b57605911e2b17f612c",
+    "characters": 103,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/algal-bloom-shore.svg",
-    "source_sha256": "37527af73ad03869309a3c449891e82e71e94ac19727a8f5a2ddefbe4c297e75",
-    "result_sha256": "9b28d38784267486783340069f1010a67232fe99c51fee0b5c034c7cce53b6c8",
-    "characters": 83,
+    "source_sha256": "0a78c96b097c7eae33e76779b7f98b98c1d87e3d22cb1332721c067cae1d7d4e",
+    "result_sha256": "54f2500e567d7420ac4ff403fc3227cfb17e50273653141d51a539f57dada5d2",
+    "characters": 358,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/aliasing-sample.svg",
-    "source_sha256": "954e67de0ef595f5f08bf61fafef9436aa1e9b5974654bdc53f49827554159df",
-    "result_sha256": "4c83f5a8809d853cda04bf6065695330d0a85e48741e6019c02ca4abf376c167",
-    "characters": 73,
+    "source_sha256": "3f89eac9b7e2a46db2050a43cec4c1ef4f5c273596af2419d3557f7f529dc6bd",
+    "result_sha256": "685a91739e8bd1ccb411fdd3488de6a26d7ad8bb782eaf06d8607a3af9b6ad50",
+    "characters": 296,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/bee-swarm-shelter.svg",
-    "source_sha256": "33a7859e97a44d3efabaa74b1b3799446723999f2fd5bb7193bafe6ca77b1914",
-    "result_sha256": "b81d4c8f7c786ad63143fd8442ed90cee3ba942cb8c1f61ce4e4035b40205dec",
-    "characters": 81,
+    "source_sha256": "b205627bd83973ab83582ab9ef3308559a6968970b10e8294681d692883f030d",
+    "result_sha256": "88bc47970f3e20bc4f50d909805c5a0a0b6587726f1238452b8009df0ebab0c5",
+    "characters": 360,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1317,79 +1317,79 @@
   },
   {
     "file": "20261121-life-next/bleach-incompatible-products.svg",
-    "source_sha256": "4f3b49d9f9ab6049ef61c08c8cd763d3cb44a7eb874f96d65f9729522f5e6df0",
-    "result_sha256": "7528993eb006f9c5a639561e71d1fc7d3c3863d3000cb02567997a9fd0b9b229",
-    "characters": 77,
+    "source_sha256": "a2116a266d33f5d6724e37b130c94f28241290e01a5330d4819918e6c1b19bd1",
+    "result_sha256": "7965b89b03fb0481b773e94be670c6f6472c6a0c31e17ea39a255b9b877b2f6b",
+    "characters": 134,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/burned-root-chamber.svg",
-    "source_sha256": "e5867797b676c97821c3c9a58d3071706116a0d689acecc75f09dd2f56fc8559",
-    "result_sha256": "d3d033e1003b9d653648f5d97c94cdfd91476da6ff88a519997b3aa3442b6317",
-    "characters": 77,
+    "source_sha256": "23967ce29dad94c4d3969f1dde186e2da34bea5ad1dd3f2c93cb6667159e6cdb",
+    "result_sha256": "2e1978300e68112c9c2361832d8eca360715e7074583de359a95c239418aec66",
+    "characters": 304,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/catalyst-energy-profile.svg",
-    "source_sha256": "2c2e72354861b832d72056ba863b01e27966848849e5b55a6789c560f8aa5fcb",
-    "result_sha256": "46f9801ffe24120423030cc7b37ad5d4bd2b03fa78e753142545c5d6ab6e505f",
-    "characters": 69,
+    "source_sha256": "153bffdc9db16f432286f843b7bea006f92e4dbb4fa22bf96bd5375cf1592e7e",
+    "result_sha256": "0b8631bc675d79d8ee9d2bcdd7069bf34d4c06ac2c1f10d0aed151d260cf8277",
+    "characters": 255,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/chemical-alert-shelter.svg",
-    "source_sha256": "b8b72b42a9df12158aa4c2675c8c34f2832941f6bbb13ea693d5053191ff8512",
-    "result_sha256": "602df432f065321715f7a3e74f64b09a32b0efef86ed2f2e9c629b1b62dd5874",
-    "characters": 83,
+    "source_sha256": "fe32a619c030ff29f331f5da03d46ff26e96d09677d304a0e41ad2dc8b2ad107",
+    "result_sha256": "2b357f061881ae978a1687293e738f7c5a44fca20f492a4e941ad6115e46a3bb",
+    "characters": 373,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/downed-power-lines.svg",
-    "source_sha256": "826cca57ce8060c4b09e0181b00399ae47009bd0bffc88ea82d9e9c2a757cce1",
-    "result_sha256": "0d851c7824aaac5cc866561325f1f7790753b1349963487c700cc37598f19d62",
-    "characters": 81,
+    "source_sha256": "6ba016818ac47dc52a8b907834697cd18fc39642d1ead2e9c43edb56baf5faea",
+    "result_sha256": "1bc98e5de52bfa7edaf5dea18df07dc5d59267ef0e1db8a6a4a7fc7b5fada29c",
+    "characters": 256,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/fatigue-crack-progress.svg",
-    "source_sha256": "2c9f948cf53bbd352eb0736205f97b19e7346cb6e43f7c5ef781e5190b037cad",
-    "result_sha256": "46ae7041d1aeea808ef8c87b7cfa95417cabba0c6e402f71fe54191f330478a2",
-    "characters": 84,
+    "source_sha256": "d395334bd0c2889a7398f6e6cf91d148a993370a817fc6d9c8a4774677e19aaf",
+    "result_sha256": "7c1e7be9a5a42150a9693114c5c0d641c5f0bcffb6fbb6ec25b290db6ced1624",
+    "characters": 301,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/flood-return-home.svg",
-    "source_sha256": "97a7d848515d3e63ad1345fb1a26b04ac6cd4fb123b3dfedc4647b64ff51ddc1",
-    "result_sha256": "8a9d90c4c3b347255c405ca5ac022e4400636db60bb70a3e43ea75fc97112e2b",
-    "characters": 79,
+    "source_sha256": "92f9e55e203e02181e38d8e17fe41d03770b2ca819d1e255700531fc0759e5fb",
+    "result_sha256": "a3f040d7e19f7c84ddaec3024d180942c46f9a56fba7f2b6ed7a950d7a672591",
+    "characters": 278,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/fog-whiteout.svg",
-    "source_sha256": "15941d86441bd3c84fddb7949e690cd2dec9010c5a2f92f65171cb21b93622f1",
-    "result_sha256": "8409293666d8507c8d0dad0062080f6c1cff62058c18117e118f3016508fb966",
-    "characters": 87,
+    "source_sha256": "2a8557b80ae05aede2792f075f5008dd57dde96005937bffca7dd9e94789624d",
+    "result_sha256": "078cb39d50c9f6db362c895116d14a1c91f9cc2af7b17d382b85d33d746f1022",
+    "characters": 362,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/food-cross-contamination.svg",
-    "source_sha256": "001a7d65c48ecde4588c60c756b997b8bb7814ea5e8c3960d99265fad245315a",
-    "result_sha256": "bc28323fa8d3e02e4f779fc2d7b0c07a9e97b6a2082d1807ac69a502fbac0df4",
-    "characters": 59,
+    "source_sha256": "5d4a183c16078d90fc60acf82e40065cbae4386058023e3092b7994736b0dd4f",
+    "result_sha256": "18c9ebcb0811f6f0077ff65be7ce6d763b1d19bd52e5c2ae1ba17920d61fb50d",
+    "characters": 388,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/gas-leak-evacuate.svg",
-    "source_sha256": "56bc42643cbbccf694fbad19c217c4428978050642a0ebaf022310d7d347ea4d",
-    "result_sha256": "bfcfbedbb80120845f60d51972f07d19e6e1a57c641a54071691015ac413cd89",
-    "characters": 77,
+    "source_sha256": "a211c178f5d3248568546f33944fc84f2133cadf0d1137920c4a715c177e420b",
+    "result_sha256": "80cda4606e0278629424276780bbac3340c5b5b3b9da042e2fb5dd4aaa0fc65a",
+    "characters": 241,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/heat-emergency-shade.svg",
-    "source_sha256": "beeb6200c3eee591a40d1c9f8da53bcc71c89ec3a55a1131a6eaa500f80db873",
-    "result_sha256": "98344cbe92f4cfc2f6cf03bc965621824d7274a017e04ee144d74b459fbe1f9e",
-    "characters": 84,
+    "source_sha256": "945944ddbf3dfa7ccc5a22d3b2d7fffa0606a002bc8626251c294589426189b5",
+    "result_sha256": "23ecfa2b8c3c65a097e6410a3e22188951fd5edb86c2128c3c8d54e77931dd04",
+    "characters": 302,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1401,184 +1401,184 @@
   },
   {
     "file": "20261121-life-next/insulin-cooler.svg",
-    "source_sha256": "ff414c638f079649e684b7233e63d9fcb353fc8e854cad0ad88522d9bf84e7d4",
-    "result_sha256": "3bc89ec86d7fa35b2afa1ed674893c0a218eb4efdc91af5e85d64fca23ef1d9d",
-    "characters": 87,
+    "source_sha256": "3b237baf3da1abe616d4f250a9ecbee799f036138ebf7a348911caadd2dfe145",
+    "result_sha256": "344f7d8a887f1e0b61be7ba059163432a1900092499498887b22cf4c1148ed26",
+    "characters": 271,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/lahar-uphill.svg",
-    "source_sha256": "d22cf721b32880bd25679e898b2d4cdceb2173bbd96f628754ff71ccac6d12f8",
-    "result_sha256": "933447781d133126b00b8054c7d7fc7d6013dc300fc2e650d8a94449d5a936b7",
-    "characters": 80,
+    "source_sha256": "6d0edb64b5b5746f6a102661f300397eecc82dccfa9287590dca025c738e784a",
+    "result_sha256": "1b1daf0837e8fd30f1aec1b711e7eeb4420cb205ec81b5a6189e1076712848b3",
+    "characters": 209,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/lost-first-hour.svg",
-    "source_sha256": "72162f045caabd5db5554299ff212b15da3ca14f4f5ed0143f8b31d86e18b043",
-    "result_sha256": "6c994ab67c6ab40cec5d176c89c27801cfa7eff3118bdb6cba4b33dbbc8f7f7b",
-    "characters": 93,
+    "source_sha256": "d24b107df098717153c0c9fc5f4504a1054e85d72883e5fa823b04975e940385",
+    "result_sha256": "9d02b8b4a12124eac6965f0c68f3cf8ecb1e76996f61151259cbbb0d5bf3b0bf",
+    "characters": 83,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/oral-rehydration.svg",
-    "source_sha256": "bcd0be3cab039ec296bc1cab43c619a153f4b9dd7b11074fced885f803814134",
-    "result_sha256": "e3977db5f74d41284d15f5cedd8e8898ac1df05cc62c35cc02305914b3bdca2a",
-    "characters": 86,
+    "source_sha256": "597e09c61cce5f024d1e2961fd92a4d3b627a9e1061c87d49a0ae640c595871a",
+    "result_sha256": "500779313ce73ea265208544ee005d5a5fb6616874f8e81c69d64d013c39b32a",
+    "characters": 400,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/radiocarbon-context.svg",
-    "source_sha256": "d465b28198b6a4db9d89d65201832623d033660ac6db8985fa53f8a270acf409",
-    "result_sha256": "119e9346a370ff228115555170ad5ed03a5da561fe0597e9a0eb8edddcf9fc59",
-    "characters": 82,
+    "source_sha256": "1a609b60bd5a0e5d81071628db0c8232a288dd4486573c63c2ba5d7c53a0a5c8",
+    "result_sha256": "5e01a3ca8e731d876c2c7ef49718f35b41a28e592781247e34f927b16ff192d7",
+    "characters": 120,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/rainwater-collection.svg",
-    "source_sha256": "4fb543e949f4c08c922333bd91a4d92db7134c034fb96c2b5394b411fc44afc9",
-    "result_sha256": "637257b2c311c9817c9230d38ad931859f46dca990cbe78b699df3d19ba18c4b",
-    "characters": 77,
+    "source_sha256": "c4598815d438e281c9376ea265aa204d7382a08317296e589c53978334d6d0e6",
+    "result_sha256": "9a74a7dab29b4f17e36824d730d7bd32b2d6d3cf95163c7a043581d964d03efe",
+    "characters": 383,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/reverberation-transmission.svg",
-    "source_sha256": "ba6f51ab4e33ccdced400bec2095d14cf2e10adae4b1c33e5eb6d418fd1a4762",
-    "result_sha256": "aa3437fd7bd9419764380ba6f0d0bda9b9c6ee40513d1b54a5f94e6a1d6182de",
-    "characters": 82,
+    "source_sha256": "1cb24aa575d5fa4f31bfa7b01192b2f8db6482c83ff34f4869db893daec49140",
+    "result_sha256": "65f461f66ffbb4940b59ae4c4b89dc42423173df7b4c04678fbfd3cd67cda1d6",
+    "characters": 311,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/satellite-sos.svg",
-    "source_sha256": "71b93ba788169cc78e0082b7d7d020e570116693661ce5dc8ef2c26d55976123",
-    "result_sha256": "03f5f084c6a3448706a690ed20e4870d7633b8697aa8c1a93a1b8d1abae7c482",
-    "characters": 92,
+    "source_sha256": "c00d6422270cf95ee2e29693926c4654e94bb0ca83ceb9cafcc7d43ece90a302",
+    "result_sha256": "8806196a88c60719bb7946ea76ee95a48551a41cef6a997f39765f6751fa5904",
+    "characters": 256,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/submerged-vehicle.svg",
-    "source_sha256": "6c96edb017a1ece7e98104f6cb81ce5914a48d4d77cbda733eca62814eb89089",
-    "result_sha256": "357c50da86aaecfbee7ec96ca4ba23447ccd34cced8dda0f9e7bceeaa03a4130",
-    "characters": 92,
+    "source_sha256": "d492f3f37e6c7bd53d938da91fadf2d0befa541c0a2b83e66cce96efbee9266a",
+    "result_sha256": "7389aa1f6385ee6d3d2fb3223e90c8c303aa8ddf6a3e84c27d2c069287f084d3",
+    "characters": 311,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/swollen-battery.svg",
-    "source_sha256": "ccc83203ffdce045945a21c2d2dd6e335e61da9f20f8bd2382afd0da5d3e3fc2",
-    "result_sha256": "5147b4d2e22cac01e38499cccb4a63e29a8d492819a46576e0fb61ed607e965f",
-    "characters": 81,
+    "source_sha256": "401b31d1ac288a38896875db29b847e5ebb863e39c4dc24b0e785227b8cf1d1d",
+    "result_sha256": "796edf29c4ee5801048e4462df87766980823768be5bac10ef8e982cfced9287",
+    "characters": 289,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/trail-blister.svg",
-    "source_sha256": "8c76dfdd87223e9101c19b495360b6f9d1b08835f191ff829ea3babb98cf7135",
-    "result_sha256": "57f8c648cf9b4bef63a086b802afd0f7d3a0ccd6ff7de8b8b5e5f32a04f65d3f",
-    "characters": 85,
+    "source_sha256": "ab02622d12dc401e5394c97d6468dfc71612e242e029f3e584d0580b89f44724",
+    "result_sha256": "ff9c090d6012da05ab29626523fbea0c04302244cb12444b2d1332fb3ad4eca0",
+    "characters": 308,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-life-next/wildfire-clean-room.svg",
-    "source_sha256": "274e0a9cb78bdd7b926f1aebada25c7a3f97dcd7f1a628545f4ff3b55e3fa9df",
-    "result_sha256": "100eae2ce7b47286b8bb2bee674b88a0e0bd540c44d98a41b2bb3f5a268f1b27",
-    "characters": 70,
+    "source_sha256": "330176a1ffbf9e0d8354a1f76c06fd0d919414611e5c936676337387196e3e8a",
+    "result_sha256": "c56313017693b23fc77e142729b586ecca0cfe6bb9fa2e528c3ffe04d2615177",
+    "characters": 367,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/abdomen-quadrants.svg",
-    "source_sha256": "87c2b749aca27b86c2c9ae65a01f543f43372e4e718b5a6f44167f8597a6af78",
-    "result_sha256": "a09e7f76363a136a4cb86dcc1da95cc73c50baec5591e8cc5412a8772a72d0dc",
-    "characters": 101,
+    "source_sha256": "523a731b0d277bfdb52bef2a5e51bc5e92fa01fbd8ca4bf8593850555c8a332f",
+    "result_sha256": "ae1439feba723c5e4da1ae9fdbd3ee979f5463247632e4b90bc7179c2f8d4d6d",
+    "characters": 468,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/adult-cpr-aed.svg",
-    "source_sha256": "5f0905bfc8ecf6412e2aefa63ed5e9cb9a83c56f7bfcb4f3e63d754814718f8a",
-    "result_sha256": "9dbcf003d3bed4fafe3edd7534e6fe88f3ddb8e946574572695351792acbf848",
-    "characters": 101,
+    "source_sha256": "5b9a2c54eccfbbe4dc39fc1eeb2f9aa5571dffe79971f526dbc641f9a561f565",
+    "result_sha256": "99f97651e25e21839ff44145301587edebee272698294adf8346ce7d1b17e520",
+    "characters": 324,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/amatoxin-timeline.svg",
-    "source_sha256": "36beffc1c4cc7def17d5b095a0d6387688a4be7f338f48cc6dde2200a722a81b",
-    "result_sha256": "4f02083b81ae5d414547b270125db52cf7844b9458fe4d99391d6a7207e1849f",
-    "characters": 96,
+    "source_sha256": "868fce67ad4078abe470d5c54bade6a7ec54f60dbdbaf733f8ff168721380a14",
+    "result_sha256": "ed308cdc2f862ae77c271760abcd9d3d3df50a1770ff507a3c53ddc1d250a876",
+    "characters": 395,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/anaphylaxis-sites.svg",
-    "source_sha256": "171818532dc9b58e40d42cdd17c94f25e92282252c3030606591603b4d47f801",
-    "result_sha256": "265a993542b088844f7e02494b98741728d5448f63eec9b0411ad29653717095",
-    "characters": 82,
+    "source_sha256": "1e5adf5a7f9e13a2c918137a83dea0df1b3d576f8f920ef10e0b6b9779a49bb2",
+    "result_sha256": "8c1f4255e7e58a5add5af09ea60e60645a359c4695166d51b8966306715a4e46",
+    "characters": 395,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/backup-321.svg",
-    "source_sha256": "4535d36c3fab4bbee2374ca81deef9d8964963b6d55790a710650b1cf99c6f16",
-    "result_sha256": "791593cb82d5880536eedb4aa92677f45434cc098a941f710f63b732bba9e5ed",
-    "characters": 90,
+    "source_sha256": "ab987554aa7b9f32352c7119dd26a73c94d6b6c39529edba7785baa35f73b4f2",
+    "result_sha256": "8c699e8af42c51366dcc488b0e2ca03babbee58241346a50819997bf8e636489",
+    "characters": 334,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/bleach-cleaner-hazard.svg",
-    "source_sha256": "144ec4631247970c888148790b174a2123d6c18639374cea1a23b163979da58a",
-    "result_sha256": "f502f9505d9098d6870fad312b7b2f398a7dfafb177a8dff45aaa77b3d95b320",
-    "characters": 54,
+    "source_sha256": "99124817589f1cf7b6cd68c12029c121e5f8c462a664c20dd397d8acb725b8df",
+    "result_sha256": "424e87e321a77f4fe04a811b3b8021bc318bb91ef08a175246e96cf311eba2f7",
+    "characters": 129,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/botulism-observation.svg",
-    "source_sha256": "deb72e900399e12581845eb484db2b098766506663a4f24bfe2d910aaf403224",
-    "result_sha256": "4bbcfa2762f104415f6dd60f77d1dce1d509d31b90fd96a15a1541e7df576238",
-    "characters": 89,
+    "source_sha256": "e3a0f42fcf51d00f4fa4c23f02fa3ac268e51b5cf05da1f06ac3f644c4ffe074",
+    "result_sha256": "8e399000a4a5b3a5975b5ec4494acf5734600fb7c4f04ef4ad3868ef59cc6f90",
+    "characters": 415,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/carbon-monoxide-path.svg",
-    "source_sha256": "beeb18eb9b35cbe54a013f2cb4cc4828e0a7579526e85adba51236f99cfc3449",
-    "result_sha256": "9c573d5507c349d322eebba805a2f6281067b0ca45523a122d2c60cbbd075caf",
-    "characters": 77,
+    "source_sha256": "1558d01bdad44cc1a023384cdecfce93dd6c03671e00a9028081a159e0a6aca7",
+    "result_sha256": "4d719ab70eb79d9d6d9ad33cf5bba5a0c9d91c6aae6e9163db165b254a2052fc",
+    "characters": 342,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/choking-recognition.svg",
-    "source_sha256": "12910d96e33843e118bc225f023cb8bc64383bd9a23949e3994def7db586939b",
-    "result_sha256": "cafed5e320dcfbbc15f79f1c4b67b37581799f78b2cfb7805da21519914349a1",
-    "characters": 86,
+    "source_sha256": "9d1969a1c08ce51584a4fc1dba3c21d4684126ece5ec8f7bc62f12547fe9b4ce",
+    "result_sha256": "e1250a2ff3e1e86c19cd707aec4f06bfd84c53e90d626a1cf0cefe525ae1a39e",
+    "characters": 356,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/dehydration-signs.svg",
-    "source_sha256": "d0174410066264b9d6e3037c04f4ff01701c97f348058cfc9768e98cd77b4c43",
-    "result_sha256": "e1da2aa09f876fdc8f1006b1bab810401895aa37559f3e14ea7f2e59f4592415",
-    "characters": 83,
+    "source_sha256": "4af14b8a28a3b6e3b6dc9f9759dc6a7b1a808de13addf433548f1e55891a7d4d",
+    "result_sha256": "0d7ddb7f51584b973f0db17288c90cb37430f0b6a28f40b2914e98c3f727e2c4",
+    "characters": 385,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/flooded-lithium-battery.svg",
-    "source_sha256": "d5be517c60144bdfadb30cabdb7c3573b03098eed444711b9f6f353e4f2f6eec",
-    "result_sha256": "5ae030a70caf2430bc18431d044f71eb5c84b2c88f035ecab177ce4bb9dac69b",
-    "characters": 77,
+    "source_sha256": "cf3eeb650937f8ecd4e429a28c4797fa1fca79b5ded4cf15a07d72586320c841",
+    "result_sha256": "0c240e6f612a092b9d077ff08f35c2301892c7a6d8cb2f2b4a5fe4382ef04f13",
+    "characters": 305,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/head-injury-red-flags.svg",
-    "source_sha256": "df5e94e87f4d8c55c5034cdaba0569f9c4c970d2e4baee31c905a2cc6abcc085",
-    "result_sha256": "c42e739f7f9aa4d6ab02bf407e8137a714d1d3c5966e6aceec8c02e09e5d10a5",
-    "characters": 83,
+    "source_sha256": "7eb8c47de58ad0f34aabe76b8c758f1bf48459421e42856204cf3374b31d6cc8",
+    "result_sha256": "a43597a0dd9f495ac1946025470fe4a681c12ef17296e83b66509da171192801",
+    "characters": 396,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/home-fire-plan.svg",
-    "source_sha256": "abe0061cd18464e5bdfb6956b953f958cce69c14075ab1bbb7554a8e91851950",
-    "result_sha256": "f274335d282a1863bece8b451c644a169b3506d05f3bf45d3672960718093926",
-    "characters": 88,
+    "source_sha256": "44a8ded8067744d573402fa0a97842a4dc30ed74080b188a9c67c06562105794",
+    "result_sha256": "2f627c56360b5cb58e159812c8dee4183eb288f401448ca494beb97aa5974328",
+    "characters": 76,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/household-storage.svg",
-    "source_sha256": "458dba06ce8f62c9097cb9a3bb65fb3332e4fa7268dbf87580074252a67e27c3",
-    "result_sha256": "940beb6b229e52754c8acfb21280a77c950d1b9c954d9a33369811612f67d2ea",
-    "characters": 76,
+    "source_sha256": "6323a58d4d9a1fb1e463fcd29d22b4fcca10988dd8170204f57de487a01467b1",
+    "result_sha256": "037cac99bf32dfaad1c2110d30f90529b16f5996440f8ee511600702eac69ece",
+    "characters": 127,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1590,44 +1590,44 @@
   },
   {
     "file": "20261121-practical-extended/organophosphate-signs.svg",
-    "source_sha256": "772592d4eafd92119f3739f4c78e383659c09225e61f2d42a64644ad27bdc6a5",
-    "result_sha256": "c6a850bdbfd39eac59e9e24375f16dedd8e99a70e854780cbd3e8f2c911a7162",
-    "characters": 93,
+    "source_sha256": "df86df21d4112a57b8d1e613238470127875dc6e3fd45bc31696cbb4f8713332",
+    "result_sha256": "9d7bdf9aa46b1a72c976fff2f435a92e94848b4da863b3801ffb5468c8b23699",
+    "characters": 361,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/rust-remover-exposure.svg",
-    "source_sha256": "c3b53692188b8fc2e6f0dc947aa4549c384fb1db84f05182d9acba438f6bc334",
-    "result_sha256": "0978978cc4b02a7777434ae8063179a83b803a82dcdca2e284f1a4fa02818987",
-    "characters": 96,
+    "source_sha256": "f48e0a4d59e366a3829d073b3019ca0b30e616f4b0c1c8d3aad2d97bcb7cede3",
+    "result_sha256": "e5f6658362454e7762279320d8aab7b2631173236aaf8d66922d5a58dfac490c",
+    "characters": 352,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-extended/shellfish-toxin-symptoms.svg",
-    "source_sha256": "6efddcf44f428e4f5dda82d95c7a4622b8e100e4b5ff5794cac84d20ed8347ec",
-    "result_sha256": "e4faa77e815a1e647e19ba71cd3f545562c1fe72c662a0c6d619478ec19be128",
-    "characters": 82,
+    "source_sha256": "5ad01ec9b1f1ec669d1b7557775e3ccddd998dd865f8b1bb32fcee3c220143a4",
+    "result_sha256": "2c42740dd24172bd121e822b5111dab4c614685bdd80f474e341d436638e0dd0",
+    "characters": 360,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/botulism-food.svg",
-    "source_sha256": "a09149ba339946517a19fb1a8717c8588dcab6f9d30dd0b6dc24e073bb6e8db3",
-    "result_sha256": "d32ca71cd9a71aee14b2ecf95b3f6fcf6028636f0bc39aeb8a26d4efedd098f1",
-    "characters": 83,
+    "source_sha256": "25cc9f0479675838c0f87161a4211f027345cf9dd51a8e4d0974bede1494acd3",
+    "result_sha256": "461f9ee45734ece278a08458cbaafe9b1827f301da5edb4d1f491c2a50d44712",
+    "characters": 79,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/cathole-cross-section.svg",
-    "source_sha256": "4b7366370a27b4d266350f797d82bf90316f3053c16127aca7c0c0f8476e9d03",
-    "result_sha256": "3eebdfbfb9136e408e865e3c63780bc4d4b9e682eca9f641d0d0b54e21ac80a7",
-    "characters": 88,
+    "source_sha256": "a14ce29e4a34b744df029eec3f742ff44a141a4f42c28edbcf1f49f159e4a690",
+    "result_sha256": "75b02a849e4f9445a69b34be88f1be9af9c4d01053407d33792c128211efd65d",
+    "characters": 315,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/cyanide-oxygen.svg",
-    "source_sha256": "ba00e3cd02133fd011a3cb0991bfa1c9cf910e7b11b576abf97432fd70f4cb8e",
-    "result_sha256": "8a68b3de839bfe1ae6366c9f7590a45878a16a152112c7bc62f0d7411bbb7772",
-    "characters": 91,
+    "source_sha256": "14c0acb3af113ec27df383e41bdeb19f9f49a214726ce0fdf7c000d54029bc01",
+    "result_sha256": "4c3d4bb7f50d24436405ebd6d618fcec3568b01c112df527a4cc811b3dd20cc8",
+    "characters": 355,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1639,65 +1639,65 @@
   },
   {
     "file": "20261121-practical-final/generator-outside.svg",
-    "source_sha256": "f7675aba7cfe0ba32518f4c499d329f08ec38a237e4e87daf7f13aad9081ba3f",
-    "result_sha256": "791401a56a623896d51492397c182a68e56a823334a55648e4a0654193d92820",
-    "characters": 91,
+    "source_sha256": "2bdb80ec414cd84419d7aaf6b3d1919ffb317dfcd06a538f7e949ba9440cba43",
+    "result_sha256": "f9f481eb8221670a31d491ec6758f07a447ce3cabf9f17fb86172ea53b3f6804",
+    "characters": 273,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/gps-topographic-profile.svg",
-    "source_sha256": "5f3843520d579983f38b64ed72a67137f1bcaef8c362957192f8ca10f7241d08",
-    "result_sha256": "2900646b7c99c917beed74c983be8aec3f77132f1fa8b5140540b21896212796",
-    "characters": 57,
+    "source_sha256": "bc4b9458a81466c21de367780922423f765387d39fbfed26dfc5fe5f06cc92fd",
+    "result_sha256": "edd754b0c4e5a5f390960634f307f5077f95b26bf0efd9f75194b21b7a310095",
+    "characters": 274,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/green-beans-cook.svg",
-    "source_sha256": "c5727125336cd4cbd7fada4518624dbdb16813000dcb6b4baaf59c9a23c73ed2",
-    "result_sha256": "667d9eac340710697593055a9e1f6eeedc87a6024ee29d8d1a87fe25df7f8993",
-    "characters": 79,
+    "source_sha256": "33ebe700c5335d0ab37b8848b583cf9576b77482fb415936ca7208e21af7e6f5",
+    "result_sha256": "295ce295ccd8434f0121046a33c85fdcc6418ca07f1001ec725139824dc2a3f5",
+    "characters": 111,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/hydrocarbon-aspiration.svg",
-    "source_sha256": "389156fd9519e9c6bb84fe8083bda58164f5080341c03f9206795fd776be39c6",
-    "result_sha256": "a945a5388f167201b2eef30300e5a6d5a104f27be048d8521bae60dd301b3d7e",
-    "characters": 91,
+    "source_sha256": "c5b4cca93b29d006b78a7e4f2184206928969d859840dd9336f118694d0202b7",
+    "result_sha256": "7ff64d86313c5608ef7ebd420acd82ceb8eedffba5653c64557fff16b29f096d",
+    "characters": 337,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/hydrofluoric-acid.svg",
-    "source_sha256": "84bedaad57a730c2856207c06baf7bef2b2566f934ee09b3f13a9124febfe833",
-    "result_sha256": "cd98136630908b96ced59d779bf07187730feb7b0dafa8513bda1af8289811db",
-    "characters": 83,
+    "source_sha256": "d69f00217e4001abe2da9b6b2075ba39ec611f2cd79b309d28b2bb20da1c0127",
+    "result_sha256": "fdea9646588b666f6726d25f86e84e75de88f11b052b5e14a3792bee8282f129",
+    "characters": 320,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/methanol-metabolism.svg",
-    "source_sha256": "2d800374c4518886cca1c1eef9b6f114da023ff145981c515d48f554a823ca6f",
-    "result_sha256": "2f2b61acefa381e7887bccdc36e168a61b1654c905250cfceb99806c39494c4b",
-    "characters": 90,
+    "source_sha256": "37206a9957cbbb69b3b5ad3914f12f3cbb0bb2e3707fab29fcf00415240ab44f",
+    "result_sha256": "527210ab753bf95d5a7f9da5bf7ea387a3eee6a273f3c7d0f7192e2ce4dfb375",
+    "characters": 313,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/nitrite-methemoglobin.svg",
-    "source_sha256": "2661c54fcc667a398184240746e0e310cefd72a905f3c7f78c9d4d009486fdb0",
-    "result_sha256": "6e82295ec17cc8c271a08de9b3cd83358266e7ca8da2eff3fd89ff4ec488aec3",
-    "characters": 79,
-    "font": "LXGWWenKai-Regular.ttf"
+    "source_sha256": "993b3824ef20f2a9b40d8df19ae1e9f2492d403d0e9b99200c91c8a8352268b7",
+    "result_sha256": "ef61c119836d3488a93aa4fb7dd7695196dcee760e056f1608d51bfa9ef338fe",
+    "characters": 352,
+    "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/outage-fridge.svg",
-    "source_sha256": "618f6e59e0361f3fe7dfe1259b88b1d62073937e7b4a171d794af809ae15bc39",
-    "result_sha256": "4eda55e54dce3e7e3945c38ef8d1efbf889c50868a46decdc6623123dfb32730",
-    "characters": 101,
+    "source_sha256": "13e79e5a2a474915fe628872283fdbc784847d8c3fec56985402486013caa496",
+    "result_sha256": "6fffa8c7459d7a3b1139b83694e468aa91a611ab1acdddbec252aab5dfe3b1f1",
+    "characters": 105,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-practical-final/photo-shadow-geometry.svg",
-    "source_sha256": "cc9a31e9d9617a0746c792a0db47dde8273a98fe59e90e5b2f8534b0d82d595d",
-    "result_sha256": "a08ab92eff274e64162fd8614f86256359cd1febc75507173aaa60580f94cb75",
-    "characters": 96,
+    "source_sha256": "9778d51a6888a9e2ac2f8a13923814076c9c6f14662c2f0c3a4bb8286a02366c",
+    "result_sha256": "eded1e52dac5694b5b72cccfa7f9b180780b95101dbe4370d8d2f3fdf9e4e712",
+    "characters": 82,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
@@ -1709,289 +1709,289 @@
   },
   {
     "file": "20261121-practical-final/wood-ear-soaking.svg",
-    "source_sha256": "2dc167b0102a0d40396d774232a3d809289c34e86e4f65ae328a4107b1a916c7",
-    "result_sha256": "5682b011f43da47ce028af9ec65dc945bf8764e08da5ba367b15bc0d9f089cb7",
-    "characters": 83,
+    "source_sha256": "c40072d68c53eeebaf4c8cc42bbc73dbbd060f0f78715e48e4609506a2eeced5",
+    "result_sha256": "02a305916a31f3949418b7f2962918fdc3d6a266dcdf0177fe02ec814c0e58c1",
+    "characters": 125,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/gas-leak-exit.svg",
-    "source_sha256": "7ab09b347e7df3637f715c953f56b91302c9b6c66c6e5602e1133390e1ab00f3",
-    "result_sha256": "7e1f70d404df01c9ad68b632b4b68b3d9c30cb64e133b21066d1b8ff49da2415",
-    "characters": 80,
+    "source_sha256": "2e69bd80f5b83f0847ebd4bddd46cdeb892f1dc15863b020d69a19ba11d2e53b",
+    "result_sha256": "88dea1d9220eac0b454be93f9ed1f7fc20a852a70d56b17f6cc7516f7265d177",
+    "characters": 255,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/landslide-warning.svg",
-    "source_sha256": "22e49350f8233614becaedd3fca39ba71a7bc15dc93976d69cd09b970613f44f",
-    "result_sha256": "0e3e716fd2259c822c198ac8cce8edea8274454c5a08422fadd51776b815a34c",
-    "characters": 82,
+    "source_sha256": "a4d97092ab0060eaf08a4284c0cbb5f6a3ed7b4c880454eb5d50a9c973473f79",
+    "result_sha256": "c7fc0856548ff25e51ea24ae3a0a69ffe1ab7c7a41ddb21af138526fba4ed1aa",
+    "characters": 287,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/magnitude-and-intensity.svg",
-    "source_sha256": "7eede659cd4d41f3e02c691d050bdc05be22dd6a27839916ff6287fb49bd7206",
-    "result_sha256": "443bd81d93bbf52bc65225c1703f2984f031924dbd87065f2e1af5505c08e672",
-    "characters": 54,
+    "source_sha256": "92f20f744a047781f7549f05471190c0455eb7418622dd7d1596cfbb1dea6575",
+    "result_sha256": "1af2a6efb589f841fee04d48d9aa5d4a42e838ec13fab0eae7feebef10925fe3",
+    "characters": 272,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/refrigerator-safety.svg",
-    "source_sha256": "ffc32f908436422af7b3d4d6a3f9ade51d5ba43c3a495753f93da25ca360c2bb",
-    "result_sha256": "794a07ace7a6eadd5449f4d2a407e8a96001fa2946bb7e88571a891a654b6df4",
-    "characters": 82,
+    "source_sha256": "8848ac0bc2b5e66b73ae84a71b220d6f53c9f53600701119e3eebbd5d5b35f6b",
+    "result_sha256": "7a6c6e8502451f959c9d4e2c32c3b091ae645e960ad1f4a510b8fb4913c9c475",
+    "characters": 357,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/rising-tide-cutoff.svg",
-    "source_sha256": "b192e4729d7df6c3f62e0a689c2f5c02ecb3c679bc9cfe92405da44b5d403b7b",
-    "result_sha256": "7cc519857aa5751e16d38b31827b76d01ae7cc3281413de74299e03373cf3e82",
-    "characters": 78,
+    "source_sha256": "63a65975dee29363d7fbd686a8ff5735919de94afcd15c4608bf37d2d8aa0f52",
+    "result_sha256": "c03cdfd96564f6acfedb59515efab9cf336a264e41ce5010bd2e3ed591697197",
+    "characters": 231,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/seizure-care.svg",
-    "source_sha256": "4a69e6738e686407bdbb3d5b6c97da58e8d5192d7e0396ee9d190dbe62944e13",
-    "result_sha256": "aca8c9f729ad432cf457e8f601871779e3589c257a800f9c31dcf2a954222eae",
-    "characters": 90,
+    "source_sha256": "892e29d3fd76f9080a9c9a7d18828a09f9fba4d495ceaa9ef149ded7270b0a00",
+    "result_sha256": "3c2113241fcc9febec43eac0536d6426429d17b710895872a334deeece880dad",
+    "characters": 365,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/soil-liquefaction.svg",
-    "source_sha256": "7b3f1f4c8e8ee9e1158fe34773641749fb05dff1968e17380379add0ee44e938",
-    "result_sha256": "ab630cfd38b098ad481930a600b3237e128ba6428b48684c4fa0922020f91ccd",
-    "characters": 66,
+    "source_sha256": "c602a50626404734f5d417f72bfabee6f41bc9b731b552535432821e16db7caa",
+    "result_sha256": "001600f6f0f639ee265f6742e6f529335267c0fd32973754dd56dee8300f1085",
+    "characters": 262,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-scene-extended/thunder-shelter.svg",
-    "source_sha256": "94b05cd2289472d3ed94797788f2a2c0382fba60e52e91ac7e0010740c7056aa",
-    "result_sha256": "2c109970af2f832175bf6bd5e7ec1f8dc08ac5a4ee6a14c6819e8270c1c63c36",
-    "characters": 81,
+    "source_sha256": "87712ea804dbbb0d04f38db486826e384720caefb53c53ed86e9bac4783253fa",
+    "result_sha256": "29d08a7c1309cbf1b65236144190862a832741cfc24fd1da061bb02c95d4645b",
+    "characters": 249,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/bear-food-storage.svg",
-    "source_sha256": "346376324839883f878a47f7ade40f0dccf60e59f4cf0c80f30b58cb2bced175",
-    "result_sha256": "60b625967611cdb2bc2c974938a7b8558c125ed6d3e5cb2cafae0aa1ab25abba",
-    "characters": 75,
+    "source_sha256": "2c41eddd8d0d888b0712a6d8b09d540ee93a48a2930d343606d54311e55a87fd",
+    "result_sha256": "a834ec499911fb71227eea38ae29973f00b6210efdcdcaaa3173632ac589601e",
+    "characters": 381,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/campsite-hazards.svg",
-    "source_sha256": "b6197503c546d257220b9e8cbbfac282d4a3ab1e1b6f6321675a691797d5e29f",
-    "result_sha256": "d03142293fb2499096630e8eb9734cbc5471d69499b50c0557051bfa3979ffa3",
-    "characters": 82,
+    "source_sha256": "5f91054c3006bc3d97ce6a534c045a2745710753cb61efe14a0b1232855169ea",
+    "result_sha256": "e02b06905b386adc018253d033cedd842fe56ebdd5ccf7c7ab9f3bac0906b551",
+    "characters": 153,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/cold-water-shock.svg",
-    "source_sha256": "cf6734ce73103556dc6cfbb870ad6e4c6f44d21ea98fe65839241a23e7f9df98",
-    "result_sha256": "621770ad30c2960f60ec59fe722358c505ca8b016766ee9e375f35ae62402613",
-    "characters": 63,
+    "source_sha256": "93788b1eb8fe345674d14fd8b30aa2c84391d0e3dfeac395548c412ad4d479ff",
+    "result_sha256": "69dbc5223ac9b352c16450421585fa50638d62408dad6cd232036a947019b1bc",
+    "characters": 260,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/dam-release-rise.svg",
-    "source_sha256": "a958594849b99b22c6e9d1fb85f504c2a3e18bfe47da2cb71aef85eb11307a44",
-    "result_sha256": "b783d41a444e6937712fbcb8a1be7340bac8e24fdb1fd85e4023fe5d6bc13428",
-    "characters": 58,
+    "source_sha256": "18bba5cf72e743f874079951280bae428c0e00913c9f69c8777ae74383e40312",
+    "result_sha256": "dfd95b2f59489e5a4e1adc2810022b5de9a10918c26220369db830fd4f40fb19",
+    "characters": 339,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/damaged-solar-pv.svg",
-    "source_sha256": "6396babe2ab0c0131eda48d4ea9379772498317f36078ab670d45246f993fd0d",
-    "result_sha256": "493f5acd7608f5089e4d75a96a9751dfb4fbe7b4295aeab2ae81fa9c35aef99f",
-    "characters": 76,
+    "source_sha256": "0acb9d08e6dbf5c3ca49eba65cc8c537307c190badb7b9304f6d391053a7e52b",
+    "result_sha256": "e267a2c82cb8277c5ef1b36ac1f9473be6aa72b8b53ced3d3937d412e49f252d",
+    "characters": 309,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/emergency-water-chain.svg",
-    "source_sha256": "e9b67841f9d058c557be6f190bd8e72dfd2cb14eabd592841cc1ae6dd3fb0eb3",
-    "result_sha256": "b3b7ac7fcdc614756ff59c5c29595a640bcb741c3a222660cee8b27ae01eebbc",
-    "characters": 79,
+    "source_sha256": "13ed251fe124c68c2f327a0d5302f0e69a186131cce5f198ef9cd85da79ff62f",
+    "result_sha256": "d934a7c596d47d15fc5922e2474b203e46993532458f75428c183a9d9b8e6d99",
+    "characters": 296,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/ground-insulation.svg",
-    "source_sha256": "d9c7ce7022d0cde1c12d262c2a6d96afeaebdea2e7ae2885f1ba387db3243efa",
-    "result_sha256": "a73799ebd10862504cef038d17541a084c152c61a270cebc9e4783052dcc2823",
-    "characters": 75,
+    "source_sha256": "f61e8fff218525a91fcc6fe075cc9fab33bb10dd03b386d7406607afa65385f3",
+    "result_sha256": "895c6a224c5d034aa501b50c4e514fc4da4675e19ad3eb223024fc0c3821a974",
+    "characters": 381,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/helicopter-rescue-area.svg",
-    "source_sha256": "5168a2c38de6b90f4066435d7eff1f29aee0aa7575239727e324dde95e413993",
-    "result_sha256": "a9c7aec319bd884fd87dfbdb39bdfdb8dbf6370d1e2089ac4d86a606e248484f",
-    "characters": 73,
+    "source_sha256": "6b75d5ff336c573405dada7f90b25263bdf3c8e0be4a5c22a7cc3dc954de0f14",
+    "result_sha256": "37fb46e20d94d11b30fcf806e8eeab50d6e075abde14f497f6c3a1da6a24ca3f",
+    "characters": 233,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/immersion-foot.svg",
-    "source_sha256": "0286417f7cb1f982a45a570080ba6d13d95e7349c522042d1e3728aa6684a97f",
-    "result_sha256": "8344146d45986da401ed70b2f9b4dd6743fa7238d0ba5d8612c83230115caff4",
-    "characters": 88,
+    "source_sha256": "f82763fb9b565108f878d71e9f9e87dfe901a8dde5230d9de7b3b7523ae129ce",
+    "result_sha256": "a545607354c27b314282355cfe83ecc47e16b12875b283c5b0ce5e4db3a4050e",
+    "characters": 319,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/island-water-lens.svg",
-    "source_sha256": "15893e6a6eb1f2db7059e81bd40a4670699a1fde2e1aa47ef196483ae17ea951",
-    "result_sha256": "4a8f22878a3c81286b652a11004a167442ab5167a07bc1ed0fe6ed798565e17a",
-    "characters": 69,
+    "source_sha256": "4dc0f7f9fe060c141415d8f1a41e03ce24d56d0b665d7ec235e506c26f7cc18a",
+    "result_sha256": "49228def817e6d55b3a8a72069961317706a257ba7a9eddda74a2bcf1a62202a",
+    "characters": 285,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/lifejacket-fit.svg",
-    "source_sha256": "67b80d7af9869a9a851efe8163c5198d0323566ecfb84169750b6eb3b5de6eac",
-    "result_sha256": "68236c964c75ddbdbc5ac9b585982922c3080162b0694adec2453120e1bdaf5a",
-    "characters": 85,
+    "source_sha256": "55451889bcc144bfb31128625f8245b32cd1555655990d7b6ceb629c0315feeb",
+    "result_sha256": "4bc398a1f9b41c64d93e9add127b9b9c65f60d9283703b1083593b6ed7945521",
+    "characters": 231,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/offshore-wind.svg",
-    "source_sha256": "44682a451672f8ac3348d1cdd8da4f72f7dc652dfab06bf2bd4c3caf54884a96",
-    "result_sha256": "5f2de8e2497335e9dfdfdc84f7934e839e053bd41ff6fe72440d85fe0ff28e4b",
-    "characters": 60,
+    "source_sha256": "36216845a4ac994ba3c9f0e6b6974491d7aaf94b88bf5d6cf7d96d94f56d41d6",
+    "result_sha256": "135cb7769962641b83773b687302971522125e9d34b5973bd61ceadf4deb9db0",
+    "characters": 240,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/rabies-wound-wash.svg",
-    "source_sha256": "38717756a0b785ab4db23c8d431ef16bc853413bd6dbc844eccaef425526ef75",
-    "result_sha256": "666d44e4cebdc38c283350b391c9de8b48e3cb790b2afdc205d8502716b5c0e9",
-    "characters": 85,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/river-foot-entrapment.svg",
-    "source_sha256": "c102d1865b5bc0357bc2616b202b2ee8792566f0392e0d0425a4e92752b88dfe",
-    "result_sha256": "d8d5d2444e25f7c2195db1de0c901649a123a05e26f6df4e450aa15fdf3d53ae",
-    "characters": 76,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/rockfall-offset.svg",
-    "source_sha256": "10f7b70e3957a130718d81ed66f3d57fad9ba912dba7969e580bc92a1fe39db5",
-    "result_sha256": "ee12edd252a41b20f4ae8c77d22c04d2908a5511a5d4d821756500446e2187c5",
-    "characters": 69,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/roof-snow-fall.svg",
-    "source_sha256": "73587c5472b180e52be9172f80b8be0652d7e0ea32eb8bdf32272b7a3a6a96f8",
-    "result_sha256": "03c422b1f186a13d5c73e5d1e39933f6c4eef1b861a25c00f1f377a492eb1af4",
-    "characters": 63,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/sand-hole-collapse.svg",
-    "source_sha256": "0660f2418fe0a18eb498ab1dc5a4412076de34294a544392f60bccb10a149982",
-    "result_sha256": "100d39f19082fe14707b1675a1d5b8bbfe38ff48f6fb68a9497d52f567b72549",
-    "characters": 73,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/seasonal-sunrise.svg",
-    "source_sha256": "509b25880e9d146e07e3ddc0963e930166330c4deb3745091d8789bfb208eacd",
-    "result_sha256": "d4b116e632f1a49a61b2dc21a48dcbb726bd570a727f2669248c2557058f3277",
-    "characters": 67,
-    "font": "Noto Sans SC (TrueType).otf"
-  },
-  {
-    "file": "20261121-survival-complete/septic-after-flood.svg",
-    "source_sha256": "7bdf8a55c262be5a004f7e7c95b6f9d4e3e9ade481cb5fa54d056c037e4814bc",
-    "result_sha256": "7055d2588880103989a6700ca0b1c4b46fe9ce6c601883ef8b2e6713c6a7ad2d",
+    "source_sha256": "e47f2534611994ca3d004592db91db15766df547bb95a0b594d9c8f64319fb09",
+    "result_sha256": "d7d09f970c23125c65bc510f91605f4128a165f73bb7d61b8f1b1b6e6769d505",
     "characters": 72,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
+    "file": "20261121-survival-complete/river-foot-entrapment.svg",
+    "source_sha256": "6e5f19a1811cf53b162bb463662165437234eb238c7459fee7a8cb0118ff7ef9",
+    "result_sha256": "06c58e10c10375d9b53c07c422cc539895b20dfb6b8869196809938beb01abfa",
+    "characters": 227,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-survival-complete/rockfall-offset.svg",
+    "source_sha256": "4902e08d39e4e0175e38e08631943303523a07815c60681cd1e6d7bebd51521a",
+    "result_sha256": "e00715c4edbf89a44ca8ce8bb6be97bdd00f3e1705f6ce70d57ffad777d0d9e7",
+    "characters": 286,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-survival-complete/roof-snow-fall.svg",
+    "source_sha256": "3e48868b0b09b48eb5f695d0c0f65e0750694e2d8bc4fb64bededf9ae19a0597",
+    "result_sha256": "d6580f64dab36140b078b3a74b41c43e7ddcab42da2ec601ed773c41e93390a3",
+    "characters": 298,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-survival-complete/sand-hole-collapse.svg",
+    "source_sha256": "87820d6bc4c1e73888ed2eb19802fed61c3a2927bbcc6f503bfd66d7f51dc298",
+    "result_sha256": "294c4c1615ff8ce5346ef04a9f5db5aec637778ddf90e9f24acc10218cb01d76",
+    "characters": 239,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-survival-complete/seasonal-sunrise.svg",
+    "source_sha256": "8bc99c581c9d232871c946d07c0b86b417528d4fa3fdfc8ffee69c3628f45c06",
+    "result_sha256": "0e0984060159fbd74cb30eb3073b15725ab186b519753aef245ba9f385fd6f7d",
+    "characters": 197,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
+    "file": "20261121-survival-complete/septic-after-flood.svg",
+    "source_sha256": "aa16da56b798834e72bf94e3c6a146f2a4d300bebb52e31788d9fa1a50328e9a",
+    "result_sha256": "b5228daaf28cba5a2eb95085dbf1a20d8c65e6186d678186c5fb06c98316dd1c",
+    "characters": 228,
+    "font": "Noto Sans SC (TrueType).otf"
+  },
+  {
     "file": "20261121-survival-complete/thin-ice-rescue.svg",
-    "source_sha256": "3712805c197f5b6309108f3592bc81b6507640652813e456391e9f4f19808597",
-    "result_sha256": "0acc37109eb15a0e99703198d0a0e68022c2e125ea28dfec6a4de0ef1c37c135",
-    "characters": 66,
+    "source_sha256": "513d872eb473fa3f191906bd87fcd51f1e3b244b5e8fdd3e5007efe508e3b245",
+    "result_sha256": "b88d112871ab98a77afa625d275f5862709fb70523e829db2a530864ca41aee6",
+    "characters": 293,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/truck-turning-space.svg",
-    "source_sha256": "60aa525e84dc1430c4cf3dff3f6f62acc8013574545bdd4814beab5af0f5f142",
-    "result_sha256": "3d5c89d6f94bb0c9311822575756a231c879ef63b2ed5c42bb6244fd91032fde",
-    "characters": 68,
+    "source_sha256": "d6fb3eb7a1f86745101282c93270c1cde7165effb701c94a79e94655aed0f1a4",
+    "result_sha256": "c118dca299bd2452d91dbbacce86b05abef709d42feeb81411b5d1a06079fc74",
+    "characters": 293,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "20261121-survival-complete/wet-clothing-shelter.svg",
-    "source_sha256": "25461e4bf53ae4caca9b697bd56d2465e15d952c4590fe941d05e4e2127a3fae",
-    "result_sha256": "65d767e27579b8e188165b77da478f25b6cb0c7e381e7e82639f1a222c149f0b",
-    "characters": 87,
+    "source_sha256": "64db52e15daf04a80856a69df9714446879c5a46bbc6deea8dde3a412de1eeef",
+    "result_sha256": "df07a57476a4111d24fd68c523f986ae88fe05548b41e6f00505d16c4ea5f19a",
+    "characters": 448,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "everyday/barcode-ean13-analysis.svg",
     "source_sha256": "aa0d81a6e807bf31b352bf0bacc3b41961ae8ecbfd946a98a59529983eea7d14",
-    "result_sha256": "0e1ca67426312cc51d83368b43b8cf37d18be41992710ec3632bc151bee645e6",
+    "result_sha256": "6b003b9e03eacef9d160cd9a93a13293a53516254bb17b8dc7179c50787484b7",
     "characters": 11,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "everyday/barcode-ean13.svg",
-    "source_sha256": "208e99064955c08c25d5840f4ec74deb7313737dc97a869fa94d564d22ac1802",
-    "result_sha256": "208e99064955c08c25d5840f4ec74deb7313737dc97a869fa94d564d22ac1802",
-    "characters": 0,
-    "font": null
+    "source_sha256": "3e604795e985a62c59c099fc8680c4cf64b28944f62af1cdc6ef687264578211",
+    "result_sha256": "81fa5afd6e0fe8522e353304175113e365e014f8ca93356c9f3a3e4a31cab121",
+    "characters": 63,
+    "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "everyday/color-palettes.svg",
-    "source_sha256": "2dc080a5692ec97eeb087b1161089256ccb1a5eebf82f08738df5d346184b3cb",
-    "result_sha256": "4cc06e9eb9483c20fffe6ff234a9c68f45e88af2313719a2fc4d5ad146aa9a2b",
-    "characters": 10,
+    "source_sha256": "e245a4b093297ca90aaa17523b426067952e3f596a12a0fa2c1537ff45a8e7be",
+    "result_sha256": "985a89dcfc90317f835157871d40806349cb3cc4b4466ebc1fa50c5afcc42f20",
+    "characters": 341,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "everyday/rgb-addition.svg",
-    "source_sha256": "e22995b8a3995c6240e7935b58875990a7dc2dcc36acf7d72c098e47bcf23de1",
-    "result_sha256": "e22995b8a3995c6240e7935b58875990a7dc2dcc36acf7d72c098e47bcf23de1",
-    "characters": 0,
-    "font": null
+    "source_sha256": "2d061d3325d54bcfdf78be846df2e5b80b4f86245e5a0d2945e82918298926ca",
+    "result_sha256": "347a3131f014622181b730be4df5ff2163f51f3c1fa23b1585e964f45f3db1e9",
+    "characters": 281,
+    "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "forensics/operation-scene.svg",
-    "source_sha256": "14fd7ae6e26b1fb582f05eaf275549b552099bcea7d0a806fa9397ca0737d919",
-    "result_sha256": "d39ce7787f853203a91403c6d3789baedd594f957d4d7bf61240264daaad3a70",
-    "characters": 4,
+    "source_sha256": "1fcb76a631a1e36bcf898481efb64edc78c1f0c947f33ee1478037ec26909804",
+    "result_sha256": "1e8966c9df3becd6234453680e97f8cde4ec2b614151f3aeb93015ff733502c8",
+    "characters": 136,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "forensics/operation-time-conditional.svg",
-    "source_sha256": "57b33f7ab46f1fa0571762b7a1f7b47c349f38234cc70d181b5cce4a3137e4ca",
-    "result_sha256": "ab7513690e983a038c9340240687796129b0cde33d8dfb8848545618fdc5634d",
-    "characters": 14,
+    "source_sha256": "238ee78139f5ac45ed5e5829a9c6416b3b2edad26106a714fcd8f95b2a8bc7a2",
+    "result_sha256": "a138713c104c418dde5ca1f1756854d9214e08a85c95e0aa528d874e36ad4d9e",
+    "characters": 87,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "geology/operation-soil-compare.svg",
-    "source_sha256": "9a1c485afb8bae7f7993b7d1d15281d5bac8126c3e66afbddaf177c80ee8bfa7",
-    "result_sha256": "a322881ee3055499ff81dc1653f9f2f5aa05ae81c4c854234b919131a3ffc036",
-    "characters": 3,
+    "source_sha256": "cff9f87a6259a4e0c21499a7e83323541503cf6725152c636c687f85048c2a35",
+    "result_sha256": "960b6056f239d9c2e1fb67b3e61264d41e350684186bcf8624fc3406c380f328",
+    "characters": 380,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "geology/operation-soil.svg",
-    "source_sha256": "e26125b627e2830b103c93cf69b027b3161a31eb3208096f0eb79538d7dcce1d",
-    "result_sha256": "f4bf5e747b5b14013c0d026ee25130ae768a199b70cc8a557ab6b4206375a290",
-    "characters": 5,
+    "source_sha256": "630193c65daffc87582cc08fc91b7672ce6c40a8899f5f37f1721a735354d232",
+    "result_sha256": "9087cb294f378ba561867011a7c7ea65196e5efd2efc50100e9b3b842198cb6c",
+    "characters": 411,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "geology/operation-trail-map.svg",
-    "source_sha256": "54030dcafd3bd499d802b7c81927638c29cfb22bd262d530982180b63f362195",
-    "result_sha256": "55fba2f4f60e33ac1b1205df71360af37bd490009b2166c7410a40a1002965b8",
-    "characters": 10,
+    "source_sha256": "d5fe10ef5fc80854c4d383375aaa0b421fdce658b12548224bb0902e4dee5801",
+    "result_sha256": "746d9323ef9ae64c1f654a8319291e81d96d5382c8da1140ccb52a63d64e0058",
+    "characters": 219,
     "font": "Noto Sans SC (TrueType).otf"
   },
   {
     "file": "geology/operation-trail-profile.svg",
-    "source_sha256": "0c423a21ede11b800db64354293fdd6d644988b8d7bb9646513aa46a3b22d5fc",
-    "result_sha256": "10e7bff797d39c8f32a8facbc6a970c138b545cc30f7fcb008501296d6a1df5c",
-    "characters": 23,
+    "source_sha256": "ebf7fc7bcea4c82634e2aa53661b6a92e13b818d9f42124ca59c6f0c33082fb4",
+    "result_sha256": "55efb5ca5eebd616bc7db5e8ed28b5ce7f2d2b06b587db07735a07f66ba1d38e",
+    "characters": 267,
     "font": "Noto Sans SC (TrueType).otf"
   }
 ]

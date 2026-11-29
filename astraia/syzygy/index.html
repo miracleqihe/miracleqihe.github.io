@@ -304,10 +304,10 @@
     }
   </style>
   <script id="astraia-r2-assets" type="application/json">{}</script>
-  <script type="module" crossorigin src="/astraia/assets/index-DyQCJS2O.js"></script>
-  <link rel="modulepreload" crossorigin href="/astraia/assets/engraving-BRCNr8A-.js">
-  <link rel="stylesheet" crossorigin href="/astraia/assets/engraving-49Kme0xh.css">
-  <link rel="stylesheet" crossorigin href="/astraia/assets/index-egB_2ig6.css">
+  <script type="module" crossorigin src="/astraia/assets/index-B-xc1Nmx.js"></script>
+  <link rel="modulepreload" crossorigin href="/astraia/assets/engraving-BBBFlisW.js">
+  <link rel="stylesheet" crossorigin href="/astraia/assets/engraving-B7rTBrH6.css">
+  <link rel="stylesheet" crossorigin href="/astraia/assets/index-CABQlSUj.css">
 </head>
 <body data-left-open="false">
 
@@ -345,9 +345,31 @@
     </div>
   </aside>
 
-  <!-- 2. ASTROLABE DEGREE RULER & SHAN-HAI PAINTED SCROLL HORIZON -->
+  <!-- 2. ASTROLABE DEGREE RULER & DUAL ATMOSPHERE HORIZONS (✦ 星野 / 印 山海) -->
   <div class="astrolabe-bezel">
     <div class="bezel-scale-top"></div>
+  </div>
+  <div id="cosmos-horizon" class="cosmos-horizon" aria-hidden="true">
+    <div class="cosmos-nebula-veil"></div>
+    <svg class="cosmos-meridian" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+      <circle cx="720" cy="540" r="468" stroke="#cfa962" stroke-width="0.75" stroke-opacity="0.18" stroke-dasharray="2 7"/>
+      <circle cx="720" cy="540" r="438" stroke="#9eb6f8" stroke-width="0.65" stroke-opacity="0.14"/>
+      <ellipse cx="720" cy="532" rx="590" ry="268" transform="rotate(-11 720 532)" stroke="#d6b678" stroke-width="0.7" stroke-opacity="0.15" stroke-dasharray="10 6 2 6"/>
+      <path d="M720 62l2.6 6.4 6.4 2.6-6.4 2.6-2.6 6.4-2.6-6.4-6.4-2.6 6.4-2.6z" fill="#f0d79c" fill-opacity="0.46"/>
+    </svg>
+    <div class="cosmos-corners">
+      <svg class="cosmos-corner corner-nw" viewBox="0 0 28 28" fill="none"><path d="M1 25V5a4 4 0 0 1 4-4h20" stroke="currentColor" stroke-width="1"/><path d="M6 21V9.5A3.5 3.5 0 0 1 9.5 6H21" stroke="#9eb6f8" stroke-width="0.75" stroke-dasharray="2.5 2"/><circle cx="6" cy="6" r="1.4" fill="#f0d79c"/></svg>
+      <svg class="cosmos-corner corner-ne" viewBox="0 0 28 28" fill="none"><path d="M1 25V5a4 4 0 0 1 4-4h20" stroke="currentColor" stroke-width="1"/><path d="M6 21V9.5A3.5 3.5 0 0 1 9.5 6H21" stroke="#9eb6f8" stroke-width="0.75" stroke-dasharray="2.5 2"/><circle cx="6" cy="6" r="1.4" fill="#f0d79c"/></svg>
+      <svg class="cosmos-corner corner-sw" viewBox="0 0 28 28" fill="none"><path d="M1 25V5a4 4 0 0 1 4-4h20" stroke="currentColor" stroke-width="1"/><path d="M6 21V9.5A3.5 3.5 0 0 1 9.5 6H21" stroke="#9eb6f8" stroke-width="0.75" stroke-dasharray="2.5 2"/><circle cx="6" cy="6" r="1.4" fill="#f0d79c"/></svg>
+      <svg class="cosmos-corner corner-se" viewBox="0 0 28 28" fill="none"><path d="M1 25V5a4 4 0 0 1 4-4h20" stroke="currentColor" stroke-width="1"/><path d="M6 21V9.5A3.5 3.5 0 0 1 9.5 6H21" stroke="#9eb6f8" stroke-width="0.75" stroke-dasharray="2.5 2"/><circle cx="6" cy="6" r="1.4" fill="#f0d79c"/></svg>
+    </div>
+    <span class="cosmos-compass-mark cosmos-north">北极 · 紫微垣</span>
+    <span class="cosmos-compass-mark cosmos-south">南天 · 银汉津</span>
+    <span class="cosmos-compass-mark cosmos-west">西陆 · 璇玑崖</span>
+    <span class="cosmos-compass-mark cosmos-east">东陆 · 观星屿</span>
+    <div class="cosmos-scroll-mist"></div>
+    <div class="cosmos-wing cosmos-wing-west"></div>
+    <div class="cosmos-wing cosmos-wing-east"></div>
   </div>
   <div id="shanhai-horizon" class="shanhai-horizon" aria-hidden="true">
     <div class="shanhai-corners">
@@ -424,7 +446,7 @@
     <div class="syzygy-header-actions flex items-center gap-1.5 shrink-0">
       <div id="ui-mode-switch" class="mode-theme-switch" role="group" aria-label="视界意境切换">
         <button type="button" data-ui-mode="cosmos" aria-pressed="false" title="星野界膜 · 流体星轨玻璃"><span aria-hidden="true">✦</span><span>星野</span></button>
-        <button type="button" data-ui-mode="shanhai" aria-pressed="true" title="山海绘卷 · 古刻泥金星图"><span class="mode-seal-mark" aria-hidden="true">印</span><span>山海</span></button>
+        <button type="button" data-ui-mode="shanhai" aria-pressed="true" title="山海绘卷 · 古刻泥金星图"><span class="mode-seal-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1.5 12.5 5.7 5.6 8 8.6 10 5.8 14.5 12.5Z" /></svg></span><span>山海</span></button>
       </div>
       <a id="btn-classic-view" class="ctl-btn syzygy-classic" href="../?view=life" title="返回精查图谱（真地图、四层切片、年代轴与双卷宗取证）">◈ 精查图谱</a>
       <button id="btn-mobile-tools" class="ctl-btn syzygy-tools-toggle" type="button" aria-expanded="false" aria-controls="syzygy-extra-tools">☷ 工具</button>
