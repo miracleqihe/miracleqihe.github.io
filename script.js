@@ -137,16 +137,20 @@
     contactEmail.querySelector("span").textContent = profile.email || "Add your email";
 
     const scholarHero = document.getElementById("scholar-hero-link");
-    if (safeUrl(links.scholar, false)) {
-      scholarHero.href = links.scholar;
-      scholarHero.target = "_blank";
-      scholarHero.rel = "noopener noreferrer";
-      scholarHero.querySelector("span").textContent = "Google Scholar";
+    if (configureExternalLink(scholarHero, links.scholar)) {
+      scholarHero.relList.add("me");
     } else {
       scholarHero.href = "#papers";
       scholarHero.removeAttribute("target");
       scholarHero.removeAttribute("rel");
-      scholarHero.querySelector("span").textContent = "View publications";
+      scholarHero.replaceChildren("View publications", icon("arrow-down-right"));
+    }
+
+    const orcidHero = document.getElementById("orcid-hero-link");
+    orcidHero.hidden = !configureExternalLink(orcidHero, links.orcid);
+    if (!orcidHero.hidden) {
+      orcidHero.relList.add("me");
+      orcidHero.title = links.orcid;
     }
 
     renderEducation(data.education);
@@ -403,6 +407,8 @@
       const link = document.createElement("a");
       if (!configureExternalLink(link, url)) return;
       link.textContent = label;
+      if (url === links.scholar || url === links.orcid) link.relList.add("me");
+      if (url === links.orcid) link.title = url;
       container.append(link);
     });
   }

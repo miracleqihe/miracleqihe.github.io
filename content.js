@@ -174,8 +174,8 @@ window.SITE_CONTENT = {
   ],
   "links": {
     "github": "https://github.com/miracleqihe",
-    "scholar": "",
-    "orcid": "",
+    "scholar": "https://scholar.google.com/citations?user=ldggymgAAAAJ",
+    "orcid": "https://orcid.org/0009-0007-8983-2266",
     "linkedin": "",
     "cv": ""
   }

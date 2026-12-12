@@ -322,11 +322,20 @@ img {
   line-height: 1.7;
 }
 
-.hero-actions {
+.hero-actions,
+.academic-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 24px;
+}
+
+.hero-actions {
   margin-top: 28px;
+}
+
+.academic-links a:hover svg {
+  transform: translate(3px, -3px);
 }
 
 .button {
@@ -1334,9 +1343,9 @@ img {
   }
 
   .hero {
-    height: 84svh;
-    min-height: 520px;
-    max-height: 720px;
+    height: auto;
+    min-height: clamp(520px, 84svh, 720px);
+    max-height: none;
     align-items: flex-start;
   }
 
@@ -1381,8 +1390,13 @@ img {
     line-height: 1.55;
   }
 
-  .hero-actions {
+  .hero-actions,
+  .academic-links {
     gap: 16px;
+  }
+
+  .hero-actions {
+    padding-right: 108px;
     margin-top: 20px;
   }
 
@@ -1570,6 +1584,7 @@ img {
   }
 
   .hero-actions {
+    padding-right: 94px;
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
@@ -1577,6 +1592,10 @@ img {
 
   .hero-copy {
     padding-bottom: 116px;
+  }
+
+  .academic-links svg {
+    display: none;
   }
 
   .portrait-button {
