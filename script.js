@@ -1,487 +1,334 @@
-(function () {
-  "use strict";
+(() => {
+  'use strict';
+  const content = window.SITE_CONTENT || {};
+  const { profile = {}, sections: titles = {}, links: profiles = {} } = content;
+  const list = key => Array.isArray(content[key]) ? content[key] : [];
+  const byId = id => document.getElementById(id);
+  const clone = id => byId(id).content.firstElementChild.cloneNode(true);
+  document.documentElement.dataset.pageMode = 'public';
 
-  const content = normalizeContent(window.SITE_CONTENT);
-  const elements = {
-    header: document.getElementById("site-header"),
-    menuToggle: document.getElementById("menu-toggle"),
-    primaryNav: document.getElementById("primary-nav"),
-    heroMedia: document.getElementById("hero-media"),
-    toast: document.getElementById("toast")
-  };
-  let toastTimer = null;
-
-  document.documentElement.dataset.pageMode = "public";
-
-  function normalizeContent(value) {
-    const source = value && typeof value === "object" ? value : {};
-    return {
-      profile: source.profile && typeof source.profile === "object" ? source.profile : {},
-      sections: source.sections && typeof source.sections === "object" ? source.sections : {},
-      education: Array.isArray(source.education) ? source.education : [],
-      papers: Array.isArray(source.papers) ? source.papers : [],
-      works: Array.isArray(source.works) ? source.works : [],
-      links: source.links && typeof source.links === "object" ? source.links : {}
-    };
+  function urlFor(value, image = false) {
+    const url = String(value || '').trim();
+    if (/[\r\n]/.test(url)) return '';
+    if (image && /^data:image\/(?:png|jpe?g|webp|gif);base64,/i.test(url)) return url;
+    if (/^(?:https?:\/\/|assets\/|\.\.?\/|\/(?!\/)|#)/i.test(url)) return url;
+    return '';
   }
 
-  function setText(id, value) {
-    const node = document.getElementById(id);
-    if (node) node.textContent = value || "";
+  function resource(url, text, arrow = false) {
+    const el = document.createElement(urlFor(url) ? 'a' : 'span');
+    if (el.tagName === 'A') {
+      el.href = urlFor(url);
+      el.target = '_blank';
+      el.rel = 'noopener noreferrer';
+    }
+    el.textContent = text;
+    if (arrow && el.href) el.append(clone('external-icon'));
+    return el;
   }
 
-  function safeUrl(value, allowImageData) {
-    const url = String(value || "").trim();
-    if (!url) return "";
-    if (allowImageData && /^data:image\/(png|jpe?g|webp|gif);base64,/i.test(url)) return url;
-    if (/^https?:\/\//i.test(url)) return url;
-    if (/^(mailto:|#|\/|\.\/|\.\.\/)/i.test(url)) return url;
-    if (!/^[a-z][a-z0-9+.-]*:/i.test(url) && !url.startsWith("//") && !/[\r\n]/.test(url)) return url;
-    return "";
+  function emphasize(el, text, term, tag) {
+    const index = text.indexOf(term);
+    if (index === -1) {
+      el.textContent = text;
+      return;
+    }
+    const word = document.createElement(tag);
+    word.textContent = term;
+    el.replaceChildren(text.slice(0,index), word, text.slice(index+term.length));
   }
 
-  function emailHref(email) {
-    const cleaned = String(email || "").trim().replace(/[\r\n]/g, "");
-    return cleaned ? "mailto:" + cleaned : "#contact";
-  }
-
-  function icon(name) {
-    const node = document.createElement("i");
-    node.setAttribute("data-lucide", name);
-    node.setAttribute("aria-hidden", "true");
-    return node;
-  }
-
-  function refreshIcons(root) {
-    if (window.lucide && typeof window.lucide.createIcons === "function") {
-      window.lucide.createIcons({
-        attrs: { "aria-hidden": "true" },
-        root: root || document
-      });
+  function renderProfile() {
+    const name = profile.name || 'Keheng Zhu';
+    const parts = name.trim().split(/\s+/);
+    const last = parts.pop();
+    byId('person-name').firstChild.nodeValue = parts.length ? parts.join(' ') + ' ' : '';
+    document.querySelector('.surname').firstChild.nodeValue = last;
+    document.querySelector('.identity span').textContent = name;
+    document.querySelector('.identity').setAttribute('aria-label', name + ', home');
+    document.querySelector('.copyright').textContent = '© ' + new Date().getFullYear() + ' ' + name;
+    byId('hero-media').src = urlFor(profile.heroImage, true) || 'assets/campus.jpg';
+    const avatar = urlFor(profile.avatar, true);
+    if (avatar) {
+      byId('profile-avatar').src = avatar;
+      byId('profile-avatar').hidden = false;
+    }
+    if (profile.bio) {
+      emphasize(byId('hero-bio'), profile.bio.replace('I study', 'I\u00a0study'), 'geometric topology', 'em');
+      document.querySelector('meta[name="description"]').content = profile.bio;
+    }
+    const interests = document.querySelector('.interests');
+    interests.hidden = !profile.interests;
+    interests.textContent = profile.interests || '';
+    for (const key of ['education','works','papers']) {
+      if (titles[key+'Title']) byId(key+'-title').textContent = titles[key+'Title'];
+    }
+    const email = String(profile.email || '').replace(/[\r\n]/g,'').trim();
+    if (email) {
+      byId('email-link').href = byId('contact-email').href = 'mailto:' + email;
+      byId('email-link').title = email;
+      byId('contact-email').querySelector('span').textContent = email;
+    }
+    for (const link of document.querySelectorAll('[data-profile]')) {
+      const url = urlFor(profiles[link.dataset.profile]);
+      if (url) {
+        link.href = link.title = url;
+      } else if (link.id === 'scholar-hero-link') {
+        link.href = '#papers';
+        link.textContent = 'View publications';
+        for (const attr of ['rel','target','title']) link.removeAttribute(attr);
+      } else {
+        link.hidden = true;
+      }
+    }
+    for (const [key,label] of [['linkedin','LinkedIn'],['cv','CV']]) {
+      if (urlFor(profiles[key])) document.querySelector('footer .contact-row').append(resource(profiles[key],label,true));
     }
   }
 
-  function configureExternalLink(link, url) {
-    const safe = safeUrl(url, false);
-    if (!safe) return false;
-    link.href = safe;
-    if (/^https?:\/\//i.test(safe)) {
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-    }
-    return true;
+  function renderEducation(item) {
+    const row = clone('education-template');
+    const detail = (item.description || '').trim().replace(/^Research focus:\s*/,'');
+    row.querySelector('.period').textContent = (item.period || '').replace(' — ','–');
+    row.querySelector('h3').textContent = item.institution;
+    row.querySelector('p').textContent = [item.degree,detail].filter(Boolean).join(' · ');
+    row.querySelector('.place').textContent = item.location || '';
+    return row;
   }
 
-  function applyContent(data) {
-    const profile = data.profile;
-    const sections = data.sections;
-    const links = data.links;
-    const name = profile.name || "Your Name";
-    const nameZh = profile.nameZh || "";
-    const initials = profile.initials || initialsFromName(name);
-    const pageFocus = profile.role || "Geometric Topology";
-    const pageTitle = name + " | " + pageFocus;
+  function renderWork(item) {
+    const row = clone('work-template');
+    row.querySelector('h3').append(resource(item.linkUrl,item.title,true));
+    row.querySelector('p').textContent = item.description || '';
+    return row;
+  }
 
-    document.documentElement.lang = /[\u3400-\u9fff]/.test(name + nameZh) ? "zh-CN" : "en";
-    document.title = pageTitle;
+  function paperKind(paper) {
+    if (paper.status === 'To appear') return 'forthcoming';
+    return paper.venue === 'Preprint' || !paper.venue ? 'preprint' : 'published';
+  }
 
-    const description = document.querySelector('meta[name="description"]');
-    const ogTitle = document.querySelector('meta[property="og:title"]');
-    const ogDescription = document.querySelector('meta[property="og:description"]');
-    if (description) description.content = profile.bio || "Academic personal homepage";
-    if (ogTitle) ogTitle.content = pageTitle;
-    if (ogDescription) ogDescription.content = profile.bio || "Research, publications, and selected works.";
+  function renderPaper(paper) {
+    const row = clone('paper-template');
+    const kind = row.dataset.kind = paperKind(paper);
+    const type = kind === 'forthcoming' ? 'To appear' : paper.status || (kind === 'preprint' ? 'Preprint' : 'Published');
+    const meta = row.querySelector('.paper-meta');
+    meta.querySelector('.type').textContent = type;
+    const journal = [paper.venue, paper.volume && 'vol. '+paper.volume, paper.issue && 'no. '+paper.issue,
+      paper.pages && 'pp. '+paper.pages].filter(Boolean).join(', ');
+    if (journal && kind !== 'preprint') {
+      const venue = document.createElement('span');
+      venue.className = 'journal';
+      if (kind === 'forthcoming') {
+        const prefix = document.createElement('span');
+        prefix.className = 'sr-only';
+        prefix.textContent = 'in the ';
+        venue.append(prefix);
+      }
+      venue.append(journal);
+      meta.append(venue);
+    }
+    if (paper.year) {
+      const year = document.createElement('span');
+      year.className = 'year';
+      year.textContent = paper.year;
+      meta.append(year);
+    }
 
-    setText("nav-name", name);
-    setText("hero-name", name);
-    setText("hero-name-zh", nameZh);
-    document.getElementById("hero-name-zh").hidden = !nameZh;
-    setText("hero-role", profile.role);
-    setText("hero-institution", profile.institution);
-    setText("hero-bio", profile.bio);
-    setText("profile-location", profile.location);
-    setText("portrait-fallback", initials);
-    setText("footer-name", name);
-    setText("education-title", sections.educationTitle);
-    setText("education-intro", sections.educationIntro);
-    setText("papers-title", sections.papersTitle);
-    setText("papers-intro", sections.papersIntro);
-    setText("works-title", sections.worksTitle);
-    setText("works-intro", sections.worksIntro);
-    setText("contact-title", sections.contactTitle);
-    setText("contact-text", sections.contactText);
-
-    const heroImage = safeUrl(profile.heroImage, true) || "assets/campus.jpg";
-    const escapedHeroImage = heroImage.replace(/["\\]/g, "\\$&");
-    elements.heroMedia.style.backgroundImage = 'url("' + escapedHeroImage + '")';
-
-    const avatar = document.getElementById("profile-avatar");
-    const avatarFallback = document.getElementById("portrait-fallback");
-    const avatarUrl = safeUrl(profile.avatar, true);
-    avatar.alt = name + " profile portrait";
-    if (avatarUrl) {
-      avatar.src = avatarUrl;
-      avatar.hidden = false;
-      avatarFallback.hidden = true;
+    const doi = urlFor(paper.doiUrl);
+    const arxiv = urlFor(paper.arxivUrl);
+    const primary = doi || arxiv || urlFor(paper.projectUrl) || urlFor(paper.pdfUrl);
+    const title = resource(primary,'');
+    const text = paper.title.replaceAll('Edwards-Anderson','Edwards–Anderson');
+    const formula = '1 + 1/d';
+    if (text.includes(formula)) {
+      const [first,second] = text.split(formula);
+      const math = document.createElement('span');
+      math.style.whiteSpace = 'nowrap';
+      emphasize(math,formula,'d','i');
+      title.append(first,math,second);
     } else {
-      avatar.removeAttribute("src");
-      avatar.hidden = true;
-      avatarFallback.hidden = false;
+      title.textContent = text;
+    }
+    row.querySelector('h3').append(title);
+    emphasize(row.querySelector('.authors'),paper.authors || '','K. Zhu','strong');
+    if (paper.abstract) {
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = 'Abstract';
+      details.append(summary,paper.abstract);
+      row.querySelector('.paper-details').append(details);
     }
 
-    const mailHref = emailHref(profile.email);
-    const heroEmail = document.getElementById("email-link");
-    const contactEmail = document.getElementById("contact-email");
-    heroEmail.href = mailHref;
-    contactEmail.href = mailHref;
-    contactEmail.querySelector("span").textContent = profile.email || "Add your email";
-
-    const scholarHero = document.getElementById("scholar-hero-link");
-    if (configureExternalLink(scholarHero, links.scholar)) {
-      scholarHero.relList.add("me");
-    } else {
-      scholarHero.href = "#papers";
-      scholarHero.removeAttribute("target");
-      scholarHero.removeAttribute("rel");
-      scholarHero.replaceChildren("View publications", icon("arrow-down-right"));
+    const cite = row.querySelector('[data-citation]');
+    const id = arxiv.split('/').pop();
+    for (const [label,url] of [['DOI',doi],['arXiv',arxiv],['PDF',paper.pdfUrl],['Code',paper.codeUrl],['Project',paper.projectUrl]]) {
+      if (!urlFor(url)) continue;
+      const link = resource(url,label,true);
+      if (label === 'arXiv') link.setAttribute('aria-label','arXiv ' + id);
+      cite.before(link);
     }
-
-    const orcidHero = document.getElementById("orcid-hero-link");
-    orcidHero.hidden = !configureExternalLink(orcidHero, links.orcid);
-    if (!orcidHero.hidden) {
-      orcidHero.relList.add("me");
-      orcidHero.title = links.orcid;
+    const source = kind === 'forthcoming' ? 'To appear in the ' + journal : kind === 'preprint' ? type : journal;
+    const year = paper.year ? ' (' + paper.year + ')' : '';
+    cite.dataset.citation = [paper.authors && paper.authors + '.',paper.title + '.',source + year + '.',
+      id && 'arXiv:' + id + '.',primary].filter(Boolean).join(' ');
+    cite.setAttribute('aria-label','Cite ' + paper.title);
+    if (paper.bibtex) {
+      const bibtex = document.createElement('button');
+      bibtex.type = 'button';
+      bibtex.dataset.bibtex = 'true';
+      bibtex.dataset.citation = paper.bibtex;
+      bibtex.textContent = 'BibTeX';
+      cite.after(bibtex);
     }
-
-    renderEducation(data.education);
-    renderPapers(data.papers);
-    renderWorks(data.works);
-    renderSocialLinks(links);
-    updateStructuredData(data);
-    refreshIcons();
+    return row;
   }
 
-  function updateStructuredData(data) {
-    let node = document.getElementById("structured-data");
-    if (!node) {
-      node = document.createElement("script");
-      node.id = "structured-data";
-      node.type = "application/ld+json";
-      document.head.append(node);
-    }
-
-    const sameAs = Object.values(data.links)
-      .map((url) => safeUrl(url, false))
-      .filter((url) => /^https?:\/\//i.test(url));
-    const bio = String(data.profile.bio || "").toLowerCase();
-    const knownTopics = [
-      ["Geometric topology", "geometric topology"],
-      ["Borel conjecture", "borel conjecture"],
-      ["Non-positive curvature", "non-positive curvature"],
-      ["Probability", "probability"],
-      ["Mathematical physics", "mathematical physics"],
-      ["Combinatorics", "combinatorics"]
-    ].filter((topic) => bio.includes(topic[1])).map((topic) => topic[0]);
-
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      name: data.profile.name || "Your Name",
-      alternateName: data.profile.nameZh || undefined,
-      url: "https://miracleqihe.github.io/",
-      email: data.profile.email ? emailHref(data.profile.email) : undefined,
-      jobTitle: data.profile.role || undefined,
-      affiliation: data.profile.institution ? { "@type": "Organization", name: data.profile.institution } : undefined,
-      knowsAbout: knownTopics,
-      sameAs,
-      alumniOf: data.education.filter((item) => item.institution).map((item) => ({
-        "@type": "EducationalOrganization",
-        name: item.institution
-      })),
-      hasPart: data.papers.filter((paper) => paper.title).map((paper) => ({
-        "@type": "ScholarlyArticle",
-        headline: paper.title,
-        author: paper.authors || undefined,
-        datePublished: paper.year || undefined,
-        creativeWorkStatus: paper.status || undefined,
-        isPartOf: paper.venue ? { "@type": "Periodical", name: paper.venue } : undefined,
-        identifier: safeUrl(paper.doiUrl, false) || undefined,
-        url: safeUrl(paper.projectUrl || paper.doiUrl || paper.arxivUrl || paper.pdfUrl, false) || undefined,
-        abstract: paper.abstract || undefined
-      }))
-    };
+  function updateSchema() {
+    const node = byId('structured-data');
+    const schema = JSON.parse(node.textContent);
+    schema.name = profile.name || schema.name;
+    if (profile.nameZh) schema.alternateName = profile.nameZh;
+    if (profile.role) schema.jobTitle = profile.role;
+    schema.email = byId('email-link').href;
+    if (profile.institution) schema.affiliation.name = profile.institution;
+    schema.sameAs = Object.values(profiles).filter(url=>/^https?:\/\//i.test(urlFor(url)));
+    schema.alumniOf = list('education').filter(e=>e.institution).map(e=>({
+      '@type':'EducationalOrganization', name:e.institution
+    }));
+    schema.hasPart = list('papers').filter(p=>p.title).map(p=>({
+      '@type':'ScholarlyArticle', headline:p.title, author:p.authors || undefined,
+      datePublished:p.year || undefined, creativeWorkStatus:p.status || undefined,
+      isPartOf:p.venue && p.venue!=='Preprint' ? {'@type':'Periodical',name:p.venue} : undefined,
+      identifier:urlFor(p.doiUrl) || urlFor(p.arxivUrl) || undefined,
+      url:urlFor(p.doiUrl || p.arxivUrl || p.projectUrl || p.pdfUrl) || undefined,
+      abstract:p.abstract || undefined
+    }));
     node.textContent = JSON.stringify(schema);
   }
 
-  function initialsFromName(name) {
-    const pieces = String(name || "").trim().split(/\s+/).filter(Boolean);
-    if (!pieces.length) return "YN";
-    if (pieces.length === 1) return pieces[0].slice(0, 2).toUpperCase();
-    return (pieces[0][0] + pieces[pieces.length - 1][0]).toUpperCase();
+  renderProfile();
+  updateSchema();
+  byId('education-list').replaceChildren(...list('education').map(renderEducation));
+  byId('works-list').replaceChildren(...list('works').map(renderWork));
+  const publications = list('papers').filter(p=>p.title);
+  byId('paper-list').replaceChildren(...publications.map(renderPaper));
+  for (const count of document.querySelectorAll('[data-filter] sup')) {
+    const key = count.parentElement.dataset.filter;
+    count.textContent = publications.filter(p=>key==='all' || paperKind(p)===key).length;
   }
 
-  function emptyState(text) {
-    const node = document.createElement("p");
-    node.className = "empty-state";
-    node.textContent = text;
-    return node;
-  }
+  const masthead = document.querySelector('.masthead');
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('navigation');
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const sections = links.map(link=>document.querySelector(link.hash));
 
-  function renderEducation(items) {
-    const list = document.getElementById("education-list");
-    list.replaceChildren();
-    if (!items.length) {
-      list.append(emptyState("Education entries will appear here."));
-      return;
+  function setMenu(expanded) {
+    toggle.setAttribute('aria-expanded',String(expanded));
+    toggle.setAttribute('aria-label',expanded ? 'Hide navigation' : 'Show navigation');
+  }
+  toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  masthead.addEventListener('focusout',event=>{
+    if (event.relatedTarget && !masthead.contains(event.relatedTarget)) setMenu(false);
+  });
+  document.addEventListener('click',event=>{
+    if (!toggle.contains(event.target)) setMenu(false);
+  });
+  document.addEventListener('keydown',event=>{
+    if (event.key==='Escape' && toggle.getAttribute('aria-expanded')==='true') {
+      setMenu(false);
+      toggle.focus();
     }
+  });
 
-    items.forEach((item) => {
-      const entry = document.createElement("article");
-      entry.className = "timeline-entry";
-      const period = document.createElement("p");
-      period.className = "timeline-period";
-      period.textContent = item.period || "";
-      const body = document.createElement("div");
-      body.className = "timeline-content";
-      const degree = document.createElement("h3");
-      degree.textContent = item.degree || "Untitled degree";
-      const school = document.createElement("p");
-      school.className = "timeline-school";
-      school.textContent = item.institution || "";
-      const location = document.createElement("p");
-      location.className = "timeline-location";
-      location.textContent = item.location || "";
-      const detail = document.createElement("p");
-      detail.className = "timeline-description";
-      detail.textContent = item.description || "";
+  let lastSection = -1;
+  function highlightSection() {
+    masthead.classList.toggle('is-pinned',window.scrollY>12);
+    const atEnd = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight-1;
+    const above = sections.filter(section=>section.getBoundingClientRect().top <= masthead.offsetHeight + 60);
+    const index = atEnd ? links.length-1 : Math.max(0,above.length-1);
+    if (lastSection===index) return;
+    links.forEach(link=>link.removeAttribute('aria-current'));
+    links[index].setAttribute('aria-current','location');
+    lastSection=index;
+  }
+  window.addEventListener('scroll',highlightSection,{passive:true});
+  window.addEventListener('resize',()=>{
+    if (innerWidth>740) setMenu(false);
+    highlightSection();
+  });
+  document.fonts.ready.then(highlightSection);
+  highlightSection();
 
-      body.append(degree);
-      if (item.institution) body.append(school);
-      if (item.location) body.append(location);
-      if (item.description) body.append(detail);
-      entry.append(period, body);
-      list.append(entry);
+  const papers = Array.from(document.querySelectorAll('.paper'));
+  const filters = Array.from(document.querySelectorAll('[data-filter]'));
+  const bar = document.querySelector('.filters');
+  function positionSelection(animate = false) {
+    const selected = bar.querySelector('[aria-pressed="true"]');
+    const bounds = selected.getBoundingClientRect();
+    bar.classList.toggle('transitioning',animate);
+    bar.style.setProperty('--offset',(bounds.left - bar.getBoundingClientRect().left) + 'px');
+    bar.style.setProperty('--size',bounds.width + 'px');
+  }
+  const layoutObserver = new ResizeObserver(()=>positionSelection());
+  filters.forEach(button=>layoutObserver.observe(button));
+  positionSelection();
+  bar.addEventListener('keydown',event=>{
+    const i = filters.indexOf(event.target);
+    const destination = {ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:filters.length-1}[event.key];
+    if (i<0 || !Number.isInteger(destination)) return;
+    event.preventDefault();
+    const next = filters[(destination+filters.length)%filters.length];
+    next.focus();
+    next.click();
+  });
+  for (const filter of filters) {
+    filter.addEventListener('click',()=>{
+      const kind = filter.dataset.filter;
+      for (const button of filters) button.setAttribute('aria-pressed',String(button===filter));
+      positionSelection(true);
+      let visible = 0;
+      for (const paper of papers) {
+        paper.hidden = kind !== 'all' && paper.dataset.kind !== kind;
+        if (!paper.hidden) visible++;
+      }
+      document.getElementById('paper-count').textContent = visible === 1 ? '1 paper' : visible + ' papers';
+      highlightSection();
     });
   }
 
-  function citationText(paper) {
-    const journalParts = [];
-    if (paper.volume) journalParts.push("vol. " + paper.volume);
-    if (paper.issue) journalParts.push("no. " + paper.issue);
-    if (paper.pages) journalParts.push("pp. " + paper.pages);
-    const detail = journalParts.length ? ", " + journalParts.join(", ") : "";
-    return (paper.year ? " (" + paper.year + ")" : "") + detail;
-  }
-
-  function paperLink(label, url, iconName) {
-    const link = document.createElement("a");
-    link.className = "paper-link";
-    if (!configureExternalLink(link, url)) return null;
-    link.append(icon(iconName), document.createTextNode(label));
-    return link;
-  }
-
-  function renderPapers(items) {
-    const list = document.getElementById("paper-list");
-    list.replaceChildren();
-    if (!items.length) {
-      list.append(emptyState("Publication entries will appear here."));
-      return;
-    }
-
-    items.forEach((paper) => {
-      const entry = document.createElement("article");
-      entry.className = "paper-entry";
-      const number = document.createElement("div");
-      number.className = "paper-number";
-      number.setAttribute("aria-hidden", "true");
-      const main = document.createElement("div");
-      main.className = "paper-main";
-      const title = document.createElement("h3");
-      title.textContent = paper.title || "Untitled publication";
-      const authors = document.createElement("p");
-      authors.className = "paper-authors";
-      authors.textContent = paper.authors || "";
-      const citation = document.createElement("p");
-      citation.className = "paper-citation";
-      const forthcoming = paper.status === "To appear" && paper.venue;
-      if (forthcoming) citation.append("To appear in the ");
-      if (paper.venue) {
-        const venue = document.createElement("em");
-        venue.textContent = paper.venue;
-        citation.append(venue);
-      }
-      citation.append(document.createTextNode(citationText(paper)));
-
-      main.append(title);
-      if (paper.authors) main.append(authors);
-      if (paper.venue || paper.year || paper.volume || paper.issue || paper.pages) main.append(citation);
-      if (paper.status && !forthcoming) {
-        const status = document.createElement("span");
-        status.className = "status-badge";
-        status.textContent = paper.status;
-        main.append(status);
-      }
-      if (paper.abstract) {
-        const details = document.createElement("details");
-        details.className = "paper-abstract";
-        const summary = document.createElement("summary");
-        summary.textContent = "Abstract";
-        const abstract = document.createElement("p");
-        abstract.textContent = paper.abstract;
-        details.append(summary, abstract);
-        main.append(details);
-      }
-
-      const links = document.createElement("div");
-      links.className = "paper-links";
-      [
-        paperLink("DOI", paper.doiUrl, "badge-check"),
-        paperLink("arXiv", paper.arxivUrl, "file-text"),
-        paperLink("PDF", paper.pdfUrl, "file-text"),
-        paperLink("Code", paper.codeUrl, "github"),
-        paperLink("Project", paper.projectUrl, "external-link")
-      ].filter(Boolean).forEach((link) => links.append(link));
-      if (paper.bibtex) {
-        const bibtex = document.createElement("button");
-        bibtex.type = "button";
-        bibtex.className = "bibtex-button";
-        bibtex.append(icon("copy"), document.createTextNode("BibTeX"));
-        bibtex.addEventListener("click", () => copyText(paper.bibtex));
-        links.append(bibtex);
-      }
-
-      entry.append(number, main, links);
-      list.append(entry);
+  const dialog = document.getElementById('citation-dialog');
+  const reference = document.getElementById('reference');
+  const feedback = document.getElementById('copy-result');
+  for (const cite of document.querySelectorAll('[data-citation]')) {
+    cite.addEventListener('click',()=>{
+      feedback.textContent='';
+      reference.textContent=cite.dataset.citation;
+      document.getElementById("citation-heading").textContent=cite.dataset.bibtex ? "BibTeX" : "Cite this paper";
+      dialog.showModal();
     });
   }
-
-  function renderWorks(items) {
-    const list = document.getElementById("works-list");
-    list.replaceChildren();
-    if (!items.length) {
-      list.append(emptyState("Selected work will appear here."));
-      return;
-    }
-
-    items.forEach((work) => {
-      const entry = document.createElement("article");
-      entry.className = "work-entry";
-      const meta = document.createElement("p");
-      meta.className = "work-meta";
-      const type = document.createElement("span");
-      type.textContent = work.type || "Selected work";
-      const year = document.createElement("span");
-      year.textContent = work.year || "";
-      meta.append(type, year);
-      const title = document.createElement("h3");
-      title.textContent = work.title || "Untitled work";
-      const description = document.createElement("p");
-      description.className = "work-description";
-      description.textContent = work.description || "";
-      entry.append(meta, title);
-      if (work.description) entry.append(description);
-
-      const linkUrl = safeUrl(work.linkUrl, false);
-      if (linkUrl) {
-        const link = document.createElement("a");
-        link.className = "text-link";
-        configureExternalLink(link, linkUrl);
-        link.append(document.createTextNode(work.linkLabel || "View work"), icon("arrow-up-right"));
-        entry.append(link);
-      }
-      list.append(entry);
-    });
-  }
-
-  function renderSocialLinks(links) {
-    const container = document.getElementById("social-links");
-    container.replaceChildren();
-    [
-      ["GitHub", links.github],
-      ["Google Scholar", links.scholar],
-      ["ORCID", links.orcid],
-      ["LinkedIn", links.linkedin],
-      ["CV", links.cv]
-    ].forEach(([label, url]) => {
-      const link = document.createElement("a");
-      if (!configureExternalLink(link, url)) return;
-      link.textContent = label;
-      if (url === links.scholar || url === links.orcid) link.relList.add("me");
-      if (url === links.orcid) link.title = url;
-      container.append(link);
-    });
-  }
-
-  async function copyText(text) {
+  dialog.querySelector('[data-dismiss]').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  dialog.querySelector('[data-copy]').addEventListener('click',async()=>{
     try {
-      await navigator.clipboard.writeText(text);
-      showToast("BibTeX copied");
-    } catch (error) {
-      const helper = document.createElement("textarea");
-      helper.value = text;
-      helper.setAttribute("readonly", "");
-      helper.style.position = "fixed";
-      helper.style.opacity = "0";
-      document.body.append(helper);
-      helper.select();
-      document.execCommand("copy");
-      helper.remove();
-      showToast("BibTeX copied");
+      await navigator.clipboard.writeText(reference.textContent);
+      feedback.textContent='Copied';
+    } catch {
+      const selection = getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(reference);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      let copied = false;
+      try { copied = document.execCommand('copy'); } catch {}
+      feedback.textContent = copied ? 'Copied' : 'Use Ctrl+C or ⌘C to copy';
     }
-  }
-
-  function showToast(message) {
-    window.clearTimeout(toastTimer);
-    elements.toast.textContent = message;
-    elements.toast.hidden = false;
-    toastTimer = window.setTimeout(() => {
-      elements.toast.hidden = true;
-    }, 2800);
-  }
-
-  function initReveal() {
-    const sections = document.querySelectorAll(".reveal");
-    if (!("IntersectionObserver" in window)) {
-      sections.forEach((section) => section.classList.add("is-visible"));
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    sections.forEach((section) => observer.observe(section));
-  }
-
-  function updateScrollState() {
-    const y = window.scrollY;
-    elements.header.classList.toggle("is-scrolled", y > 28);
-    const shift = Math.min(52, y * 0.08);
-    elements.heroMedia.style.setProperty("--hero-shift", shift + "px");
-  }
-
-  function setMenuState(isOpen) {
-    elements.header.classList.toggle("menu-open", isOpen);
-    elements.menuToggle.setAttribute("aria-expanded", String(isOpen));
-    elements.menuToggle.setAttribute("aria-label", isOpen ? "关闭导航" : "打开导航");
-    elements.menuToggle.replaceChildren(icon(isOpen ? "x" : "menu"));
-    refreshIcons(elements.menuToggle);
-  }
-
-  elements.menuToggle.addEventListener("click", () => {
-    setMenuState(!elements.header.classList.contains("menu-open"));
   });
-  elements.primaryNav.addEventListener("click", (event) => {
-    if (event.target.closest("a")) setMenuState(false);
-  });
-  window.addEventListener("scroll", () => window.requestAnimationFrame(updateScrollState), { passive: true });
-
-  document.getElementById("copyright-year").textContent = new Date().getFullYear();
-  applyContent(content);
-  initReveal();
-  updateScrollState();
 })();

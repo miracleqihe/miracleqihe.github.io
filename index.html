@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#9F91CA">
+  <meta name="theme-color" content="#152139">
   <meta name="description" content="Keheng Zhu is a master's student in geometric topology interested in the Borel conjecture, non-positive curvature, probability, mathematical physics, and combinatorics.">
   <meta name="author" content="Keheng Zhu">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -19,7 +19,12 @@
   <meta name="twitter:description" content="Research in geometric topology, mathematical physics, probability, and combinatorics.">
   <link rel="canonical" href="https://miracleqihe.github.io/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=20261211-2">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/home.css?v=20261212-1">
+  <script defer src="content.js?v=20261212-1"></script>
+  <script defer src="script.js?v=20261212-1"></script>
+  <script defer src="assets/trefoil.js?v=20261212-1"></script>
   <script type="application/ld+json" id="structured-data">
     {
       "@context": "https://schema.org",
@@ -53,139 +58,146 @@
   <title>Keheng Zhu | Geometric Topology</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">跳到主要内容</a>
-
-  <header class="site-header" id="site-header">
-    <div class="nav-shell">
-      <a class="wordmark" href="#about" aria-label="返回首页">
-        <span class="wordmark-mark" aria-hidden="true"></span>
-        <span id="nav-name">Keheng Zhu</span>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="shell header-inner">
+      <a class="identity" href="#about" aria-label="Keheng Zhu, home">
+        <img id="profile-avatar" hidden alt="" width="45" height="45">
+        <span>Keheng Zhu</span>
       </a>
-
-      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false" title="导航">
-        <i data-lucide="menu" aria-hidden="true"></i>
-      </button>
-
-      <nav class="primary-nav" id="primary-nav" aria-label="主要导航">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button" aria-label="Show navigation"><svg class="icon icon-Menu" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon icon-X" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
         <a href="#papers">Papers</a>
         <a href="#works">Other Works</a>
-        <a href="friends.html">Friends</a>
+        <a href="#education">Education</a>
+        <a href="friends.html" target="_blank" rel="noopener">Friends <svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
       </nav>
-
     </div>
   </header>
-
   <main id="main-content">
-    <section class="hero" id="about" aria-labelledby="hero-name">
-      <div class="hero-media" id="hero-media" aria-hidden="true"></div>
-      <div class="hero-wash" aria-hidden="true"></div>
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow" id="hero-role"></p>
-          <h1 id="hero-name">Keheng Zhu</h1>
-          <p class="hero-name-zh" id="hero-name-zh" hidden></p>
-          <p class="hero-institution" id="hero-institution">Mathematics &amp; Academy for Multidisciplinary Studies</p>
-          <p class="hero-bio" id="hero-bio">I am a master's student in geometric topology, primarily interested in the Borel conjecture and spaces of non-positive curvature. I am also interested in probability, mathematical physics, and combinatorics.</p>
-          <div class="hero-actions">
-            <a class="button button-light" id="email-link" href="mailto:hexistartop@gmail.com">
-              <i data-lucide="mail" aria-hidden="true"></i>
-              <span>Contact</span>
-            </a>
-            <div class="academic-links">
-              <a class="text-link text-link-light" id="scholar-hero-link" href="https://scholar.google.com/citations?user=ldggymgAAAAJ" target="_blank" rel="me noopener noreferrer">
-                <span>Google Scholar</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a class="text-link text-link-light" id="orcid-hero-link" href="https://orcid.org/0009-0007-8983-2266" target="_blank" rel="me noopener noreferrer">
-                <span>ORCID</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
+    <section id="about" class="hero" aria-labelledby="person-name">
+      <img class="doro-backdrop" id="hero-media" alt="" fetchpriority="high" width="1800" height="1011">
+      <svg class="starlight" aria-hidden="true" viewBox="0 0 1440 616" preserveAspectRatio="none">
+        <defs>
+          <path id="starlit" d="M0 -11C1 -3.5 2 -1.4 8 0C1.8 1.4 1 3.8 0 11C-1.1 3.7 -2 1.5 -8 0C-2 -1.4 -1 -3.6 0 -11Z"/>
+        </defs>
+        <g fill="currentColor" opacity=".64">
+          <use href="#starlit" transform="translate(63 276) scale(.53)"/>
+          <use href="#starlit" transform="translate(299 92) scale(.36)"/>
+          <use href="#starlit" transform="translate(595 539) scale(.53)"/>
+          <use href="#starlit" transform="translate(688 101) scale(.46)"/>
+          <circle cx="39" cy="130" r="1.4"/><circle cx="109" cy="171" r=".95"/>
+          <circle cx="387" cy="126" r="1.5"/><circle cx="272" cy="98" r=".9"/>
+          <circle cx="142" cy="121" r="1.1"/><circle cx="484" cy="43" r="1.1"/>
+          <circle cx="615" cy="74" r="1.3"/><circle cx="637" cy="444" r="1.1"/>
+          <circle cx="78" cy="464" r="1.6"/><circle cx="547" cy="532" r="1.4"/>
+          <circle cx="635" cy="505" r="1"/><circle cx="52" cy="417" r=".85"/>
+        </g>
+      </svg>
+      <div class="shell hero-grid">
+        <div class="introduction">
+          <h1 id="person-name">Keheng <span class="surname">Zhu<svg viewBox="0 0 248 144" class="orbit" aria-hidden="true" fill="none">
+            <defs><linearGradient id="glint" x1="0" y1=".8" x2="1" y2=".2">
+              <stop stop-color="currentColor" stop-opacity=".78"/><stop offset=".42" stop-color="currentColor" stop-opacity=".18"/><stop offset=".72" stop-color="currentColor" stop-opacity=".5"/><stop offset="1" stop-color="currentColor"/>
+            </linearGradient></defs>
+            <path stroke="url(#glint)" stroke-width="1.1" d="M31 77 C-62 172 114 146 214 63 C319 -28 138 5 86 43"/>
+            <use href="#starlit" transform="translate(205 7) scale(1.16)" fill="currentColor"/>
+            <circle cx="23" cy="129" r="2.6" fill="currentColor"/>
+          </svg></span></h1>
+          <p class="lead" id="hero-bio">I’m a master’s student in <em>geometric topology</em> at Capital Normal University in Beijing. I&nbsp;study the Borel conjecture and spaces of nonpositive curvature.</p>
+          <p class="interests">I’m also interested in probability, mathematical physics, combinatorics, neuroscience, psychiatry, and painting.</p>
+          <div class="contact-row">
+            <a id="email-link" href="mailto:hexistartop@gmail.com" title="hexistartop@gmail.com"><svg class="icon icon-Mail" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Email</span></a>
+            <a id="scholar-hero-link" data-profile="scholar" href="https://scholar.google.com/citations?user=ldggymgAAAAJ" target="_blank" rel="me noopener noreferrer" title="https://scholar.google.com/citations?user=ldggymgAAAAJ"><span>Google Scholar</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a id="orcid-hero-link" data-profile="orcid" href="https://orcid.org/0009-0007-8983-2266" target="_blank" rel="me noopener noreferrer" title="https://orcid.org/0009-0007-8983-2266"><span>ORCID</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a id="github-hero-link" data-profile="github" href="https://github.com/miracleqihe" target="_blank" rel="me noopener noreferrer" title="https://github.com/miracleqihe"><span>GitHub</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </div>
-
-        <figure class="portrait-wrap">
-          <div class="portrait-button">
-            <img id="profile-avatar" alt="Portrait of Keheng Zhu" hidden>
-            <span class="portrait-fallback" id="portrait-fallback" aria-hidden="true">KZ</span>
+      </div>
+      <svg class="snowline" aria-hidden="true" viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path fill="#fbd4bc" opacity=".48" d="M0 30C276 -16 500 96 831 67C1120 42 1270 -7 1440 23V101H0Z"/>
+        <path fill="currentColor" d="M0 19C303 -7 488 102 826 73C1104 49 1250 -7 1440 31V101H0Z"/>
+      </svg>
+    </section>
+    <section class="shell papers section" id="papers" aria-labelledby="papers-title">
+      <div class="section-heading">
+        <h2 id="papers-title">Papers</h2>
+        <div class="filters" role="group" aria-label="Filter papers">
+          <button type="button" data-filter="all" aria-pressed="true">All <sup></sup></button>
+          <button type="button" data-filter="forthcoming" aria-pressed="false">To appear <sup></sup></button>
+          <button type="button" data-filter="preprint" aria-pressed="false">Preprints <sup></sup></button>
+        </div>
+      </div>
+      <div class="paper-list" id="paper-list"></div>
+      <p class="sr-only" aria-live="polite" id="paper-count"></p>
+    </section>
+    <section class="shell section other" id="works" aria-labelledby="works-title">
+      <div class="section-heading"><h2 id="works-title">Other Works</h2></div>
+      <div class="work-list" id="works-list"></div>
+    </section>
+    <section class="shell section education" id="education" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title">Education</h2></div>
+      <div class="education-grid">
+        <div class="education-list" id="education-list"></div>
+        <figure class="illustration">
+          <div class="drawing">
+            <canvas id="trefoil" tabindex="0" width="600" height="420" role="img" aria-label="Interactive three-dimensional trefoil knot. Drag or use the arrow keys to rotate. Home resets the view."></canvas>
           </div>
-          <figcaption id="profile-location">China</figcaption>
+          <figcaption>
+            <span class="figure-title">Trefoil knot</span>
+            <span class="interaction-hint">Drag to rotate</span>
+            <button type="button" data-reset aria-label="Reset knot rotation" title="Reset rotation"><svg class="icon icon-RotateCcw" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+          </figcaption>
         </figure>
-      </div>
-      <a class="scroll-cue" href="#education" aria-label="浏览教育经历">
-        <span>Explore</span>
-        <i data-lucide="arrow-down" aria-hidden="true"></i>
-      </a>
-    </section>
-
-    <section class="section education-section reveal" id="education" aria-labelledby="education-title">
-      <div class="section-shell">
-        <header class="section-heading">
-          <p class="section-index">01 / Background</p>
-          <div>
-            <h2 id="education-title">Education</h2>
-            <p id="education-intro">Academic training and research foundations.</p>
-          </div>
-        </header>
-        <div class="timeline" id="education-list"></div>
-      </div>
-    </section>
-
-    <section class="section papers-section reveal" id="papers" aria-labelledby="papers-title">
-      <div class="section-shell">
-        <header class="section-heading">
-          <p class="section-index">02 / Research</p>
-          <div>
-            <h2 id="papers-title">Papers</h2>
-            <p id="papers-intro">Peer-reviewed publications, preprints, and work in progress.</p>
-          </div>
-        </header>
-        <div class="paper-list" id="paper-list"></div>
-      </div>
-    </section>
-
-    <section class="section works-section reveal" id="works" aria-labelledby="works-title">
-      <div class="section-shell">
-        <header class="section-heading">
-          <p class="section-index">03 / Practice</p>
-          <div>
-            <h2 id="works-title">Other Works</h2>
-            <p id="works-intro">Selected projects, talks, datasets, teaching, and public scholarship.</p>
-          </div>
-        </header>
-        <div class="works-list" id="works-list"></div>
-      </div>
-    </section>
-
-    <section class="contact-section reveal" id="contact" aria-labelledby="contact-title">
-      <div class="section-shell contact-inner">
-        <p class="section-index">04 / Contact</p>
-        <h2 id="contact-title">Let's exchange ideas.</h2>
-        <p id="contact-text">For research conversations, collaborations, or invited talks, please get in touch.</p>
-        <a class="contact-email" id="contact-email" href="mailto:hexistartop@gmail.com">
-          <span>hexistartop@gmail.com</span>
-          <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-        </a>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="section-shell footer-inner">
-      <p>© <span id="copyright-year"></span> <span id="footer-name">Keheng Zhu</span></p>
-      <nav class="social-links" id="social-links" aria-label="学术与社交链接"></nav>
-      <a href="#about" class="back-to-top" aria-label="返回顶部" title="返回顶部">
-        <i data-lucide="arrow-up" aria-hidden="true"></i>
-      </a>
+  <footer id="contact">
+    <div class="shell footer-inner">
+      <span class="copyright">© 2026 Keheng Zhu</span>
+      <div class="contact-row">
+        <a id="contact-email" href="mailto:hexistartop@gmail.com"><svg class="icon icon-Mail" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>hexistartop@gmail.com</span></a>
+        <a data-profile="scholar" href="https://scholar.google.com/citations?user=ldggymgAAAAJ" target="_blank" rel="me noopener noreferrer" title="https://scholar.google.com/citations?user=ldggymgAAAAJ"><span>Google Scholar</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a data-profile="orcid" href="https://orcid.org/0009-0007-8983-2266" target="_blank" rel="me noopener noreferrer" title="https://orcid.org/0009-0007-8983-2266"><span>ORCID</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a data-profile="github" href="https://github.com/miracleqihe" target="_blank" rel="me noopener noreferrer" title="https://github.com/miracleqihe"><span>GitHub</span><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+      </div>
+      <a class="back" href="#about">Back to top <svg class="icon icon-ArrowUp" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
     </div>
   </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <script src="assets/lucide.min.js"></script>
-  <script src="content.js?v=20261211-2"></script>
-  <script src="script.js?v=20261211-2"></script>
+  <dialog id="citation-dialog" aria-labelledby="citation-heading">
+    <div class="dialog-header">
+      <h2 id="citation-heading">Cite this paper</h2>
+      <button type="button" aria-label="Close citation" data-dismiss><svg class="icon icon-X" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <p class="reference" id="reference"></p>
+    <div class="dialog-actions">
+      <button type="button" data-copy><svg class="icon icon-Copy" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>Copy citation</span></button>
+      <span id="copy-result" role="status"></span>
+    </div>
+  </dialog>
+  <template id="paper-template">
+    <article class="paper">
+      <div class="paper-meta"><span class="type"></span></div>
+      <div class="paper-details">
+        <h3></h3>
+        <p class="authors"></p>
+      </div>
+      <div class="paper-links">
+        <button type="button" data-citation><svg class="icon icon-Quote" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg> Cite</button>
+      </div>
+    </article>
+  </template>
+  <template id="education-template">
+    <article>
+      <span class="period"></span>
+      <div class="degree"><h3></h3><p></p></div>
+      <span class="place"></span>
+    </article>
+  </template>
+  <template id="work-template">
+    <article><h3></h3><p></p></article>
+  </template>
+  <template id="external-icon"><svg class="icon icon-ArrowUpRight" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>
 </body>
 </html>
