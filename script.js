@@ -199,9 +199,10 @@
         headline: paper.title,
         author: paper.authors || undefined,
         datePublished: paper.year || undefined,
+        creativeWorkStatus: paper.status || undefined,
         isPartOf: paper.venue ? { "@type": "Periodical", name: paper.venue } : undefined,
         identifier: safeUrl(paper.doiUrl, false) || undefined,
-        url: safeUrl(paper.projectUrl || paper.doiUrl || paper.pdfUrl, false) || undefined,
+        url: safeUrl(paper.projectUrl || paper.doiUrl || paper.arxivUrl || paper.pdfUrl, false) || undefined,
         abstract: paper.abstract || undefined
       }))
     };
@@ -299,6 +300,8 @@
       authors.textContent = paper.authors || "";
       const citation = document.createElement("p");
       citation.className = "paper-citation";
+      const forthcoming = paper.status === "To appear" && paper.venue;
+      if (forthcoming) citation.append("To appear in the ");
       if (paper.venue) {
         const venue = document.createElement("em");
         venue.textContent = paper.venue;
@@ -309,7 +312,7 @@
       main.append(title);
       if (paper.authors) main.append(authors);
       if (paper.venue || paper.year || paper.volume || paper.issue || paper.pages) main.append(citation);
-      if (paper.status) {
+      if (paper.status && !forthcoming) {
         const status = document.createElement("span");
         status.className = "status-badge";
         status.textContent = paper.status;
@@ -330,6 +333,7 @@
       links.className = "paper-links";
       [
         paperLink("DOI", paper.doiUrl, "badge-check"),
+        paperLink("arXiv", paper.arxivUrl, "file-text"),
         paperLink("PDF", paper.pdfUrl, "file-text"),
         paperLink("Code", paper.codeUrl, "github"),
         paperLink("Project", paper.projectUrl, "external-link")
