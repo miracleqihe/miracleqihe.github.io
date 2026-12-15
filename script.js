@@ -111,7 +111,8 @@
   function renderPaper(paper) {
     const row = clone('paper-template');
     const kind = row.dataset.kind = paperKind(paper);
-    const type = kind === 'forthcoming' ? 'To appear' : paper.status || (kind === 'preprint' ? 'Preprint' : 'Published');
+    const forthcoming = /^Journal of /i.test(paper.venue) ? 'To appear in the' : 'To appear in';
+    const type = kind === 'forthcoming' && paper.venue ? forthcoming : paper.status || (kind === 'preprint' ? 'Preprint' : 'Published');
     const meta = row.querySelector('.paper-meta');
     meta.querySelector('.type').textContent = type;
     const journal = [paper.venue, paper.volume && 'vol. '+paper.volume, paper.issue && 'no. '+paper.issue,
@@ -119,14 +120,8 @@
     if (journal && kind !== 'preprint') {
       const venue = document.createElement('span');
       venue.className = 'journal';
-      if (kind === 'forthcoming') {
-        const prefix = document.createElement('span');
-        prefix.className = 'sr-only';
-        prefix.textContent = 'in the ';
-        venue.append(prefix);
-      }
-      venue.append(journal);
-      meta.append(venue);
+      venue.textContent = journal;
+      meta.append(' ', venue);
     }
     if (paper.year) {
       const year = document.createElement('span');
@@ -168,7 +163,7 @@
       if (label === 'arXiv') link.setAttribute('aria-label','arXiv ' + id);
       cite.before(link);
     }
-    const source = kind === 'forthcoming' ? 'To appear in the ' + journal : kind === 'preprint' ? type : journal;
+    const source = kind === 'forthcoming' ? [type, journal].filter(Boolean).join(' ') : kind === 'preprint' ? type : journal;
     const year = paper.year ? ' (' + paper.year + ')' : '';
     cite.dataset.citation = [paper.authors && paper.authors + '.',paper.title + '.',source + year + '.',
       id && 'arXiv:' + id + '.',primary].filter(Boolean).join(' ');

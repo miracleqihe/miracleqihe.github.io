@@ -43,6 +43,23 @@ window.SITE_CONTENT = {
   ],
   "papers": [
     {
+      "title": "Boundary Free Energies, Quenched Mixing, and Gibbs-State Selection in Disordered Ising Models",
+      "authors": "M. Chueng, H. Wang & K. Zhu",
+      "venue": "Physica A: Statistical Mechanics and its Applications",
+      "year": "",
+      "status": "To appear",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doiUrl": "",
+      "arxivUrl": "https://arxiv.org/abs/2608.24261",
+      "pdfUrl": "",
+      "codeUrl": "",
+      "projectUrl": "",
+      "abstract": "",
+      "bibtex": ""
+    },
+    {
       "title": "Wasserstein stability, couplings across volumes, and the 1 + 1/d moment thresholds in the Edwards–Anderson model",
       "authors": "M. Chueng, H. Wang & K. Zhu",
       "venue": "Journal of Mathematical Physics",
