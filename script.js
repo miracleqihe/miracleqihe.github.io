@@ -115,19 +115,22 @@
     const type = kind === 'forthcoming' && paper.venue ? forthcoming : paper.status || (kind === 'preprint' ? 'Preprint' : 'Published');
     const meta = row.querySelector('.paper-meta');
     meta.querySelector('.type').textContent = type;
-    const journal = [paper.venue, paper.volume && 'vol. '+paper.volume, paper.issue && 'no. '+paper.issue,
-      paper.pages && 'pp. '+paper.pages].filter(Boolean).join(', ');
+    const journal = paper.venue;
+    const volume = paper.volume && paper.volume + (paper.issue ? '(' + paper.issue + ')' : '');
+    const locator = [volume, paper.articleNumber || (paper.pages && 'pp. ' + paper.pages)].filter(Boolean).join(', ');
+    const year = paper.year ? '(' + paper.year + ')' : '';
+    const details = [locator, year].filter(Boolean).join(' ');
     if (journal && kind !== 'preprint') {
       const venue = document.createElement('span');
       venue.className = 'journal';
       venue.textContent = journal;
       meta.append(' ', venue);
     }
-    if (paper.year) {
-      const year = document.createElement('span');
-      year.className = 'year';
-      year.textContent = paper.year;
-      meta.append(year);
+    if (details) {
+      const info = document.createElement('span');
+      info.className = 'year';
+      info.textContent = locator ? details : paper.year;
+      meta.append(' ', info);
     }
 
     const doi = urlFor(paper.doiUrl);
@@ -146,7 +149,9 @@
       title.textContent = text;
     }
     row.querySelector('h3').append(title);
-    emphasize(row.querySelector('.authors'),paper.authors || '','K. Zhu','strong');
+    const byline = row.querySelector('.authors');
+    if (paper.coauthors) byline.textContent = 'with ' + paper.coauthors;
+    else emphasize(byline,paper.authors || '','K. Zhu','strong');
     if (paper.abstract) {
       const details = document.createElement('details');
       const summary = document.createElement('summary');
@@ -160,13 +165,14 @@
     for (const [label,url] of [['DOI',doi],['arXiv',arxiv],['PDF',paper.pdfUrl],['Code',paper.codeUrl],['Project',paper.projectUrl]]) {
       if (!urlFor(url)) continue;
       const link = resource(url,label,true);
+      if (label === 'DOI') link.setAttribute('aria-label','DOI ' + doi.replace('https://doi.org/',''));
       if (label === 'arXiv') link.setAttribute('aria-label','arXiv ' + id);
       cite.before(link);
     }
     const source = kind === 'forthcoming' ? [type, journal].filter(Boolean).join(' ') : kind === 'preprint' ? type : journal;
-    const year = paper.year ? ' (' + paper.year + ')' : '';
-    cite.dataset.citation = [paper.authors && paper.authors + '.',paper.title + '.',source + year + '.',
-      id && 'arXiv:' + id + '.',primary].filter(Boolean).join(' ');
+    const publication = [source, details].filter(Boolean).join(' ');
+    cite.dataset.citation = [paper.authors && paper.authors + '.',paper.title + '.',publication + '.',
+      !doi && id && 'arXiv:' + id + '.',primary].filter(Boolean).join(' ');
     cite.setAttribute('aria-label','Cite ' + paper.title);
     if (paper.bibtex) {
       const bibtex = document.createElement('button');
@@ -210,7 +216,9 @@
   byId('paper-list').replaceChildren(...publications.map(renderPaper));
   for (const count of document.querySelectorAll('[data-filter] sup')) {
     const key = count.parentElement.dataset.filter;
-    count.textContent = publications.filter(p=>key==='all' || paperKind(p)===key).length;
+    const total = publications.filter(p=>key==='all' || paperKind(p)===key).length;
+    if (key !== 'all' && !total) count.parentElement.remove();
+    else count.textContent = total;
   }
 
   const masthead = document.querySelector('.masthead');

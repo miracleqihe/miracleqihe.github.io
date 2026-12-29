@@ -108,8 +108,8 @@ h2 {font-size:clamp(42px,3.6vw,54px);line-height:1.13;letter-spacing:-.048em;fon
 .paper-meta {display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:14.5px;line-height:1.45;padding-top:3px;color:var(--muted)}
 .type {display:inline-flex;align-items:center;gap:8px;font-weight:570}
 .type::before {content:"";width:7px;height:7px;border:1.5px solid #9695a0;border-radius:50%}
-[data-kind=forthcoming] .type {color:var(--accent)}
-[data-kind=forthcoming] .type::before {background:#c16447;border:0;box-shadow:0 0 0 4px #f9e7db}
+:is([data-kind=forthcoming],[data-kind=published]) .type {color:var(--accent)}
+:is([data-kind=forthcoming],[data-kind=published]) .type::before {background:#c16447;border:0;box-shadow:0 0 0 4px #f9e7db}
 .journal {font:italic 430 17px/1.33 var(--serif);font-variation-settings:'SOFT' 63;letter-spacing:-.014em;color:#494859;max-width:177px;text-wrap:balance}
 .year {font-variant-numeric:tabular-nums}
 .paper h3 {font-size:clamp(22px,1.77vw,26px);line-height:1.35;letter-spacing:-.024em;font-weight:450;text-wrap:pretty;font-variation-settings:'SOFT' 55,'WONK' 0,'opsz' 32}
